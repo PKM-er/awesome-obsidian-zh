@@ -864,479 +864,97 @@ def is_broken_desc(desc):
 # usable description (placeholder / truncated / command-only). The automatic
 # heuristic cannot recover these, so they are curated here and survive every
 # cleanup / scan pass. Keyed by the exact plugin name as shown in the README.
-CURATED_DESC = {
-    "Agent Review": "结构化阅读批注：高亮、便签、关系线，支持人机协作，纯本地",
-    "MeshSync": "无服务器局域网同步：自动发现设备、加密传输、亚秒级更新",
-    "Bloomtype Publisher": "在 Obsidian 侧栏实时预览公众号排版，一键复制富文本到微信",
-    "Dedao KB Sync": "同步得到大脑知识库与订阅内容到 Obsidian，按库/博主自动建文件夹并打标签",
-    "Bi Ji Tong Bu": "同步微信「笔记同步助手」收集的公众号、小红书、得到等内容到 Obsidian",
-    "Easy Bookkeeping": "本地优先的极简记账：键盘速录、手机表单、图表看板，数据存为 Markdown",
-    "DSH Math Notes Assistant": "数学笔记的 AI 长期记忆助手：跨会话收集、打磨并连接证明与灵感，纯本地",
-    # The entries below come from plugins whose upstream description was
-    # English-only. They were rewritten into concise Chinese so the list reads
-    # uniformly; keyed by name like the entries above and applied verbatim by
-    # clean_desc_for_readme / clean_all_descriptions.
-    "Vault Workbench": "在一个界面里浏览、预览、编辑多个本地库，不用切换窗口",
-    "ParaFlow": "实时预览下的结构化列表编辑，附 Typora 风格的阅读与编辑样式",
-    "Nav Dock": "把导航笔记和速查页放在侧栏图标旁的浮窗里，不占标签页",
-    "Desktop Stickies": "拟物风格的桌面便笺与小组件，实时预览，贴壁纸，与库同步",
-    "Zone Scroll Zoom": "用快捷键缩放界面或字号，缩放位置跟随鼠标",
-    "Keyword Decorator": "给关键词加可视标记：文字样式、emoji、图标或图片，不改原文",
-    "Visual Math": "不写 LaTeX 也能记数学、化学、物理笔记，可画函数图与三维曲面",
-    "HandNote": "在笔记页上手写绘图，可转文字与公式，也能批注 PDF 与 Office 文档",
-    "Formula Library": "可视化 LaTeX 编辑、公式库检索、模板、Mermaid 与函数绘图",
-    "MindMap Studio": "在 Obsidian 里创建和编辑专业思维导图：六种布局、节点搜索、拖拽排序，支持内部链接、附件导入和图片导出",
-    # Shortened so every row stays within DESC_MAX_CHARS.
-    "AI Vault Assistant": "本地 AI 助手：整理库内笔记、构建关联、列出插件与命令，可接 MCP 供外部 Agent 调用",
-    "Config Sync with WebDAV": "只同步 Obsidian 配置目录的 WebDAV 插件，可排除指定插件与文件，同步前先测连通",
-    "LaTeX Autofill": "在 $…$ 里输中文关键词就补出 LaTeX 模板，Tab 跳占位符，内置公式搜索，完全离线",
-    "Hymns": "诗歌浏览、搜索与播放：按编号或关键词实时查找，预览 PDF、播放 MP3，收藏成播放列表",
-    "Canvas Mind Map": "从 Markdown 生成可折叠的 Canvas 思维导图，内置七种布局",
-    "With Keyline": "选区工具、块手柄、页面提及与文件图标等写作导航增强，配 Keyline 主题",
-    "Link Peek": "悬停外链弹出 OpenGraph 预览卡片，支持实时预览、阅读视图与画布",
-    "Thought Navigator": "可视化知识工作台：连接笔记、搭 MOC、做思维导图，把卡片盒变成可导航的思考地图",
-    "Claudian Plus": "以 Codex 为主的多智能体工作台，把编码代理接进库里的笔记与会话",
-    "Calendar Panel": "日记与周记的日历面板，用日历视图浏览和跳转每日笔记",
-    "Qiaomu Audio": "把笔记导出成音频或带字幕视频，支持朗读与听写，可选系统、本地或云端语音",
-    "Codian": "多provider的 AI 代理工作台：把本地编码代理接进库、会话、技能与工具",
-    "YOLO": "Agent 式 AI 助手：对话、写作、白板、学习，支持 RAG、MCP、Skills 与工具调用",
-    "HiLighter": "把高亮变成可管理的笔记卡片：多色标注、AI 分析、思维导图与 FSRS 复习",
-    "claudian": "把 Claude Code／Codex 嵌进 Obsidian，当 AI 协作者做代码与写作辅助",
-    "Foxycape PDF": "内嵌 PDF 阅读器，高亮、引文与深链都能回到原文",
-    "Cozy Read Aloud": "朗读笔记、文本 PDF、本地 HTML 与网页，支持高亮、大纲导航与音频导出",
-    "WeLink": "微信与库之间的消息桥：收发消息、附件与文章",
-    "Messager": "通过微信、HTTP API 或邮件把消息发进 Obsidian",
-    "Bamboo Immortals": "竹林修仙传：基于 OGAS 理念的中国风目标自动化管理",
-    "MySecret": "用 AES-256-GCM 与 Argon2id 加密笔记和附件，不破坏搜索与关系图",
-    "Bucket Sidebar": "按项目把笔记、PDF 和文件夹分组，不移动也不复制原文件",
-    "Thinker TomaTodo": "把 Thinkers 计时会话镜像到番茄ToDo 桌面端，一边开始另一边也开始",
-    "File Ignore": "用点前缀管理文件索引，真正隐藏或排除文件，体验类似 .gitignore",
-    "Screenshot Selection": "把选中的内容截成 PNG 并复制到剪贴板",
-    "Tab Tray": "给原生标签栏加上浏览器式的固定与分组，并持久保存",
-    "Tab Groups": "像 Chrome 一样给标签分组并加彩色标签，可折叠、重排、整组拖动",
-    "EzIndex": "为笔记和文件夹快速生成索引与目录",
-    "Harbor Tab": "浏览器式首页标签页：即时搜索文件、星标与最近文件",
-    "Bring to Front": "后台出现弹窗或通知时自动把 Obsidian 窗口置顶",
-    "Chess Tree": "国际象棋（含 Chess960）变着树",
-    "Better Search Result Views": "搜索结果按标题分组，文内查找统一在浮窗，跨换行、标签或页码也能搜到",
-    "Inline Predict": "行内 AI 补全：灰字预览、分步接受、本地用量统计，兼容 OpenAI 接口",
-    "LaC.CostSet": "用 TOML 管理个人物品清单：价格、日期、标签、回收价值与每日成本趋势",
-    "WeChat Workbench": "公众号草稿的发布工作台：写作、排版、预览、复制与同步",
-    "Syntax Palette": "给 Markdown 代码块上色，15 套主题，可选行号与自动换行",
-    "Media Marker": "点转录文档里的时间戳即可跳转播放嵌入的音视频",
-    "Linker": "自动嵌入附件和 YouTube 视频，同时让笔记保持普通 Wiki 链接",
-    "Hierarchy Navigator": "在每篇笔记顶部渲染父级、同级、子级导航块，不改源文件",
-    "University Schedule and Calendar": "课表侧栏：上课倒计时、课程模板、科目文件夹映射与自动链接笔记",
-    "Today Sidebar": "原生侧栏：每日笔记、文件快捷入口与任务进度",
-    "XXL-Job Flow Atlas": "把 xxl-job 导出的任务定义导入库内，生成任务流、任务笔记与依赖图",
-    "PDF Sync Scroll": "多个 PDF 窗格与弹窗同步滚动，支持页面对齐、阅读进度与手动偏移",
-    "xiaoji": "简洁的小记空间：在原生 Markdown 里记录、查找与回顾想法",
-    "Whiteboat": "从一片静水开始，把一个念头变成新的 Canvas",
-    "Kindle Mail": "把笔记导出成 EPUB，通过自己的 SMTP 邮箱发到 Kindle",
-    "LingXi1949": "把笔记与上下文一键送给 AI 代理，支持本地与远程终端会话",
-    "Language Leaf": "在原生 Markdown 里阅读、查词、收录词句，存成间隔重复闪卡",
-    "Office Flow": "任务笔记的工作流：行内任务按钮、进度卡片、首页与收藏快捷入口",
-    "xSync": "端到端加密的跨设备同步，可自建服务器并分享给朋友",
-    "Pictether": "本地优先的外部附件管理，可选 S3 兼容备份与恢复",
-    "Lean4": "在笔记里校验 Lean 4 代码块与共享会话，查看证明目标",
-    "Checkbox Reminder": "给任意复选框设提醒，到期发桌面通知，并按到期日汇总",
-    "Open Mode Control": "已有笔记用阅读视图打开、新笔记用编辑视图打开，可按文件或文件夹设例外",
-    "Sidebar Tab Picker": "选择右侧栏显示哪些标签页、以什么顺序，重启后保持",
-    "Hidontknow Support": "Hidontknow 主题的配套插件：让实时预览与阅读视图对齐",
-    "Vault Codex": "与本地 Codex 对话、处理笔记，并审阅代理的每一步操作",
-    "Nihong AI explaination": "选中日语词句，生成 AI 讲解笔记、语法拆解、翻译、离线词典与朗读",
-    "Tuopan": "让 Obsidian 常驻系统托盘：开机隐藏启动、关窗不退出、再启动不弹选库窗",
-    "gogoga icons": "gogoga 主题的配套插件：把内置 Lucide 图标换成 Phosphor 图标",
-    "Octavo Toolbar": "选中文字弹出格式工具栏：加粗、链接、callout、块转换与纯文本复制",
-    "Quiet Kanban": "给 Bases 用的紧凑看板视图：彩色卡片与可折叠预览",
-    "Aio Explorer": "文件浏览器的一站式增强：排序、拖拽、专注模式、文件计数与清理",
-    "HomePulse": "组件化的个人主页仪表盘：网格布局、拖拽编辑与工作流小组件",
-    "Rich Treetable": "可折叠的 Markdown 表格，支持富文本单元格、分组与嵌套记录",
-    "Super Table": "在笔记里做类数据库表格：类型化字段、筛选、排序、分组与多视图",
-    "PaperMark": "把图片合成 PDF、加可搜索的 OCR 文字并编辑书签，默认本地处理",
-    "Link Mindmap": "卢曼卡片盒式的链接思维导图：节点即笔记，用 frontmatter 建立关联",
-    "IntelliScroll": "按间隔重复把旧笔记重新推到你面前，像刷信息流一样",
-    "Zh Search": "面向中文的全文搜索：分词、BM25 相关度排序与摘要预览",
-    "Inkwright": "在 Obsidian 里写、试玩与调试 ink 互动小说，可导出网页",
-    "Card Walk": "用 Anki 排程复习笔记里的 #card 与挖空，手机上的作答几秒内同步回电脑",
-    "Emacs Logseq Inspired Outline": "借鉴 Logseq 与 Emacs 的大纲编辑：整块选中、跨块移动、跳到父块",
-    "Hover Outline": "编辑器角落藏着一列短横，悬停展开成大纲卡片",
-    "Logseq Style Alias": "让别名链接直接打开带该别名的页面，而不是新建空页",
-    "Logseq Style Fold": "把列表折叠状态写成 collapsed:: true 存进笔记，标记文字可配置",
-    "Logseq Style Tasks": "面向 Logseq 式日志的关键词任务：todos 块、优先级简写与自定义循环热键",
-    "Thread Studio": "从笔记写 X 推文、长帖与文章，带实时预览",
-    "Meeting Live": "在笔记里开会：本地录音、火山引擎实时语音识别、AI 阶段总结与会议笔记",
-    "Device Tracker": "在 frontmatter 里记下哪台设备创建、哪台最后编辑了这篇笔记",
-    "Pin Indicator": "笔记被固定时，在「更多选项」按钮上显示一把锁",
-    "Drawio Preview": "在 Obsidian 里直接预览 .drawio 图表，支持缩放、平移与多页",
-    "Heading Guard": "按自定义规则给标题分级编号，编号变化时同步更新笔记内标题链接",
-    "Notes Activity Calendar": "侧栏日历：展示笔记的创建与修改，带农历与每日笔记快捷入口",
-    "IMA Share Sync": "把 IMA 里别人分享的文章与文件存进 Obsidian，方便回看与 AI 分析",
-    "Collate": "并排对照两篇笔记，按词高亮差异",
-    "Skill Switchboard": "在 Obsidian 里维护技能，并分发到各 agent 运行时",
-    "Claude Studio": "Notion 风格的 AI 写作、对话与库操作，由本地 Claude Code CLI 驱动",
-    "Best Mermaid": "接管阅读视图的 Mermaid 渲染：跟随主题、风格包、缩放平移与导出 PNG",
-    "Read and Return": "跳到笔记开头，再一键回到原来的阅读位置",
-    "GitHub Sync - Zev": "在 Obsidian 里打开 GitHub 仓库文件夹，不装 Git 也能同步",
-    "Pluscan": "从库内的本地文件夹或 zip 安装插件，安装前有确认卡片",
-    "BrainOS Graph": "用 Markdown 列表记录思路路径，在可编辑的图谱里浏览",
-    "Planfold": "在一个首页里规划日、周、月、年，纯 Markdown 计划器",
-    "AI Assistant Suite": "AI 提议标题、标签、文件夹与更整洁的正文，你确认后才应用",
-    "Git Note History": "浏览笔记的 Git 历史、比较任意两版，可只恢复某一段",
-    "Polyglot Helper": "一次在多个词典里查词，并把结果存成学习笔记",
-    "Video Summary": "把视频变成可搜索的笔记，配浏览器扩展与自建 n8n 工作流",
-    "Attachment Atlas": "找出重复与未被引用的图片，查看引用关系，回收时可恢复",
-    "Hover Bar": "选中文字弹出轻量浮动工具栏，可调颜色、高亮与内链",
-    "SixDots": "给 Markdown 块加拖拽手柄，像 Notion 一样重排段落与列表",
-    "MarkToGo": "导出可分享的 Markdown，图片托管到 PicList，本地笔记不受影响",
-    "Rich Search": "跨文件搜索：全词与正则，可限定目录与文件类型，也能搜 PDF、Excel 等格式",
-    "ConfigSync Hub": "跨库同步配置：插件、主题、CSS 片段、快捷键与设置一次配置多库生效",
-    "NyaHome": "统一的 Obsidian 主页与本地优先工作台，可选接入在线日历和邮箱",
-    "TLT - Timeline Things": "以时间线为中心的任务与项目管理：日历、里程碑、人员负荷与消息中心",
-    "Symbol Stripper": "选中文本，一键剔除指定字符或正则匹配的内容",
-    "HTML Frontmatter": "用原生属性面板编辑 HTML 元数据，并纳入库的属性目录",
-    "Animal Island Calendar": "纸感风格的日期时间选择器，给笔记属性选日期",
-    "Easy Text Highlighter": "高亮、下划线并归类选中文字，可按颜色或样式筛选后复制或导出",
-    "Feishu Docs Publisher": "通过本地 lark-cli 把笔记、文件夹与 PDF 发布到飞书文档并保持同步",
-    "49 Notion GPT Style": "统一阅读样式、富文本粘贴、图片对齐、表格列宽与双窗滚动同步",
-    "Trade Journal": "本地优先的交易日志：CSV 导入、盈亏看板、日历热力图与资金曲线",
-    "File Master": "自建存储的附件管理：剪贴板自动上传、SHA-256 去重与零断链批量迁移",
-    "Univer Sheet": "在 Obsidian 里打开、编辑和新建 Univer 表格与关系型数据库",
-    "Tab Settings Enhanced": "增强标签管理：控制新标签打开位置、可搜索的标签导航与相对定位",
-    "Cpp-Input-Guard": "写 C/C++ 笔记时，防止尖括号、方括号、星号等被 Markdown 误当语法",
-    "Vault Agent": "国内可直连的 AI 库代理，支持 DeepSeek、GLM、Kimi、Qwen，能自主搜索与编辑笔记",
-    "Vault Force Sync": "通过系统 git 把整库强制或增量同步到 GitHub 远端，大文件跳过并记日志",
-    "One Week": "围绕课表安排一周：任务、习惯、月历与艾森豪威尔矩阵",
-    "Baizer": "与库对话、行内 AI 补全，并把笔记编译成可搜索的知识库",
-    "Cloudflare Image Uploader": "把网页剪藏的图片存进自己的 Cloudflare R2，避免图床失效",
-    "Native PDF Theme Bridge": "导出原生 PDF 时保留当前阅读配色，并可逐页调间距",
-    "Backleaf": "就 PDF 选区与 AI 讨论，并把结果存成结构化阅读笔记",
-    "Countdown Day": "倒数日与纪念日管理，支持公历与农历",
-    "NoteHarbor Sync": "借多种云存储在不同设备间同步笔记",
-    "Family Tree Canvas": "在画布上手绘家谱：一行一代，不必为每个人建笔记",
-    "Org Live": "在 Obsidian 里编辑与阅读 Org-mode 文件，带实时预览与阅读视图",
-    # These three already had Chinese descriptions, but the upstream text was
-    # long enough to bury the feature summary (one also carried an English
-    # tail); keep them short so the list stays scannable.
-    "AI Short Drama Assistant": "短剧创作六模块：选题评分、立项检查、单集写作、政策红线快检、46 项质检、去 AI 味改写与投稿格式检查",
-    "Banxin Typography": "像 Word 一样用图形界面排版中文笔记：字号、中英文字体、行距、首行缩进、标题编号，内置国标公文与学术论文模板",
-    # The upstream descriptions below were unusable: install instructions,
-    # scraped layout fragments, marketing copy or release notes instead of a
-    # feature summary. Each one was rewritten from the plugin's own README.
-    "Download Pulse": "插件作者的下载分析看板：各插件下载量、排名与里程碑，可监控竞品并导出分享卡片",
-    "Vault Pet": "写作养成游戏：每日字数目标、专注计时与完成任务换经验金币，像素猫随写作成长",
-    "Cobrain": "文本副脑：以选中的笔记为对话材料，可讨论指定段落，材料、历史与草稿分别存档",
-    "obsidian-manager": "更强的插件管理器：延迟启动、批量启停、分组与标签、从 GitHub 安装与冲突诊断",
-    "OSS Sync and Share": "自建同步与分享：单文件服务端，同步笔记与附件，可协作编辑并发布公开博客",
-    "CJK Emphasis Fix": "修复实时预览中加粗、斜体紧邻中日韩标点时被显示成星号的问题",
-    "Four Layer Todo": "四层任务工作台：白板放当前任务，工作台、任务池与长期对象分层流转，数据存 Markdown",
-    "ChatGPT DIL Local": "离线渲染 ChatGPT 导出的交互图表，把含 DIL 标签的 Markdown 转成可操作的伴生笔记",
-    "Hover Image": "给笔记里的文字或链接绑定库内图片，鼠标悬停即可预览，不占正文空间",
-    "GitHub Vault Sync (Desktop)": "把库直接当 Git 工作区与 GitHub 仓库同步：定时提交、拉取、三方合并，冲突时保留副本",
-    "Community Manager CN Legacy": "旧版插件安装中心（停在 0.1.16，后续由 Wujie Hub 维护）：经镜像搜索、安装与升级插件",
-    "Wujie Hub": "插件安装中心：经 GitHub 镜像搜索、安装与升级社区插件，并管理无界同步版本与回退",
-    "Tag Graph": "Bases 关系图谱：标签、文件夹与属性成为枢纽节点，拖动笔记即可打标签，可合并、重命名或隐藏标签",
-    # The scan parks candidates whose upstream description is English or a
-    # placeholder instead of admitting them; each entry below was written
-    # from the plugin's own README so the parked candidate can be admitted
-    # by a later scan instead of staying outside the list forever.
-    "Better Canvas": "给画布加主题、卡片样式、标注与 AI 提问，边写边把零散想法连成一张图",
-    "Video Library": "把 B 站、YouTube 与本地视频收进带封面的网格，按分类、标签和收藏整理",
-    "Hypomnema": "在段落或某个点上写批注、回复并分类，批注以纯文本存回笔记，可全库搜索",
-    "EduAIoT AI Notes": "基于自己笔记做 AI 问答与语义检索，带每日回顾、周报和笔记整理建议",
-    "PRG Viewer": "只读查看 Project Graph 的 .prg 文件，可缩放平移，也能在笔记里嵌入预览",
-    "Chinese Notes": "给已装插件补充中文别名、用途说明和个人备注，内置 6329 条离线译名",
-    "Advanced Mindmap": "把 Markdown 笔记渲染成可编辑的思维导图，增删改节点直接写回原笔记",
-    "Markup for Agents": "把笔记里选中的段落连同批注一起发给终端里的 Claude Code 或 Codex",
-    # Rows the 2026-11-01 scan admitted with an upstream fragment as their
-    # description (install step, layout debris, release note); replaced with
-    # wording taken from each plugin's own README.
-    "Astra": "把速记、任务、项目看板、日历和写作统计收进一页仪表盘，另带全文搜索与 OneDrive 同步",
-    "Zhaohua Xishi": "从日记里随机回顾或按「往年今日」翻旧文，并把今天的感想追加到当日笔记",
-    "Feishu Wiki Sync Double": "把飞书知识库的多层目录与单篇分享文档拉取到本地，支持多库管理与只读保护",
-    "RelateTime": "用 React 与 D3 把人物设定画成随时间变化的关系图谱，支持 LLM 推断与冲突提示",
-    # Hand-added 2026-11-18 via issue #40: plugin is on the official marketplace
-    # but too new for the automatic promotion window, and its upstream
-    # description is an EN/ZH mashup that the cleaner cannot shorten. Admitted
-    # into the observation zone per README 贡献指南 的人工通道.
-    "AiDiTing": "把 B站视频（多P合集可整季提交）和本地音视频转成带时间戳的笔记，逐句可跳回原音",
-    # 下面这一批是 needs-desc 积压里「中文但超过 80 字」的条目：上游文案已经说清了
-    # 用途，只是长，按原意压到一行后照 CURATED_DESC 的人工通道收录。
-    "Slipbox": "Writeathon 风格卡片盒：快速捕获、双链子卡、瀑布流与全局搜索",
-    "ArticleWriter": "Obsidian 写书工具：建书建卷建章、多种 AI 协作、实时字数统计",
-    "Dedao Book Sync": "把「得到」电子书的划线与批注按书同步成 Obsidian 里的 Markdown",
-    "WordPress Publisher": "把笔记发布为 WordPress 文章：分类标签、特色图、定时发布、多站点同步",
-    "Smart Chinese Numbering": "中文序号自动续号：公文多级编号、回车续号、Tab 换级、自定义模板",
-    "Note Formatter": "整理笔记：重排标题序号、AI 生成标题、图片归档、补全代码块语言",
-    "Cross Vault Sync": "在多个 vault 之间同步插件：库总览、一键推送、拉取并对比差异",
-    "WebDAVrSync": "轻量双向 WebDAV 同步：回收站只增不删、插件配置与密钥加密备份",
-    "DeepSeek Chat": "自带 API Key 在 Obsidian 里用 DeepSeek 对话，支持联网与深度搜索",
-    "Image Processor": "粘贴或拖入的图片自动重命名、转换与压缩，支持全库批量处理",
-    "xinghe-Workbench": "知识库工作台：搜索、待办、统计、日历、速记收进 14 张卡片视图",
-    "Beautify": "让文件列表像 Notion：目录即页面、拖拽排序、彩色图标、按属性切换视图",
-    # Added by hand 2026-11-19: these were parked in needs-desc only because
-    # their upstream READMEs are English-only. Wording follows each README.
-    "VitePress Theme": "把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组",
-    "Vault Coach": "AI 学习助手：带引用的问答、语义检索、按笔记出练习题、学习地图与掌握度",
-    "Attachmenter": "每篇笔记一个附件夹：粘贴图片归档、远程图片下载到本地、扫描修复旧附件",
-    "Trans-Hub Localizer": "给社区插件界面套本地化翻译：优先自带译文、复用社区译词，不用 AI",
-    "DocWen Assistant": "在 Obsidian 里调本机 DocWen：导出 Word、转换表格、校对只报不改、标题编号",
-    "agentNote": "本地优先：把笔记与文件共享给 AI agent，并私密记录哪些知识被复用",
-    "MindFlow": "把任意笔记原位切成可编辑放射状导图，同一文件不新建，改动直写回 Markdown",
-    "Unidraw": "类 Excalidraw 的字符画工作室：网格、智能连线、文本对象，存成元素文件",
-    "Multi Backup": "一次备份到多处：本地文件夹、Git、WebDAV、S3 兼容存储与网盘，可选主目标",
-    "MindTree": "把 Markdown 大纲渲染成 XMind 风格导图，标题与列表即节点，改动写回 Markdown",
-    "Mind Tree": "AI 导图与主题笔记深度绑定：层级即思路路径，每个主题对应一篇独立笔记",
-    "Tabularium": "与自建 Tabularium 服务器端到端加密同步，路径混淆，口令只存本机",
-    # 2026-11-19: 12 more hand-written descriptions from .github/needs-desc.md
-    "Mapdown": "把 Markdown 笔记当思维导图编辑，图与正文共用同一文件、双向同步，可嵌入笔记",
-    "ICAP Learning Agent": "在笔记段落间做解释、回忆提问与反馈的学习助手，保留内容为纯 Markdown",
-    "Notebook Navigator Folder Tools": "给 Notebook Navigator 列表加子文件夹下钻、目录缩进线与子文件夹分组",
-    "HTML Export Preview": "把带样式的笔记导出为自包含 HTML：可实时预览、调整版式，图片图表一并打包",
-    "PDF Preview Print": "把笔记按 PDF 页面预览后保存或打印，可选纸张、行号与黑白，保留原有空行",
-    "Target Copy": "按目标应用复制笔记：为文档、Notion、Slack 等生成合适格式，本地转换不改原文",
-    "I Have a Rock": "连接 Zotero 与 Obsidian：仅本机读取文献与批注图，不联网上传",
-    "Claude Style Enhance": "Claude Style 主题的配套插件：补齐文件卡片、按钮与列表等需代码实现的细节",
-    "Layer Base": "用 .layer 文件存多维表格与看板：16 种字段、公式、关联与汇总，表格看板双视图",
-    "Vim Editing Extensions": "给内置 Vim 模式补上引号与标签文本对象、三明治式增删替换和寄存器替换",
-    "Ask Your Notes": "把笔记或选中段落带进侧边栏问答，可接 OpenAI 兼容接口，不自动索引整个库",
-    "Attachment Cards": "把 PDF、Word 等文档嵌入压成可点的文件卡片，保留原生语法，点击即打开原文件",
-    # 2026-11-24: 24 hand-written descriptions from .github/needs-desc.md
-    "LAN Vault Sync": "局域网内多台设备直连同步笔记与附件，按字符合并双方编辑避免冲突，无需云端与服务器",
-    "MdAssetSync": "将外部 Markdown 文件导入笔记库，按其原始文件夹解析相对路径，把本地图片一并复制到附件目录",
-    "Merchart": "无需手写 Mermaid 语法，按缩进逐行填写节点并实时预览渲染，自动生成标识符并规范全角标点",
-    "Marimo Native": "在 Obsidian 内原生编辑响应式 Python 笔记本，连接本机运行时执行代码单元格并渲染图表和交互控件",
-    "Excerpt Collector": "选中任意笔记中的文字，一次操作即可复制并追加到预设的目标笔记中，原笔记内容保持不变",
-    "Rakkan": "用行内标记区分自己写的、AI 写的与他人引用的文字，按模型着色并在状态栏统计各部分占比",
-    "Life Map": "把笔记属性里的坐标、GeoJSON、CSV 与接口数据汇到一张地图上，支持多图层叠加、搜索筛选与地点聚合",
-    "Note Blog Publisher": "公私笔记同库共存，在文件浏览器逐篇切换公开状态，只提交公开笔记并推送 GitHub 仓库自动构建静态博客",
-    "Any Viewer": "在笔记中插入并预览任意文件，Word、Excel、PPT 可内嵌渲染，其他格式显示文件卡片并用系统应用打开",
-    "Rion Git": "在侧边栏查看改动列表、撰写提交信息并提交推送拉取，点击文件可查看差异对比与提交历史记录",
-    "simply-scroll-next": "记住每个笔记文件的滚动位置，重新打开时自动回到原处，从标题或块链接跳转则交由 Obsidian 定位",
-    "TaskNotes Countdown": "为 TaskNotes 任务的截止日期做倒计时，给出剩余步骤数、所需节奏、应开始日期以及正在等待的对象",
-    "Treehole Diary": "拉取树洞日记手机端发到邮箱的加密邮件，本地解密后按日期合并成库内的日记笔记",
-    "gogoga Table": "把笔记里的表格变成可点击编辑的表格视图，支持单元格配色、合并与公式列，文件内容仍是纯文本表格",
-    "HTML Coursebook": "自动识别含首页的本地网页项目文件夹，在文件列表中折叠成单个可点击文档，并用独立渲染器运行其中脚本",
-    "ARC Hover Sidebar": "像 ARC 浏览器那样，鼠标扫到窗口左边缘时侧边栏滑出，横向划过面板右边界后才收回",
-    "Editor-like Reading View": "阅读视图按编辑器的样子渲染，保留空行、缩进、行内空格以及引用与标注块内的空行缩进，不改动原笔记",
-    "VaultBranch": "在 Obsidian 桌面端内置 Git 版本控制，侧栏可暂存提交、拉取推送、对比编辑差异、解决冲突并浏览提交图",
-    "Co Notes": "把多个文件夹的笔记源放进同一日历视图，用颜色标出每天各来源是否有笔记，点击色块即可打开或新建",
-    "AutoGallery": "自动排布笔记中的图片，连续图片合成等高行，单图按比例定宽并可让文字环绕，排版参数写在图片标题里",
-    "Agent Terminal": "在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权",
-    "Virtual Mount": "在文件列表中把真实文件夹或单篇笔记挂载成虚拟子目录，文件不复制不移动，同一文件可出现在多处",
-    "EndNote Cite": "直接读取 EndNote 本地文献库，输入方括号加 @ 可自动补全插入引用，按样式实时渲染并导出文献",
-    "Plan to Day": "本地优先的任务与目标规划插件，把长期目标拆成年度、季度、月度、周计划，再把周目标转为今日任务",
-    # 2026-11-24: one more hand-written description (Chinese README, English metadata)
-    "Note Attachment Folder": "粘贴或拖入的附件自动存进与笔记同名的专属文件夹，笔记改名、移动或删除时同步文件夹与文章内链接",
-    # 2026-11-24 (batch 4): hand-written Chinese descriptions from .github/needs-desc.md
-    "Vellum": "按真机尺寸在库里画 App 界面草稿，每屏存成 JSON 交给 coding agent 改",
-    "Typefeel": "在 Obsidian 里用自带输入法练中文、粤语和英文打字，可拿笔记作练习文本",
-    "Load Image": "控制 Ctrl/Cmd+V 粘贴图片的存放位置，自动建目录，重名自动加序号",
-    "SlipStream": "把文件夹、标签或双链合集变成连续滚动的资料卡片流，可直接拖拽引用",
-    "PropCraft": "限定笔记范围后合并标签、重命名字段、批量加属性并规范化日期，零代码",
-    "Fluid Sidebar": "让手机版 Obsidian 的侧边栏像原生 App 一样跟手，笔记缩成圆角卡片推开",
-    "SVG Sticker": "给笔记、文件夹和 Make.md 空间贴上自定义 SVG 图标，可批量分配",
-    "Vivid": "把笔记变成可交互图表与数据大表，一键转成原生 .base 数据库和 .canvas 白板",
-    "Rich Property": "用下拉选择代替手动输入来编辑笔记属性，字段随笔记类型变化并标出违规值",
-    "Visible Git Graph": "把库的 Git 提交历史画成可交互提交图，点开看文件 diff，只读不改仓库",
-    "Lilium": "划词即查多语种词典，支持梵藏蒙等十七套转写方案，查词结果可导出为笔记",
-    "Daylight": "用时间轴、看板和项目页管理每日任务与工作时段，数据都存成 Markdown 笔记",
-    "Journal Partner": "自动高亮日记区的时间戳，用快速记录面板写入想法、图片、语音与待办",
-    "Bible Search and Reader": "在库内检索、阅读与投影多版本中文圣经，含注解串珠与多版本对照",
-    "Markdown Memos": "快速记录面板把每条备忘存成独立 Markdown 文件，可搜索、贴标签与加附件",
-    "Pick Me": "在笔记与 PDF 里选中即提问，批注存成独立 Markdown 文件，原文不改",
-    "Media Speed Enhancer": "给原生音视频播放器加后退前进与按住倍速，可自定义倍速菜单",
-    "Newsprint Paragraphs": "Newsprint 主题的配套插件，把不留空行的正文按段落分开显示，不改写笔记",
-    "Synology QuickSync": "通过群晖 File Station 与 QuickConnect 把笔记库双向同步到 NAS",
-    "Vault Cloud Sync": "用自己的 Cloudflare 账户自部署后端，把笔记与附件双向同步到手机电脑",
-    "Clowder Atlas": "用透镜与三维星图查看笔记的来源和链接，可让伴读猫猫讨论选段并写回",
-    "Image Flow Gallery": "把库内文章、图片与视频以瀑布流预览，支持筛选、搜索与时间排序",
-    "Voice Diary Processor": "在 Windows 电脑上用本地 SenseVoice 把录音转成笔记，可选文字 API 整理",
-    "Voice Diary Recorder": "在 Obsidian 里录音并保存原始音频，交给电脑端插件本地转写",
-    # 2026-11-24: hand-written Chinese descriptions from .github/needs-desc.md
-    "Highlight Boost": "支持正文、行内代码与代码块高亮、语义预设与批注、跨笔记检索和摘录导出。",
-    "Bear Cursor": "为编辑器加入受 Bear 启发的红色 2px 插入光标，高度跟随当前行并柔和闪烁。",
-    "DeepSeek Vault Agent": "手机优先的 DeepSeek 助手，语音或拍照即可联网检索、读链接并自动写成笔记。",
-    "AI Curator": "为收藏夹做 AI 阅读分诊，推荐哪些值得精读，并把知识整理成带链接的 Markdown 笔记。",
-    "Markdown Format Tool": "粘贴时自动修复 LaTeX 公式格式，并可用配套网页工具预览、整理和导出 Markdown。",
-    "Memos Hub": "与 Memos 备忘双向同步，支持多账户、独立文件或每日日记存储、标签过滤与 AI 整理。",
-    "Vimflow": "Vimium 式键盘导航，支持连续滚动与字母定位跳转链接、按钮和侧栏项目。",
-    "VaultFetch": "用本机凭据从公开或私有 GitHub 仓库安装并更新 Obsidian 插件。",
-    "Category Workbench": "在原生侧栏工作台集中管理分类索引、模板、笔记前缀与标签关系，改动可先预览。",
-    "image-s3-upload": "把粘贴、拖拽和网络图片直接上传到 AWS S3 或兼容对象存储并替换链接。",
-    "Modular Calendar": "集成月、周、日、年历与时间轴，含农历、节气、节假日、周期笔记、任务与重复事项。",
-    "Export as Markdown": "调用本机 obsidian-export 命令行工具，把当前笔记、文件夹或整个仓库导出为纯 Markdown。",
-    "Knowledge Map": "用嵌套圆展示文件夹、笔记与标题的层级关系，连线呈现笔记间链接，支持缩放预览、拖拽调整布局并在设备间同步布局。",
-    "note-transit": "在右侧栏用 Markdown 卡片收纳选段，支持块引用与标题章节引用，可把选中文字移出原文并拖回正文插回。",
-    "Under the Sun": "订阅 RSS 与热榜生成可溯源的每日日报与合订本，支持话题跟踪、正文补全与按证据链拆解事实的 AI 解读。",
-    "Research Radar": "科研文献发现工作台，按主题、期刊与关键词筛选论文，支持手动翻译、Zotero 标记与 Agent 交接提示词。",
-    "Unresolved Link Helper": "跟随未解析内部链接时先弹出创建框，可指定笔记标题与存放目录，把链接文字并入别名并改写源笔记链接。",
-    "CSV Workbench": "在标签页内编辑 CSV 与 TSV 文件，可直接改单元格或源码与预览并排，列宽行高随内容自适应。",
-    "AI Note Agent": "侧边栏内与多家大模型对话，让 AI 直接读取、检索、新建与修改笔记，每次改动都有差异预览和撤销按钮。",
-    "Reading Ink": "在 Markdown 阅读视图用 Apple Pencil 手写圈画批注，笔迹存为库内文件，随笔记改名迁移。",
-    "Refactor Lens": "在编辑器内比对两版稿件，行内标出增删与段落搬移，可恢复删除文字、暂存灵感，并调用 Codex 改写。",
-    "LaTeX Super Converter": "一键把 AI 输出的不规范 LaTeX 改成可渲染写法，转换定界符并识别无定界符的裸公式，不动表格与代码块。",
-    "Dragon Scroll Home": "以古籍龙鳞装为灵感的首页插件，每个目录是一卷书、每篇笔记是一张竖排书页，悬停展开摘要、可展开子卷并搜索定位。",
-    "Text Reference": "选中任意文字即可复制引用并粘贴进别的笔记，引文与出处合成行内链接，接入原生反向链接，原文改动时提示核对。",
-    "Mubu Mindmap": "把 Markdown 笔记转成幕布式思维导图，标题列表自动成树，正文表格图片不截断，调层级不改原文。",
-    "Storage Cleanup": "像手机存储空间一样查看仓库占用，按类目统计内容、插件数据与回收站大小，可清理大文件、0 字节文件与空文件夹。",
-    # 2026-11-24: hand-written Chinese descriptions from .github/needs-desc.md
-    "Native File Drag": "把文件面板中的笔记和附件直接拖到系统文件管理器或桌面应用中。",
-    "Private QR Sync": "在可信局域网内加密同步多台设备的笔记库，无需云服务器或账号。",
-    "Murmline": "在笔记库里写微博式短想法，每条最多 140 字并按时间线排列。",
-    "Workspace File Redirect": "把工作区布局文件改写到笔记库之外，避免网盘反复同步与冲突副本。",
-    "Just Vertical Tabs Resize": "为纵向标签栏增加拖动调宽，并记住上次调整的宽度。",
-    "Grove Reader": "支持多种电子书格式的阅读与划线批注，一键生成可回跳原文的笔记。",
-    "Diary Cards": "把每日笔记呈现成卡片，支持照片月历、心情记录与快速记录。",
-    "Sub Page": "在侧栏把笔记组织成可展开的页面树，正文可用列表或卡片展示子页面。",
-    "RowStitch": "在表格视图中批量选中笔记组合属性规则，预览确认后再应用。",
-    "3D Model Gallery": "在笔记中直接查看三维模型，可浏览同目录模型并播放动画与骨架。",
-    "Knowledge Base Manager": "在同一仓库中管理多个独立知识库，各自带目录、模板、检验规则和 Git 历史。",
-    "Vault Archive": "把长期未修改的笔记及附件按原目录归档到另一个库，减轻同步负担。",
-    "Note Journal Companion": "整合图片管理、文件后缀配色、可编辑 Markdown 思维导图与日志式 AI 助手的小型笔记插件。",
-    "Vault Quote": "把本地知识库接成 AI 编码助手的只读参考资料，可检索笔记、提取编码规则并生成带来源的上下文摘要。",
-    "Monthly Markdown Calendar": "轻量月历插件，数据存于普通 Markdown 文件，桌面双栏、手机单列显示，点击日期用原生编辑器打开。",
-    "RecordNote": "把录音转写成 Markdown，并生成摘要、待办清单与改进建议，支持多种转写与整理服务。",
-    "TikZ Native": "调用本机 LaTeX 把 TikZ 代码块渲染成 SVG 图形，支持深色模式透明图与自动 PDF 转 SVG 回退。",
-    "PDF++ Region Editor": "拖动调整已有 PDF++ 矩形选区，并同步更新 Markdown 链接与 Excalidraw 图片裁切。",
-    "External Vault": "直接编辑库外的 Markdown 笔记，图片自动存到库外附件目录，并支持库内与库外笔记的一键搬运。",
-    "Book Media Editor": "在实时阅览中编辑折叠块、选中文字添加批注并互相回复，数据保存在当前 Markdown 笔记中。",
-    "Typora Keymap": "把 Typora 的编辑快捷键搬到 Obsidian，支持标题快捷键再按一次退回正文以及标题升降级。",
-    "Count By MSWord": "调用本机 Microsoft Word 统计笔记的字数、字符数与段落数，并把当前笔记另存为 Word 文档。",
-    "Vault Dock": "在侧边栏为每个已登记仓库生成磁贴，点击即可一键切换仓库并把对应窗口调到前台。",
-    "Novel Writer AI": "全流程 AI 长篇小说创作系统，在 Obsidian 内完成构思、大纲、设定管理、正文生成与质量复盘。",
-    # 2026-11-24: hand-written Chinese descriptions from .github/needs-desc.md
-    "Diff Sync (WebDAV)": "基于 WebDAV 的块级差分同步，只传输变化的数据块，改名零成本，冲突双方内容都保留。",
-    "Semantic Map": "把 Markdown 笔记编码成向量并缓存，在当前笔记周围显示最相关的笔记关系图谱。",
-    "Struct LaTeX": "基于解析树的 LaTeX 编辑，支持按层级整块删除公式结构、光标跳转与内联实时渲染。",
-    "GitHub Relay": "把 GitHub 仓库目录挂进 Obsidian 离线写笔记，重连后同步，还能把整个库存成快照。",
-    "Note Agent": "接入自有大模型，集侧边栏对话、仓库级 Agent、Diff 预览编辑、行内补全与本地语义检索。",
-    "Figure Suite": "用几行文本画算法与数据结构示意图，实时预览后导出 PNG 或 SVG 插回笔记，可随时再编辑。",
-    "Dora Dashboard": "本地优先的看板首页，安排待办与项目、习惯打卡、写日记和整理阅读摘录与财务记录。",
-    "Canvas Joy": "在原生 Canvas 上提供 Heptabase 风格的笔记卡、分区、思维导图、聚焦模式与画布内搜索。",
-    "Quark Note Sync": "通过夸克网盘在 Windows 与 Android 之间直接同步笔记，无需电脑中转或常驻辅助服务。",
-    "Doc to Note": "把 PDF、Word、PPT 和图片拖进来抽取正文生成笔记，原文件入库嵌入，新笔记落到收件箱。",
-    "Code Block Toolkit": "给围栏代码块加上语言自动补全、复制按钮、行号、折叠与智能选区，编辑体验接近 Typora。",
-    "Lacan Translation Helper": "阅读拉康研讨班法文原译文的助手，支持法中双语对照、逐段编辑、章节笔记与法语查词。",
-    "Inkstone PDF": "在 Obsidian 内直接手写批注 PDF，支持压感、图层、布尔橡皮与撤销重做，原文件不被改动。",
-    "Feishu Document Layout": "提供接近飞书文档的排版：编号标题、多级嵌套列表、任务状态、列宽可调表格与带图注图片行。",
-    "HTML External Opener": "让 Markdown 笔记里的本地 HTML 链接用系统默认程序或指定浏览器在外部打开。",
-    "Outline Motion": "让编辑器里的行在折叠、展开、移动、缩进时平滑滑动，光标移动也带过渡动画。",
-    "Writing Dashboard": "在侧边栏用年度热力图和月度趋势统计本地写作进度，编辑时实时显示字数。",
-    "Homebound WebDAV": "把加密后的笔记与附件同步到自建 WebDAV 服务器，多个库各用一把独立密钥。",
-    "OneNote Like Navigator": "以 OneNote 风格浏览文件夹，左栏显示子目录右栏显示直属笔记，可直接管理真实文件。",
-    "Folder Focus Collapse": "笔记被激活时收拢无关目录，把当前文件行定位到稳定位置并高亮显示。",
-    "Alt Quick Keys": "用 Alt 组合键插入 Markdown 符号、上下跳行、逐字扩选和补全双链模板。",
-    "Zhushroom Calendar": "在标签页打开完整日历，含周月年视图、课程表、DDL 倒计时、习惯打卡与每日复盘。",
-    "LAN Sync": "零配置的局域网双向同步，电脑做服务端、手机做纯客户端，无需账号或云端。",
-    "Merged Table": "创建并编辑带合并单元格的表格，也能把已有普通 Markdown 表格转换成可合并表格。",
-    "Wujie Translate": "选中笔记文字即可翻译或查英文单词，弹出带音标释义的英汉词典卡片。",
-    "Mermaid Standard": "接管 Obsidian 自研的 Pele 渲染引擎，改用官方 mermaid，使主题与外观配置重新生效。",
-    "Census": "跟踪关注的插件与主题下载量，在侧栏显示近 30 天曲线、合计与占比条。",
-    # 2026-11-24: hand-written Chinese descriptions from .github/needs-desc.md
-    "Transfer LaTeX from AI": "一键把 AI 回复里的 LaTeX 公式转成 Obsidian 能渲染的 MathJax 语法。",
-    "fakecard": "从笔记生成间隔重复卡片，卡片单独存在库内文件夹，原始笔记只读不会被改动。",
-    "WeChat Layout": "在 Obsidian 里给公众号文章套用六套排版风格，图文一起复制到公众号编辑器。",
-    "LifePilot": "在 Obsidian 里制定每周学习计划、记录每日习惯打卡与行动成果，并查看分数和复盘报告。",
-    "yuhanbo-autocomplete": "中文优先的离线自动补全插件，支持词语短语、笔记双链、属性与自定义词库。",
-    "Yishi": "本地任务工作台，按待办、进行中、已完成三列管理项目与最多三级的子任务。",
-    "DuoAI Assistant": "自定义大模型接口地址与密钥，在笔记里完成续写、总结、翻译、润色和光标停留自动续写。",
-    "Vault Catalog and Guides": "侧边栏实时列出已安装插件，自动维护插件目录总览，并为每个插件生成中文使用指南。",
-    "Vault Doctor": "扫描笔记库的九类健康问题如失效链接、未引用资源与重复文件，安全清理并顺带压缩图片。",
-    "Moye Notes": "在库内手写批注 PDF、创建手写笔记本，批注单独保存并能导出带标注的 PDF 副本。",
-    "Guanlan": "把公众号、YouTube、B 站等订阅更新汇入库内，可选读、收藏，并一键交给 AI Agent 整理。",
-    "Day Planner Apple Sync": "把 Day Planner 的日程先预览再逐条同步到苹果提醒事项和可选日历，无需同步整个库。",
-    "Note Galaxy": "三维笔记关系图，笔记化作星体绕黑洞运转，带仪表盘与辉光特效，界面支持简体中文。",
-    "Better Folder Notes": "把任意一篇笔记变成某个文件夹的目录页，可展开层级、拖动排序并就地新建文件。",
-    "Hidamari": "输入标记即可生成 Markdown 待办框，还可选用自己的 GitHub 私有仓库在多端同步笔记。",
-    "Chat Log Render": "把微信、QQ 等原始聊天记录粘进 chat 代码块，阅读视图里自动渲染成聊天气泡卡片。",
-    "Quick Date Entry": "在编辑器里输入触发字符弹出日历和常用日期，用键盘快速插入指定格式的日期。",
-    "Anki Flashcard Sync Pro": "把笔记里的填空、问答、选择题、代码练习与图像遮挡卡片同步到 Anki，并用笔记 ID 精确关联。",
-    "Meeting Recorder": "在 Obsidian 里一键录制系统声音与麦克风，生成实时逐字稿，并把截图投影片按时间轴对齐到对应语句。",
-    "DuoAI-Agent-hub": "侧边栏调用千问办公、Qoder、Claude Code、Codex、豆包等 Agent 操作笔记库，操作前分级确认。",
-    "Screenplay MD": "按 Tab 轮换场景、镜头、动作、人物、对白等剧本行类型，用原生 Markdown 书写并可导出 Word、PDF。",
-    "Wolai Migration": "把 wolai 导出的 HTML ZIP 拖入即可迁移笔记，重建子页面层级、分栏折叠与表格，并附带图片附件和内链。",
-    "Strongbox": "把选中的文字、文件连附件、文件夹或整个库在磁盘上加密为密文，解锁后搜索双链照常可用。",
-    "InkNote Highlight": "为中文笔记做结构化语法高亮，自动区分书名号、引号、章节标题、键值对、序号与日期并分层配色。",
-    "Todolite": "在笔记库内用看板管理任务与卡片，跟踪待办、习惯打卡、截止日期月历和 Agent 交接记录，数据本地保存。",
-    "yuhanbo-editing": "桌面端编辑增强：快捷键切换标题与格式、批量转内部链接、简繁标点转换，还能把剪贴板表格粘贴为 Markdown。",
-    "Right-click Menu": "整理编辑器右键菜单：自动收集出现过的菜单项供你隐藏，也可把常用命令固定到菜单顶部并加分隔线。",
-    "Pineapple Cantonese Listening": "粤语播客精听插件：逐句自动标粤拼、点词查义与生词本，支持单句循环、跟读录音和字幕搜索。",
-    "flomo Link Preview": "在阅读视图预览 flomo 的 MEMO 链接正文，保留 Markdown 原文不变，缓存后可离线查看。",
-    "Selection Comments": "给选中文字或整篇笔记添加评论讨论，引用、回复与解决状态存在侧栏本地，原始 Markdown 保持完整。",
-    "115 Cloud": "在侧边栏浏览管理 115 网盘，并经带令牌校验的本地 MCP 端点把读写工具安全地开放给你的 Agent 调用。",
-    "Doubao Sync": "把豆包对话同步为本地 Markdown 笔记，支持网页登录、手动与定时同步、取消任务和最近 30 天同步日志。",
-    "Blueee Notes": "在多台设备间加密同步所选笔记、附件与插件清单，支持仅拉取、仅推送或双向同步并能自动合并冲突。",
-    "Noctilucent": "为 PDF、Office 与 Markdown 阅读视图提供自由高亮和批注卡片，批注以可移动便签贴近原文展开。",
-    "Health Record": "侧边栏一键记录睡眠与自定义习惯，按日周月复盘，数据全部写成库内 Markdown 文件，可手工编辑。",
-    "Formula to Note": "把含公式、符号表和图片的 ChatGPT 回复粘贴成 Obsidian 笔记，自动补好公式定界符并还原两列符号表。",
-    # 2026-11-24: hand-written Chinese descriptions from .github/needs-desc.md
-    "AgentLens Social Importer": "把 TikTok、小红书等平台的公开帖子存为带来源链接的 Markdown 笔记，需 AgentLens 账号。",
-    "Word Mode": "像用 Word 一样编辑笔记，提供功能区工具栏和表格、公式、图表编辑器，文件仍保存为纯 Markdown。",
-    "Oh Zhiyuan": "整合日历、文件导航、大纲、代码高亮、文字样式和 macOS 终端入口等模块，可分别启用。",
-    "Module Host": "从库内目录加载并热重载本地 JavaScript 脚本模块，无需编译打包，支持生命周期清理和密钥读取。",
-    "Fluent 2 Windows Native": "在 Windows 11 上启用 Mica 等原生窗口材质，并同步系统主题色，配合 Fluent 2 主题。",
-    "Moyu Mode": "把网页作为工作区标签打开，鼠标离开网页即自动切回笔记，悬停标签头可返回网页。",
-    "PDFmark": "在库内阅读和批注 PDF，支持高亮、手写、形状和便签，批注可导出为 Markdown 笔记或写入 PDF。",
-    "Markmap Preview": "在独立窗格中把当前笔记预览为可交互的 Markmap 思维导图，随编辑实时更新，可缩放和折叠节点。",
-    "better-calender": "在右侧栏显示月历，有日记的日期带圆点，点击日期即可打开或按自定义路径格式新建日记。",
-    "SyncMedic": "在本机解析 Remotely Save 和 LiveSync 日志，匹配已知同步故障并给出证据与修复步骤。",
-    "Lock Text for AI": "选中已定稿的段落加锁并高亮，锁定标记写入 Markdown 源码，供 AI 改稿时识别并保留。",
-    # 2026-11-29: hand-written Chinese descriptions from .github/needs-desc.md
-    "Pimate": "在库内嵌入 Pi Coding Agent 与 Antigravity CLI，不离编辑器即可对话、改文件和执行命令。",
-    "Vault Content Sync": "将本地笔记库与 WebDAV 目录做内容比对，支持逐段合并冲突并确认后再提交同步。",
-    "Pure Mind Map": "基于标准 Markdown 文件创建和编辑交互式思维导图，支持在导图视图与源码间一键切换。",
-    "OM Dashboard": "把 Obsidian 变成个人工作台首页，支持时间问候、全局搜索，以及笔记、项目与任务统计。",
-    "Memos Bridge": "同步自托管 Memos 笔记与附件到库内，兼容新版 /api/memos 与旧版 /api/v1 接口。",
-    "Qing Shan Workbench": "提供可缩放搜索的 Mermaid 图表灯箱（支持导出 SVG/PNG），以及支持冻结筛选的虚拟宽表工作台。",
-    "Let It Colorful": "用原生行内 HTML 为文字添加或清除前景色与背景色，支持自定义色板，无需额外 CSS。",
-    "KnowFlow": "用 AI 整理网页剪藏与学习笔记，自动生成摘要与练习题，并支持每日复习追踪进度。",
-    "Feishu Lite Blocks": "在实时预览与阅读视图中提供飞书风格的段落间距、软换行及快捷插入工具栏，自带中文界面。",
-    "Meeting Notes Everywhere": "自动汇总各项目下的 meetings 目录，一键挑选目标目录并创建新的会议笔记。",
-    "Inline HTML": "将 Markdown 笔记导出为带内联 CSS 的独立 HTML 文档，内置微信公众号等排版预设。",
-    "Knowledge UI": "把 Markdown 中的 kui 代码块渲染为可交互图表、公式、滑块和步进器等组件。",
-    "TickBullet": "在列表项输入短横线连按空格即可插入时间戳，继续按空格在短/长格式间切换并沿用同级格式。",
-    "Table Scale": "拖拽边缘即可自由调宽或整体缩放 Markdown 表格与公式，并记住每张表格的缩放布局。",
-    "Minimal Text AI": "用 AI 对笔记或选区做排版、润色与翻译，有文字增删时先在原位预览差异再确认写入。",
-    "Better Line Breaks": "带来 Typora 式换行体验：回车分段、Shift+Enter 软换行、段首干净退格及纯文本自动分段。",
-    "TODO": "侧边栏轻量任务管理器，直接读写库内复选框任务，提供「我的一天」与日历视图，兼容 Tasks 语法。",
-    "Lockscape": "桌面端密码锁屏插件，支持启动、闲置、切窗口和系统锁屏时自动遮罩，内置主题与离线小游戏（不加密文件）。",
-    "File Explorer Depth Controls": "在文件列表增加层级按钮，一键将文件夹树展开或折叠到指定深度，并可保留当前笔记路径展开。",
-    "yuhanbo-opencode": "在侧边栏集成 OpenCode 与库内笔记对话、检索及改写选区，付费版另含定时任务与邮件通知。",
-    "larkdoc-sync": "借助本地 lark-cli 将笔记、文件夹和 PDF 单向发布到飞书/Lark 文档并保持更新。",
-    "Graph Node Colors": "搜索并多选笔记批量设为同色原生图谱颜色组，方便管理全局图谱分组，界面为简体中文。",
-    "OneDrive Quick Sync": "桌面与移动端直连微软 OneDrive 同步笔记库，采用 QuickXorHash 双向校验与设备码登录。",
-    "Float Search Window": "在当前笔记上方浮窗打开原生搜索并实时预览结果，双击 Shift 快速搜索且优化中文输入法选词。",
-    "Reading Workflow": "用待读、在读、归档等状态管理剪藏与读书笔记，一键切换状态并自动同步 YAML 标签与目录。",
-    "Paper Bridge": "粘贴 arXiv、IEEE 链接或 DOI 自动生成论文阅读笔记，尝试抓取 PDF 与方法图，可选翻译摘要。",
-    "Typewriter Prelude": "桌面端打字机沉浸写作环境，结合 3D 打字机模型、纸张质感着色器、动态光影与合成击键音效。",
-    "Daily Notes Popup Calendar": "在左侧栏新增悬浮月历入口，适配当前主题，点击即可打开或创建日记、周记与月记。",
-}
+CURATED_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "curated.json")
 
-# Hand-verified section for the plugins that used to live in the catch-all
-# "其他工具" bucket. Keyword scoring is unreliable for these (their names/desc
-# barely overlap the section keywords), so they are pinned explicitly. Future
-# scans still fall back to classify_section() for anything not listed here.
-CURATED_SECTION = {
-    "obsidian-i18n": "效率与系统",
-    "obsidian-manager": "效率与系统",
-    "Chem": "学术与写作",
-    "Personal Assistant": "效率与系统",
-    "MindCanvas": "思维导图与阅读",
-    "Remember Settings Window": "效率与系统",
-    "Hans TW TTS": "娱乐与多媒体",
-    "Files Cooker": "效率与系统",
-    "AindentPaper": "学术与写作",
-    "China BRAT": "效率与系统",
-    "Password Protection": "效率与系统",
-    "Symbol Stripper": "效率与系统",
-    "obsidian-xiangqi": "娱乐与多媒体",
-    "Playdown": "思维导图与阅读",
-    "MySecret": "效率与系统",
-    "Bucket Sidebar": "界面与视图增强",
-    "Tag Graph": "链接与知识管理",
-    "Vault Pet": "娱乐与多媒体",
-}
+
+def _load_curated(path=CURATED_FILE):
+    """Load curated Chinese descriptions and pinned sections from curated.json."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        descs = data.get("descriptions") if isinstance(data, dict) else {}
+        secs = data.get("sections") if isinstance(data, dict) else {}
+        return (
+            descs if isinstance(descs, dict) else {},
+            secs if isinstance(secs, dict) else {},
+        )
+    except Exception as exc:
+        print(f"warning: could not load {path}: {exc}", file=sys.stderr)
+        return {}, {}
+
+
+CURATED_DESC, CURATED_SECTION = _load_curated()
+
+LLM_DEFAULT_URL = "https://models.github.ai/inference/chat/completions"
+LLM_DEFAULT_MODEL = "openai/gpt-4o-mini"
+
+
+def generate_chinese_desc(name, raw_desc, readme_text=None, max_len=60):
+    """Use an OpenAI-compatible chat endpoint (GitHub Models by default) to
+    draft a concise Chinese description for plugins that would otherwise park
+    in needs-desc.md. Opt-in via ENABLE_LLM_DESC=1; degrades to None on any
+    error or validation failure so the scan never breaks."""
+    if os.environ.get("ENABLE_LLM_DESC", "").strip().lower() not in ("1", "true", "yes"):
+        return None
+    api_key = (os.environ.get("LLM_API_KEY") or os.environ.get("GITHUB_TOKEN") or "").strip()
+    if not api_key:
+        return None
+    api_url = (os.environ.get("LLM_API_URL") or LLM_DEFAULT_URL).strip()
+    model = (os.environ.get("LLM_MODEL") or LLM_DEFAULT_MODEL).strip()
+    timeout = int(os.environ.get("LLM_TIMEOUT", "20"))
+
+    excerpt = (readme_text or "").strip()[:1500]
+    user_prompt = (
+        f"插件名：{name}\n"
+        f"上游简介：{(raw_desc or '').strip()}\n"
+        f"README 节选：\n{excerpt}\n\n"
+        "请用一句简洁、客观的简体中文概括该 Obsidian 插件的核心用途："
+        "不超过 55 字，以句号结尾，不要包含插件名、版本号、安装步骤、Markdown 格式或竖线符号。"
+    )
+    payload = {
+        "model": model,
+        "temperature": 0.2,
+        "max_tokens": 120,
+        "messages": [
+            {
+                "role": "system",
+                "content": "你是 Obsidian 中文插件清单维护者，只输出一句不超过 55 字的简体中文插件简介，不要加任何前缀或解释。",
+            },
+            {"role": "user", "content": user_prompt},
+        ],
+    }
+    try:
+        resp = requests.post(
+            api_url,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+                "Accept": "application/json",
+            },
+            json=payload,
+            timeout=timeout,
+        )
+        if resp.status_code != 200:
+            print(f"llm-desc: HTTP {resp.status_code} for {name}, falling back to needs-desc", file=sys.stderr)
+            return None
+        body = resp.json()
+        content = (
+            body.get("choices", [{}])[0]
+            .get("message", {})
+            .get("content", "")
+        )
+    except Exception as exc:
+        print(f"llm-desc: request failed for {name}: {exc}", file=sys.stderr)
+        return None
+
+    text_out = re.sub(r"\s+", " ", (content or "").strip())
+    text_out = text_out.strip("\"\'「」『』` ")
+    text_out = text_out.replace("|", "、")
+    if len(text_out) > max_len:
+        text_out = text_out[:max_len].rstrip("，,、；;：: ")
+    if description_problem(text_out):
+        return None
+    return text_out
 
 
 
@@ -2375,7 +1993,7 @@ def write_needs_desc_report(needs_desc):
         "改写为合格中文简介（不超过 80 字、纯中文、不含安装说明等残渣）的插件会停在",
         "这里：它们不进入 README，直到有人补一句描述。",
         "",
-        "补法：在 `.github/scripts/check_plugins.py` 的 `CURATED_DESC` 里加一行",
+        "补法：在 `.github/scripts/curated.json` 的 `descriptions` 里加一行",
         '`"<插件名>": "<一句话中文描述>",`，合入后下一轮扫描会自动把它放进',
         "「新插件观察区」。",
         "",
@@ -2583,6 +2201,11 @@ def run_scan(skip_stale=False):
         author_id = meta["full_name"].split("/")[0]
         base_desc = clean_desc_for_readme(desc, readme_text, name=name)
         problem = description_problem(base_desc)
+        if problem:
+            ai_desc = generate_chinese_desc(name, desc, readme_text)
+            if ai_desc and not description_problem(ai_desc):
+                base_desc = ai_desc
+                problem = None
         if problem:
             # An English or truncated cell is what made the list read like a
             # translation dump; park it and report it for a hand-written

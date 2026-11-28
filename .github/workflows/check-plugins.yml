@@ -18,11 +18,13 @@ jobs:
     # Direct pushes to main are the only write this pipeline performs; PR
     # creation was removed, so the token needs no other scope. actions:write
     # lets the trailing prune step retire superseded workflow runs;
-    # issues:write lets the trailing steps file/auto-close failure tickets.
+    # issues:write lets the trailing steps file/auto-close failure tickets;
+    # models:read lets the optional LLM fallback draft Chinese descriptions.
     permissions:
       contents: write
       actions: write
       issues: write
+      models: read
 
     steps:
       - uses: actions/checkout@v4
@@ -47,21 +49,11 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           HTTP_TIMEOUT: 30
           STALE_HTTP_TIMEOUT: 10
+          ENABLE_LLM_DESC: "1"
+          LLM_API_URL: ${{ vars.LLM_API_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
         run: python .github/scripts/check_plugins.py
-
-      - name: Commit cache-only update
-        # Cache changes without README changes are committed straight to the
-        # default branch so future runs stay incremental and create no PR noise.
-        if: steps.scan.outputs.cache_changed == 'true' && steps.scan.outputs.content_changed == 'false'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
-          git add .github/scripts/checked_plugins.json
-          git commit -m "chore: update checked plugin cache [skip ci]"
-          git push origin HEAD:${GITHUB_REF_NAME}
 
       - name: Apply changes to README
         id: apply
@@ -77,34 +69,6 @@ jobs:
           DROP_REPOS: ${{ steps.scan.outputs.drop_repos }}
         run: python .github/scripts/check_plugins.py --apply-readme
 
-      - name: Validate README before commit
-        if: steps.scan.outputs.content_changed == 'true'
-        run: python .github/scripts/check_plugins.py --validate
-
-      - name: Commit README changes directly
-        # Single-maintainer repo: every scan result is committed straight to the
-        # default branch. Review-tier rows now go to the "新插件观察区" section
-        # instead of a theme table, and promotion out of / expiry from that zone
-        # is decided by --apply-readme itself, so the pipeline has no human gate
-        # at any point and there is nothing for the maintainer to merge or close.
-        if: steps.scan.outputs.content_changed == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
-          git add README.md OBSERVE.md
-          if git diff --cached --quiet; then
-            # Scan said content changed but apply landed as a no-op (e.g. a
-            # candidate dropped late). Skip instead of crashing on an empty
-            # commit; leftover cache files are swept by the freshness step.
-            echo "no README changes to commit"
-          else
-            git commit -m "${{ steps.apply.outputs.pr_title }} [skip ci]"
-            git push origin HEAD:${GITHUB_REF_NAME}
-          fi
-
       - name: Refresh freshness markers
         # Mark archived / long-dormant plugins from live repo metadata. Runs
         # every scheduled scan; results are cached 7 days so it stays well
@@ -115,45 +79,36 @@ jobs:
           HTTP_TIMEOUT: 30
         run: python .github/scripts/check_plugins.py --freshness-readme
 
-      - name: Validate README after freshness refresh
-        # Freshness markers (and the new per-row '最后更新' badge) rewrite the
-        # README; validate the table structure before committing so a bad render
-        # can never be pushed to main.
+      - name: Validate README and OBSERVE before commit
+        # Single gate right before the atomic commit so a bad render can never
+        # be pushed to main.
         run: python .github/scripts/check_plugins.py --validate
 
-      - name: Commit needs-desc backlog
-        # Rows parked for a hand-written description never reach the README, and
-        # the run summary page is ephemeral. Keep the list in a tracked file so
-        # the backlog stays visible (and workable) between scans.
+      - name: Commit all scan updates atomically
+        # Consolidate README, OBSERVE, needs-desc backlog, freshness cache, and
+        # checked plugin cache into a single atomic commit per scan cycle so
+        # git history stays clean and partial pushes cannot happen.
         env:
           GH_TOKEN: ${{ github.token }}
+          CONTENT_CHANGED: ${{ steps.scan.outputs.content_changed }}
+          CACHE_CHANGED: ${{ steps.scan.outputs.cache_changed }}
+          PR_TITLE: ${{ steps.apply.outputs.pr_title }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git remote set-url origin https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
-          git add .github/needs-desc.md
+          git add README.md OBSERVE.md .github/needs-desc.md .github/scripts/freshness_cache.json .github/scripts/checked_plugins.json
           if git diff --cached --quiet; then
-            echo "no needs-desc changes to commit"
+            echo "no scan changes to commit"
           else
-            git commit -m "chore: refresh needs-desc backlog [skip ci]"
-            git push origin HEAD:${GITHUB_REF_NAME}
-          fi
-
-      - name: Commit README + freshness cache
-        # Capture marker updates (and the rolling freshness cache) in the same
-        # branch. Skips the commit when nothing actually changed, so routine
-        # scans stay quiet.
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
-          git add README.md OBSERVE.md .github/scripts/freshness_cache.json .github/scripts/checked_plugins.json
-          if git diff --cached --quiet; then
-            echo "no freshness/cache changes to commit"
-          else
-            git commit -m "chore: refresh archived/dormant plugin markers [skip ci]"
+            if [ "$CONTENT_CHANGED" = "true" ] && [ -n "$PR_TITLE" ]; then
+              MSG="${PR_TITLE} [skip ci]"
+            elif [ "$CACHE_CHANGED" = "true" ]; then
+              MSG="chore: refresh plugin cache and freshness markers [skip ci]"
+            else
+              MSG="chore: refresh freshness markers and needs-desc backlog [skip ci]"
+            fi
+            git commit -m "$MSG"
             git push origin HEAD:${GITHUB_REF_NAME}
           fi
 
@@ -175,8 +130,8 @@ jobs:
           fi
 
       - name: Close failure ticket on success
-        # The prune step deletes failed runs at the next successful scan, so a
-        # tracking issue is the only durable record of a failure. Close it here.
+        # The prune step deletes old scan runs, so a tracking issue is the
+        # durable record of a failure. Close it here.
         if: success()
         env:
           GH_TOKEN: ${{ github.token }}
@@ -186,16 +141,16 @@ jobs:
             gh issue close "$existing" --repo "${{ github.repository }}" --comment "最近一轮扫描成功，本工单自动关闭。"
           fi
 
-      - name: Prune old workflow runs
-        # Sweeps every completed run except this one, so the Actions page
-        # stays at a single entry between scans. Deletion is permanent and
-        # idempotent; the index can lag behind the 204s.
+      - name: Prune old scan workflow runs
+        # Only prune completed runs of check-plugins.yml itself, keeping the
+        # latest 5 completed runs plus the current run, so Tests and Recheck
+        # histories remain intact for debugging.
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           KEEP=${{ github.run_id }}
-          gh api "repos/${{ github.repository }}/actions/runs?per_page=100" --paginate \
-            --jq '.workflow_runs[] | select(.id != '"$KEEP"') | select(.status == "completed") | .id' \
+          gh api "repos/${{ github.repository }}/actions/workflows/check-plugins.yml/runs?per_page=100" --paginate \
+            --jq '[.workflow_runs[] | select(.id != '"$KEEP"') | select(.status == "completed") | .id][5:][]' \
           | while read -r id; do
               gh api -X DELETE "repos/${{ github.repository }}/actions/runs/$id" > /dev/null 2>&1 || true
             done

@@ -1,0 +1,60 @@
+name: PR Plugin Preview
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "OBSERVE.md"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate plugin preview
+        id: preview
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python .github/scripts/pr_preview.py --base "${{ github.base_ref }}" --fetch-meta > /tmp/pr_preview.md
+          if [ -s /tmp/pr_preview.md ]; then
+            cat /tmp/pr_preview.md >> "$GITHUB_STEP_SUMMARY"
+            echo "has_preview=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_preview=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Post or update PR comment
+        if: steps.preview.outputs.has_preview == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          MARKER="<!-- awesome-obsidian-zh-pr-preview -->"
+          EXISTING=$(gh api "repos/${{ github.repository }}/issues/${PR_NUMBER}/comments" \
+            --jq '.[] | select(.body | contains("'"$MARKER"'")) | .id' | head -n 1 || true)
+          if [ -n "$EXISTING" ]; then
+            gh api -X PATCH "repos/${{ github.repository }}/issues/comments/${EXISTING}" \
+              -F body=@/tmp/pr_preview.md || echo "::notice::Skipped updating comment (read-only fork token); preview is in Job Summary."
+          else
+            gh api -X POST "repos/${{ github.repository }}/issues/${PR_NUMBER}/comments" \
+              -F body=@/tmp/pr_preview.md || echo "::notice::Skipped posting comment (read-only fork token); preview is in Job Summary."
+          fi

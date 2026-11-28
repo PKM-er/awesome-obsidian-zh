@@ -4,7 +4,7 @@ on:
   pull_request:
     paths:
       - ".github/scripts/**"
-      - ".github/workflows/ci.yml"
+      - ".github/workflows/**"
       - "ruff.toml"
       - "requirements.txt"
       - "README.md"
@@ -13,7 +13,7 @@ on:
     branches: [main]
     paths:
       - ".github/scripts/**"
-      - ".github/workflows/ci.yml"
+      - ".github/workflows/**"
       - "ruff.toml"
       - "requirements.txt"
       - "README.md"
@@ -40,10 +40,15 @@ jobs:
       - name: Run unit tests
         run: python -m unittest discover -s .github/scripts -p "test_*.py" -v
 
-      - name: Lint (undefined names, unused imports, duplicate dict keys)
+      - name: Lint Python (undefined names, unused imports, duplicate dict keys)
         run: |
           pip install "ruff==0.17.3"
           ruff check --no-cache .github/scripts
+
+      - name: Lint GitHub Workflows (actionlint)
+        run: |
+          curl -fsSL "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz" | tar -xz -C /tmp actionlint
+          /tmp/actionlint
 
       - name: Validate README
         run: python .github/scripts/check_plugins.py --validate
