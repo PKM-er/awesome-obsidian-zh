@@ -6804,5 +6804,29 @@
     "ok": true,
     "full_name": "Soren-ac/MindBraid",
     "checked_at": "2026-11-29T01:53:22.499137+00:00"
+  },
+  "ouatis/obsidian-desklamp": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-11-21T11:05:24Z",
+    "ok": true,
+    "full_name": "ouatis/obsidian-desklamp",
+    "checked_at": "2026-11-29T07:30:59.463104+00:00"
+  },
+  "Soren-ac/MindBraid": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-11-28T18:21:07Z",
+    "ok": true,
+    "full_name": "Soren-ac/MindBraid",
+    "checked_at": "2026-11-29T07:30:59.723007+00:00"
+  },
+  "menomemo/obsidian-better-folder-notes": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-11-19T16:09:49Z",
+    "ok": true,
+    "full_name": "menomemo/obsidian-better-folder-notes",
+    "checked_at": "2026-11-29T07:30:59.742901+00:00"
   }
 }
