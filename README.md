@@ -276,6 +276,8 @@
 | --- | --- | --- |
 | [Skill Switchboard](https://github.com/ouatis/obsidian-skill-switchboard) | `ouatis` | 在 Obsidian 里维护技能，并分发到各 agent 运行时 |
 
+> 新收录的插件候选池已移出首页，见 [OBSERVE.md](OBSERVE.md)。
+
 ## 精选中文主题
 
 |主题|作者|一句话介绍|
