@@ -96,7 +96,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git add README.md OBSERVE.md .github/needs-desc.md .github/scripts/freshness_cache.json .github/scripts/checked_plugins.json
           if git diff --cached --quiet; then
             echo "no scan changes to commit"
@@ -109,7 +109,7 @@ jobs:
               MSG="chore: refresh freshness markers and needs-desc backlog [skip ci]"
             fi
             git commit -m "$MSG"
-            git push origin HEAD:${GITHUB_REF_NAME}
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 
       - name: Dispatch the README recheck
