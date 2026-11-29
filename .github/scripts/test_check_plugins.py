@@ -361,13 +361,13 @@ def fake_gh_get(url):
     if url == "https://api.github.com/repos/good/plugin/contents/README.md":
         return {"content": base64.b64encode("很棒的中文文档".encode()).decode()}
     if url == "https://api.github.com/repos/good/plugin":
-        return {"topics": ["obsidian"], "description": "中文插件说明文字", "stargazers_count": 500, "pushed_at": "2026-07-01T00:00:00Z", "full_name": "good/plugin", "html_url": "https://github.com/good/plugin"}
+        return {"topics": ["obsidian"], "description": "中文插件说明文字", "stargazers_count": 500, "pushed_at": (cp.utcnow() - timedelta(days=15)).strftime("%Y-%m-%dT00:00:00Z"), "full_name": "good/plugin", "html_url": "https://github.com/good/plugin"}
     if url == "https://api.github.com/users/good":
         return {"location": "Shanghai, China"}
     if url == "https://api.github.com/repos/good/plugin/releases?per_page=5":
-        return [{"published_at": "2026-06-01T00:00:00Z", "assets": [{"download_count": 2000}]}]
+        return [{"published_at": (cp.utcnow() - timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z"), "assets": [{"download_count": 2000}]}]
     if url == "https://api.github.com/repos/weak/plugin":
-        return {"topics": [], "description": "random plugin", "stargazers_count": 2, "pushed_at": "2026-07-01T00:00:00Z", "full_name": "weak/plugin", "html_url": "https://github.com/weak/plugin"}
+        return {"topics": [], "description": "random plugin", "stargazers_count": 2, "pushed_at": (cp.utcnow() - timedelta(days=15)).strftime("%Y-%m-%dT00:00:00Z"), "full_name": "weak/plugin", "html_url": "https://github.com/weak/plugin"}
     if url == "https://api.github.com/repos/weak/plugin/contents/":
         return [{"name": "README.md", "type": "file"}]
     if url == "https://api.github.com/repos/weak/plugin/contents/README.md":
@@ -383,7 +383,7 @@ def fake_gh_get(url):
         # Chinese, but too short to yield a usable summary line (<5 chars).
         return {"content": base64.b64encode("你好世界".encode()).decode()}
     if url == "https://api.github.com/repos/broken/plugin":
-        return {"topics": [], "description": "npm install broken", "stargazers_count": 40, "pushed_at": "2026-07-01T00:00:00Z", "full_name": "broken/plugin", "html_url": "https://github.com/broken/plugin"}
+        return {"topics": [], "description": "npm install broken", "stargazers_count": 40, "pushed_at": (cp.utcnow() - timedelta(days=15)).strftime("%Y-%m-%dT00:00:00Z"), "full_name": "broken/plugin", "html_url": "https://github.com/broken/plugin"}
     if url == "https://api.github.com/users/broken":
         return {"location": "Beijing, China"}
     # English metadata, Chinese README (issue 36's shape). No locale dir, no
@@ -394,11 +394,11 @@ def fake_gh_get(url):
     if url == "https://api.github.com/repos/zhreadme/plugin/contents/README.md":
         return {"content": base64.b64encode((("这是一个课程表插件。" + "支持周次、单双周和调课。\n") * 30).encode()).decode()}
     if url == "https://api.github.com/repos/zhreadme/plugin":
-        return {"topics": [], "description": "a class timetable", "stargazers_count": 5000, "pushed_at": "2026-07-01T00:00:00Z", "full_name": "zhreadme/plugin", "html_url": "https://github.com/zhreadme/plugin"}
+        return {"topics": [], "description": "a class timetable", "stargazers_count": 5000, "pushed_at": (cp.utcnow() - timedelta(days=15)).strftime("%Y-%m-%dT00:00:00Z"), "full_name": "zhreadme/plugin", "html_url": "https://github.com/zhreadme/plugin"}
     if url == "https://api.github.com/users/zhreadme":
         return {"location": ""}
     if url == "https://api.github.com/repos/zhreadme/plugin/releases?per_page=5":
-        return [{"published_at": "2026-06-01T00:00:00Z", "assets": [{"download_count": 2000}]}]
+        return [{"published_at": (cp.utcnow() - timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z"), "assets": [{"download_count": 2000}]}]
     return None
 
 
