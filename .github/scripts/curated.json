@@ -409,7 +409,22 @@
     "Reading Workflow": "用待读、在读、归档等状态管理剪藏与读书笔记，一键切换状态并自动同步 YAML 标签与目录。",
     "Paper Bridge": "粘贴 arXiv、IEEE 链接或 DOI 自动生成论文阅读笔记，尝试抓取 PDF 与方法图，可选翻译摘要。",
     "Typewriter Prelude": "桌面端打字机沉浸写作环境，结合 3D 打字机模型、纸张质感着色器、动态光影与合成击键音效。",
-    "Daily Notes Popup Calendar": "在左侧栏新增悬浮月历入口，适配当前主题，点击即可打开或创建日记、周记与月记。"
+    "Daily Notes Popup Calendar": "在左侧栏新增悬浮月历入口，适配当前主题，点击即可打开或创建日记、周记与月记。",
+    "MindBraid": "将 Markdown 笔记转为可交互编辑的思维导图，支持多种布局、主题、搜索与导入导出。",
+    "Novel View": "面向长篇小说写作的工作流插件，整合卷章管理、设定资料库、文字标记、查找替换与字数统计。",
+    "Publy": "预览 Markdown 笔记并投递至微信公众号草稿箱，支持本地排版检查与 3:4 卡片出图。",
+    "Sealed Note": "按需加密指定笔记或行内片段，密文保存在正文内，支持密码、TOTP 或恢复密钥解锁。",
+    "Table Studio": "带来 Notion 风格 Markdown 表格体验，支持拖拽列宽、冻结表头、着色转置及多格式复制。",
+    "Session Link Titles": "粘贴网址自动生成带标题的 Markdown 链接，请求受阻时可复用内置浏览器会话抓取标题。",
+    "Interactive HTML Embeds": "在笔记中嵌入完整 HTML 页面或指定交互面板，并可将面板参数保存进链接复用。",
+    "Vault Branch Sync": "桌面端调用系统 Git、移动端直连 GitHub 私有分支，实现跨设备审阅、暂存与同步笔记。",
+    "yuhanbo-ai-auto": "桌面端 AI 自动化插件，支持复用提示词生成文本与图片、检索笔记库及定时执行工作流。",
+    "Yuque Knowledge Base": "将库内文件夹升级为语雀风格知识库，提供隔离侧边栏、文档即目录嵌套与 .lakebook 导入。",
+    "Lite Sync": "自托管端到端加密同步方案，将多端笔记与附件同步至个人服务器并保留完整版本历史。",
+    "InkMark": "桌面端划线评论插件，评论独立存储不改动原文，提供可选本机 HTTP 接口供 AI 读写。",
+    "HTMLeditor+": "在 Obsidian 桌面端直接打开、预览并可视化编辑库内的 HTML 文档、表格与图表。",
+    "ThoughtNote Canvas": "增强原生 Canvas 白板，融合思维导图分支、自由排版卡片与段落批注，并附带配套主题。",
+    "Git Simplified Chinese": "Obsidian Git 插件的简体中文配套汉化包，覆盖源代码管理侧边栏、菜单、设置与命令面板。"
   },
   "sections": {
     "obsidian-i18n": "效率与系统",
