@@ -397,6 +397,8 @@ def fake_gh_get(url):
         return {"topics": [], "description": "a class timetable", "stargazers_count": 5000, "pushed_at": (cp.utcnow() - timedelta(days=15)).strftime("%Y-%m-%dT00:00:00Z"), "full_name": "zhreadme/plugin", "html_url": "https://github.com/zhreadme/plugin"}
     if url == "https://api.github.com/users/zhreadme":
         return {"location": ""}
+    if url == "https://api.github.com/repos/broken/plugin/releases?per_page=5":
+        return [{"published_at": (cp.utcnow() - timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z"), "assets": [{"download_count": 100}]}]
     if url == "https://api.github.com/repos/zhreadme/plugin/releases?per_page=5":
         return [{"published_at": (cp.utcnow() - timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z"), "assets": [{"download_count": 2000}]}]
     return None
