@@ -148,6 +148,7 @@
 | [LingXi1949](https://github.com/Cyber-bike1949/LingXi1949) | `Cyber-bike1949` | 把笔记与上下文一键送给 AI 代理，支持本地与远程终端会话 · 最后更新 2026-11 |
 | [EVC Team Relay MCP](https://github.com/entire-vc/evc-team-relay-mcp) | `entire-vc` | 通过 MCP 协议让 AI 编程工具直接读写 Obsidian 笔记库。 · 最后更新 2026-02 |
 | [Harness Like](https://github.com/frank6com/obsidian-harness-like) | `frank6com` | DeepSeek Harness 理念的桌面端实现：内置 Cordis 插件体系与 AI agent，可带审批读写笔记，并支持在对话内创建 Cordis 插件。 · 最后更新 2026-09 |
+| [Pimate](https://github.com/gorazenxu/pimate) | `gorazenxu` | 在库内嵌入 Pi Coding Agent 与 Antigravity CLI，不离编辑器即可对话、改文件和执行命令。 · 最后更新 2026-11 |
 | [Agent Review](https://github.com/jiaoxiu20040903-crypto/Agent_Review) | `jiaoxiu20040903-crypto` | 结构化阅读批注：高亮、便签、关系线，支持人机协作，纯本地 · 最后更新 2026-08 |
 | [YOLO](https://github.com/Lapis0x0/obsidian-yolo) | `Lapis0x0` | Agent 式 AI 助手：对话、写作、白板、学习，支持 RAG、MCP、Skills 与工具调用 · 最后更新 2026-11 |
 | [DSH Math Notes Assistant](https://github.com/maple110011/dsh-obsidian-math) | `maple110011` | 数学笔记的 AI 长期记忆助手：跨会话收集、打磨并连接证明与灵感，纯本地 · 最后更新 2026-10 |
