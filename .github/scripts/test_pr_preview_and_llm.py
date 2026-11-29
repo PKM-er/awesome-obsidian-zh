@@ -84,5 +84,17 @@ class TestPrPreview(unittest.TestCase):
         self.assertIn("⚠️ 已出现 2 次", md)
 
 
+
+
+class TestSlimmingAndHtmlGuard(unittest.TestCase):
+    def test_html_residue_is_rejected(self):
+        self.assertEqual(cp.description_problem("<p<b把 Obsidian 变成阅读器。</b"), "html-residue")
+        self.assertEqual(cp.description_problem("<strong中文简介</strong"), "html-residue")
+        self.assertIsNone(cp.description_problem("针对文本段落首行缩进（含 <br> 自动拆分）的插件。"))
+
+    def test_min_admit_downloads_threshold_configured(self):
+        self.assertGreaterEqual(cp.MIN_ADMIT_DOWNLOADS, 50)
+
+
 if __name__ == "__main__":
     unittest.main()

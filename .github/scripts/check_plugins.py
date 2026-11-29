@@ -229,6 +229,7 @@ OBSERVE_EXPIRE_MIN_DOWNLOADS = int(os.environ.get("OBSERVE_EXPIRE_MIN_DOWNLOADS"
 # Expiry also needs the repo to look abandoned. This inactivity window is not
 # env-configurable on purpose: the six knobs above are the full tuning surface.
 OBSERVE_EXPIRE_INACTIVE_DAYS = 180
+MIN_ADMIT_DOWNLOADS = int(os.environ.get("MIN_ADMIT_DOWNLOADS", "50"))
 
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API_HEADERS = {"Authorization": f"Bearer {GITHUB_TOKEN}"} if GITHUB_TOKEN else {}
@@ -1027,6 +1028,8 @@ def description_problem(desc):
         return "too-long"
     if DESC_REMNANT_RE.search(text):
         return "remnant"
+    if re.search(r"<(?:/?(?:p|b|div|span|a|h[1-6]|strong|em|summary|img)\b|[a-z]+<)", text, re.I):
+        return "html-residue"
     return None
 
 
@@ -2192,6 +2195,8 @@ def run_scan(skip_stale=False):
             if released:
                 release_age = (utcnow() - released).days
         cn, q = compute_scores(signals, meta["stars"], downloads, release_age)
+        if downloads < MIN_ADMIT_DOWNLOADS:
+            continue
         tier = classify_tier(cn, q, first_run)
         if not tier:
             continue

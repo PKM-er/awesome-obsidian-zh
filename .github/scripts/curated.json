@@ -424,7 +424,17 @@
     "InkMark": "桌面端划线评论插件，评论独立存储不改动原文，提供可选本机 HTTP 接口供 AI 读写。",
     "HTMLeditor+": "在 Obsidian 桌面端直接打开、预览并可视化编辑库内的 HTML 文档、表格与图表。",
     "ThoughtNote Canvas": "增强原生 Canvas 白板，融合思维导图分支、自由排版卡片与段落批注，并附带配套主题。",
-    "Git Simplified Chinese": "Obsidian Git 插件的简体中文配套汉化包，覆盖源代码管理侧边栏、菜单、设置与命令面板。"
+    "Git Simplified Chinese": "Obsidian Git 插件的简体中文配套汉化包，覆盖源代码管理侧边栏、菜单、设置与命令面板。",
+    "bz Reader": "把 Obsidian 变成全能本地阅读器，支持 PDF 与漫画、AI 全书问答、离线有声书及阅读统计。",
+    "bz Review": "由 AI 自动制卡与整理卡片，并结合 FSRS-7 间隔重复算法安排复习，让你专注阅读与记忆。",
+    "Magical Cube": "在笔记中插入自定义内容块与笔记链接，支持快速格式化选中文本和调整多栏布局。",
+    "NoteBridge": "将选中的 Obsidian 笔记与图片直接发布到 GitHub 上的 Hexo 博客仓库。",
+    "Coding Practice": "在 Obsidian 中刷算法面试题，用 Markdown 记录题解并配合每日复习队列与进度追踪。",
+    "Vlook": "为笔记提供 VLOOK 风格富排版（彩色标记、多栏引用、合并表格、选项卡等），支持导出 HTML/PDF。",
+    "Modular Diary": "以纯 Markdown 呈现每日一页，整合可绘制时间轴、自由拼装模块及周月计划视图。",
+    "Margin Cards": "在页面留白处以卡片或悬浮气泡展示阅读批注，批注独立存于 JSON 文件，不改动 Markdown 原文。",
+    "Desk Lamp": "房间大灯关掉，只留一盏——高亮当前行、句、段落或小节，其余内容柔和变暗的写作聚焦插件。",
+    "IStart-Note-AI": "AI 知识管理与写作助手，支持在 Obsidian 内对话检索库内笔记并辅助整理内容。"
   },
   "sections": {
     "obsidian-i18n": "效率与系统",
@@ -444,6 +454,9 @@
     "MySecret": "效率与系统",
     "Bucket Sidebar": "界面与视图增强",
     "Tag Graph": "链接与知识管理",
-    "Vault Pet": "娱乐与多媒体"
+    "Vault Pet": "娱乐与多媒体",
+    "Desk Lamp": "编辑与排版",
+    "Collate": "编辑与排版",
+    "Skill Switchboard": "AI 与智能化"
   }
 }
