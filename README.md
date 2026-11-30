@@ -21,8 +21,6 @@
   - [思维导图与阅读](#思维导图与阅读)
   - [娱乐与多媒体](#娱乐与多媒体)
   - [其他工具](#其他工具)
-  - [编辑与排版](#编辑与排版)
-  - [AI 与智能化](#ai-与智能化)
 - [精选中文主题](#精选中文主题)
 - [社区汉化指引](#社区汉化指引)
   - [欢迎参与汉化的热门插件](#欢迎参与汉化的热门插件)
@@ -87,6 +85,8 @@
 | [Keyword Decorator](https://github.com/Moyf/keyword-decorator) | `Moyf` | 给关键词加可视标记：文字样式、emoji、图标或图片，不改原文 · 最后更新 2026-10 |
 | [Text Finder](https://github.com/nyable/obsidian-text-finder) | `nyable` | 在编辑模式下提供一个类似 VSCode 的查找/替换窗口。 · 最后更新 2026-11 |
 | [Visual Math](https://github.com/oranipost/visual-math-editor) | `oranipost` | 不写 LaTeX 也能记数学、化学、物理笔记，可画函数图与三维曲面 · 最后更新 2026-11 |
+| [Collate](https://github.com/ouatis/obsidian-bigao) | `ouatis` | 并排对照两篇笔记，按词高亮差异 · 最后更新 2026-11 |
+| [Desk Lamp](https://github.com/ouatis/obsidian-desklamp) | `ouatis` | 房间大灯关掉，只留一盏——高亮当前行、句、段落或小节，其余内容柔和变暗的写作聚焦插件。 · 最后更新 2026-11 |
 | [HandNote](https://github.com/Pilgrimagecoding/obsidian-handnote-public) | `Pilgrimagecoding` | 在笔记页上手写绘图，可转文字与公式，也能批注 PDF 与 Office 文档 · 最后更新 2026-11 |
 | [Editing Toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) | `PKM-er` | 添加一个类似 Word 的浮动编辑工具栏，提供可视化操作。 · 最后更新 2026-11 |
 | [Mind Elixir Mindmap](https://github.com/SSShooter/obsidian-mindmap) | `SSShooter` | 为 Obsidian 提供 Markdown 转思维导图 + 内嵌思维导图功能。 · 最后更新 2026-11 |
@@ -159,6 +159,7 @@
 | [DSH Math Notes Assistant](https://github.com/maple110011/dsh-obsidian-math) | `maple110011` | 数学笔记的 AI 长期记忆助手：跨会话收集、打磨并连接证明与灵感，纯本地 · 最后更新 2026-10 |
 | [Chinese Market](https://github.com/miaoziguan/obsidian-chinese-plugin-market) | `miaoziguan` | 面向中文用户的 Obsidian 社区插件搜索工具：输入关键词即可检索并展示翻译后的插件卡片，支持 AI 语义 / 名称 / 作者搜索。 · 最后更新 2026-11 |
 | [Better Canvas](https://github.com/OneLastHuman/obsidian-better-canvas) | `OneLastHuman` | 给画布加主题、卡片样式、标注与 AI 提问，边写边把零散想法连成一张图 · 最后更新 2026-11 |
+| [Skill Switchboard](https://github.com/ouatis/obsidian-skill-switchboard) | `ouatis` | 在 Obsidian 里维护技能，并分发到各 agent 运行时 · 最后更新 2026-11 |
 | [HiLighter](https://github.com/PandoraReads/HiLighter) | `PandoraReads` | 把高亮变成可管理的笔记卡片：多色标注、AI 分析、思维导图与 FSRS 复习 · 最后更新 2026-11 |
 | [Claude Studio](https://github.com/perezamadorluisenrique-gif/claude-studio) | `perezamadorluisenrique-gif` | Notion 风格的 AI 写作、对话与库操作，由本地 Claude Code CLI 驱动 · 最后更新 2026-10 |
 | [Trans-Hub Localizer](https://github.com/SakenW/trans-hub-obsidian-localizer) | `SakenW` | 给社区插件界面套本地化翻译：优先自带译文、复用社区译词，不用 AI · 最后更新 2026-11 |
@@ -262,19 +263,6 @@
 | [Better Quiz Box](https://github.com/Junzi-ana/better-quizbox) | `Junzi-ana` | 专为配合 Spaced Repetition 插件的复习流程而设计：记忆卡翻面重渲染时，选项顺序与已作答的内容都会保留。 · 最后更新 2026-10 |
 | [Natural Language Dates - Chinese](https://github.com/skyue/obsidian-nldates-chinese) | `skyue` | 支持中文自然语言输入日期，如 @今天、@下周三、@3天后 · 最后更新 2026-11 |
 | [VitePress Theme](https://github.com/weizwz/obsidian-vitepress) | `weizwz` | 把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组 · 最后更新 2026-11 |
-
-### 编辑与排版
-
-| 插件 | 作者 | 核心功能 |
-| --- | --- | --- |
-| [Collate](https://github.com/ouatis/obsidian-bigao) | `ouatis` | 并排对照两篇笔记，按词高亮差异 · 最后更新 2026-11 |
-| [Desk Lamp](https://github.com/ouatis/obsidian-desklamp) | `ouatis` | 房间大灯关掉，只留一盏——高亮当前行、句、段落或小节，其余内容柔和变暗的写作聚焦插件。 · 最后更新 2026-11 |
-
-### AI 与智能化
-
-| 插件 | 作者 | 核心功能 |
-| --- | --- | --- |
-| [Skill Switchboard](https://github.com/ouatis/obsidian-skill-switchboard) | `ouatis` | 在 Obsidian 里维护技能，并分发到各 agent 运行时 · 最后更新 2026-11 |
 
 > 新收录的插件候选池已移出首页，见 [OBSERVE.md](OBSERVE.md)。
 

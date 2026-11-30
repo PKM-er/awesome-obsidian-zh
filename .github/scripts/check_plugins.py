@@ -1922,8 +1922,9 @@ def freshness_readme():
         wrapped = (PLUGIN_SECTION_START + "\n\n" + normalize_observe_doc(observe_text)
                    + "\n" + PLUGIN_SECTION_END)
         ws, we = plugin_section_bounds(wrapped)
+        observe_section = wrapped[ws:we][len(PLUGIN_SECTION_START):].lstrip("\n")
         observe_out = []
-        for line in wrapped[ws:we].splitlines(keepends=True):
+        for line in observe_section.splitlines(keepends=True):
             cells = split_row(line)
             if cells and len(cells) >= 3:
                 m = PLUGIN_ROW_CELL_RE.match(cells[0])
