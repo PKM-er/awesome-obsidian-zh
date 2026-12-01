@@ -1950,7 +1950,10 @@ def freshness_readme():
                     desc = decorate_row_freshness(cells[2].strip(), flags).replace("|", "\\|")
                     line = f'| [{name}](https://github.com/{repo}) | {author} | {desc} |\n'
             observe_out.append(line)
-        observe_text = normalize_observe_doc("".join(observe_out))
+        # The synthetic wrapper adds one newline on top of the document's own;
+        # keep the file in the shape clean_observe_document() produces, or the
+        # daily recheck reports OBSERVE cleanup drift forever.
+        observe_text = normalize_observe_doc("".join(observe_out).rstrip() + "\n")
         write_observe_text(observe_text)
 
 

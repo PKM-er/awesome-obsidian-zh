@@ -1732,6 +1732,23 @@ class TestFreshnessFollowsRenames(unittest.TestCase):
         with open(cp.README_PATH, encoding="utf-8") as f:
             return f.read()
 
+    def test_observe_rewrite_keeps_the_shape_cleanup_expects(self):
+        """freshness rewrites OBSERVE.md as well; the file it writes must be
+        something the cleanup pass leaves alone, otherwise the daily recheck
+        reports drift on a file nobody edited."""
+        observe = os.path.join(self.tmp.name, cp.OBSERVE_PATH)
+        original = cp.append_rows_to_observe(cp.observe_doc_skeleton(), [_observe_row()])
+        with open(observe, "w", encoding="utf-8") as f:
+            f.write(original + "\n")
+        self._run({
+            "archived": False, "stale": False, "ok": True,
+            "last_update": "2026-10-01T00:00:00Z",
+            "full_name": "",
+        })
+        with open(observe, encoding="utf-8") as f:
+            written = f.read()
+        self.assertEqual(cp.clean_observe_document(written), written)
+        self.assertTrue(written.endswith("</details>\n"))
     def test_row_url_and_author_follow_the_move(self):
         text = self._run({
             "archived": False, "stale": False, "ok": True,
