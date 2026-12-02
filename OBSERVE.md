@@ -62,6 +62,7 @@
 | [EduAIoT AI Notes](https://github.com/eduaiot/eduaiot-ai-notes) | `eduaiot` | 基于自己笔记做 AI 问答与语义检索，带每日回顾、周报和笔记整理建议 · 最后更新 2026-11 |
 | [Lean4](https://github.com/EwigMidori/obsidian-lean4) | `EwigMidori` | 在笔记里校验 Lean 4 代码块与共享会话，查看证明目标 · 最后更新 2026-10 |
 | [Zhushroom Calendar](https://github.com/Falling-anyway/zhushroom-calendar) | `Falling-anyway` | 在标签页打开完整日历，含周月年视图、课程表、DDL 倒计时、习惯打卡与每日复盘。 · 最后更新 2026-11 |
+| [Cloud Vault Sync](https://github.com/fancykaras/cloud-vault-sync) | `fancykaras` | 用 Google Drive 与百度网盘在电脑和手机间双向同步仓库，支持端到端加密与三路合并。 · 最后更新 2026-12 |
 | [SmartTask](https://github.com/fat-pumpkin/SmarTask) | `fat-pumpkin` | 高性能、易操作的智能任务管理插件。支持多视图、快速创建、智能查询。 · 最后更新 2026-10 |
 | [Annex Gallery](https://github.com/flmaximwang/ObsidianPlugin-AnnexGallery) | `flmaximwang` | 一份数据一张卡，封面、名称与关键元数据并排铺开，按样品、日期、参数一筛就只剩你关心的那几张。 · 最后更新 2026-11 |
 | [Hypomnema](https://github.com/Floernt/hypomnema) | `Floernt` | 在段落或某个点上写批注、回复并分类，批注以纯文本存回笔记，可全库搜索 · 最后更新 2026-11 |
@@ -182,7 +183,6 @@
 | [Noctilucent](https://github.com/sarahokra/noctilucent) | `sarahokra` | 为 PDF、Office 与 Markdown 阅读视图提供自由高亮和批注卡片，批注以可移动便签贴近原文展开。 · 最后更新 2026-11 |
 | [MarkToGo](https://github.com/scstc/mark-to-go) | `scstc` | 导出可分享的 Markdown，图片托管到 PicList，本地笔记不受影响 · 最后更新 2026-11 |
 | [Rich Property](https://github.com/SdKay/obsidian-rich-property) | `SdKay` | 用下拉选择代替手动输入来编辑笔记属性，字段随笔记类型变化并标出违规值 · 最后更新 2026-11 |
-| [Rich Search](https://github.com/SdKay/obsidian-rich-search) | `SdKay` | 跨文件搜索：全词与正则，可限定目录与文件类型，也能搜 PDF、Excel 等格式 · 最后更新 2026-11 |
 | [EpXsC Syntax](https://github.com/Shir0Tak1na/EpXsC-Syntax) | `Shir0Tak1na` | 为述无空语构造记号 EpXsC 的代码块注册 Prism 语法；词表自动读自《述无空语词典》。 · 最后更新 2026-11 |
 | [sun-kb-home](https://github.com/shiyi-sun/obsidian-plugins-sun-home) | `shiyi-sun` | 把 Obsidian 首页变成知识库卡片墙，以真实文件夹分组，点击进入知识库的树状目录；支持拖拽排序、置顶与隐藏文件。 · 最后更新 2026-11 |
 | [Note Agent](https://github.com/sigmalos/Note-Agent) | `sigmalos` | 接入自有大模型，集侧边栏对话、仓库级 Agent、Diff 预览编辑、行内补全与本地语义检索。 · 最后更新 2026-11 |
@@ -213,6 +213,7 @@
 | [Markdown Memos](https://github.com/TYH-ART/markdown-memos) | `TYH-ART` | 快速记录面板把每条备忘存成独立 Markdown 文件，可搜索、贴标签与加附件 · 最后更新 2026-11 |
 | [49 Notion GPT Style](https://github.com/v-49/obsidian-49-notion-gpt) | `v-49` | 统一阅读样式、富文本粘贴、图片对齐、表格列宽与双窗滚动同步 · 最后更新 2026-10 |
 | [Agent Terminal](https://github.com/VaalRL/obsidian-agent-terminal) | `VaalRL` | 在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权 · 最后更新 2026-11 |
+| [Quarto Adapter](https://github.com/Vara326/quarto_adapter) | `Vara326` | 在 Obsidian 里读写 Quarto 文档，图表、公式、交叉引用与引文都能补全，并可离线排版。 · 最后更新 2026-12 |
 | [Bible Search and Reader](https://github.com/ViaCai/obsidian-bible-search-reader) | `ViaCai` | 在库内检索、阅读与投影多版本中文圣经，含注解串珠与多版本对照 · 最后更新 2026-11 |
 | [Hymns](https://github.com/ViaCai/Hymns) | `ViaCai` | 诗歌浏览、搜索与播放：按编号或关键词实时查找，预览 PDF、播放 MP3，收藏成播放列表 · 最后更新 2026-11 |
 | [Tabularium](https://github.com/Violaria/Tabularium-Obsidian) | `Violaria` | 与自建 Tabularium 服务器端到端加密同步，路径混淆，口令只存本机 · 最后更新 2026-11 |

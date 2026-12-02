@@ -8,10 +8,7 @@
 `"<插件名>": "<一句话中文描述>",`，合入后下一轮扫描会自动把它放进
 「新插件观察区」。
 
-最后更新：2026-12-02 03:14 UTC · 积压 2 条
+最后更新：2026-12-02 03:35 UTC · 积压 0 条
 
-| # | 插件 | 仓库 | 作者 | 自动清洗结果 | 上游描述片段 |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Quarto Adapter | [vara326/quarto_adapter](https://github.com/vara326/quarto_adapter) | Vara326 | not-chinese | Edit and read Quarto notes in the Markdown editor, with call |
-| 2 | Cloud Vault Sync | [fancykaras/cloud-vault-sync](https://github.com/fancykaras/cloud-vault-sync) | fancykaras | html-residue | Sync your vault across desktop and mobile via Google Drive a |
+当前没有积压。
 

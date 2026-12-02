@@ -444,7 +444,9 @@
     "PrismGlass": "一键为 Obsidian 加上仿 macOS 毛玻璃界面与窗口透明，并用四级配色区分笔记、标题与正文。",
     "bz bill": "把支付宝、微信和银行流水导入 Obsidian，自动查重归类，并用 AI 复核与解答。",
     "Diagram Ink": "在 Obsidian 阅读视图与实时预览中渲染 Mermaid 与 PlantUML 图，双击标签即可改源文。",
-    "ReadEase": "在阅读视图用浮动面板调节主题、字体、行距与页宽，并开启护眼滤色和阅读辅助。"
+    "ReadEase": "在阅读视图用浮动面板调节主题、字体、行距与页宽，并开启护眼滤色和阅读辅助。",
+    "Quarto Adapter": "在 Obsidian 里读写 Quarto 文档，图表、公式、交叉引用与引文都能补全，并可离线排版。",
+    "Cloud Vault Sync": "用 Google Drive 与百度网盘在电脑和手机间双向同步仓库，支持端到端加密与三路合并。"
   },
   "sections": {
     "obsidian-i18n": "效率与系统",
