@@ -152,9 +152,9 @@
 | [Meeting Live](https://github.com/n0ctx/obsidian-meeting-live) | `n0ctx` | 在笔记里开会：本地录音、火山引擎实时语音识别、AI 阶段总结与会议笔记 · 最后更新 2026-11 |
 | [Word Mode](https://github.com/NatLee/obsidian-word-mode) | `NatLee` | 像用 Word 一样编辑笔记，提供功能区工具栏和表格、公式、图表编辑器，文件仍保存为纯 Markdown。 · 最后更新 2026-11 |
 | [PrismGlass](https://github.com/neoalex11/prism-glass) | `neoalex11` | 一键为 Obsidian 加上仿 macOS 毛玻璃界面与窗口透明，并用四级配色区分笔记、标题与正文。 · 最后更新 2026-12 |
-| [better-calender](https://github.com/newkingyeah/better-calender) | `newkingyeah` | 在右侧栏显示月历，有日记的日期带圆点，点击日期即可打开或按自定义路径格式新建日记。 · 最后更新 2026-11 |
 | [Pin Indicator](https://github.com/nicholaskj/pin-indicator) | `nicholaskj` | 笔记被固定时，在「更多选项」按钮上显示一把锁 · 最后更新 2026-10 |
 | [Astra](https://github.com/nightfall-yl/obsidian-astra) | `nightfall-yl` | 把速记、任务、项目看板、日历和写作统计收进一页仪表盘，另带全文搜索与 OneDrive 同步 · 最后更新 2026-11 |
+| [better-calender](https://github.com/nkyeah/better-calender) | `nkyeah` | 在右侧栏显示月历，有日记的日期带圆点，点击日期即可打开或按自定义路径格式新建日记。 · 最后更新 2026-11 |
 | [Heading Guard](https://github.com/nnq7/obsidian-heading-guard) | `nnq7` | 按自定义规则给标题分级编号，编号变化时同步更新笔记内标题链接 · 最后更新 2026-11 |
 | [Notes Activity Calendar](https://github.com/Norman-lawyer/notes-activity-calendar) | `Norman-lawyer` | 侧栏日历：展示笔记的创建与修改，带农历与每日笔记快捷入口 · 最后更新 2026-10 |
 | [Moye Notes](https://github.com/onecat-77/moye-notes-free) | `onecat-77` | 在库内手写批注 PDF、创建手写笔记本，批注单独保存并能导出带标注的 PDF 副本。 · 最后更新 2026-11 |

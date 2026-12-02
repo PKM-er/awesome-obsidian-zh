@@ -6077,14 +6077,6 @@
     "full_name": "QYY542/qyy-baidu-sync",
     "checked_at": "2026-11-27T08:42:20.829735+00:00"
   },
-  "newkingyeah/better-calender": {
-    "archived": false,
-    "stale": false,
-    "last_update": "2026-11-24T15:53:08Z",
-    "ok": true,
-    "full_name": "newkingyeah/better-calender",
-    "checked_at": "2026-11-27T08:42:20.864982+00:00"
-  },
   "zyraxi21/fluent2-windows-native": {
     "archived": false,
     "stale": false,
@@ -6948,5 +6940,21 @@
     "ok": true,
     "full_name": "fancykaras/cloud-vault-sync",
     "checked_at": "2026-12-02T03:36:50.050864+00:00"
+  },
+  "Vara326/quarto_adapter": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-01T16:40:41Z",
+    "ok": true,
+    "full_name": "Vara326/quarto_adapter",
+    "checked_at": "2026-12-02T03:50:11.270248+00:00"
+  },
+  "newkingyeah/better-calender": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-11-24T15:53:08Z",
+    "ok": true,
+    "full_name": "nkyeah/better-calender",
+    "checked_at": "2026-12-02T03:50:12.155801+00:00"
   }
 }
