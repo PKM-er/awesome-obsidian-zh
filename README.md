@@ -266,6 +266,7 @@
 | [Better Quiz Box](https://github.com/Junzi-ana/better-quizbox) | `Junzi-ana` | 专为配合 Spaced Repetition 插件的复习流程而设计：记忆卡翻面重渲染时，选项顺序与已作答的内容都会保留。 · 最后更新 2026-10 |
 | [Natural Language Dates - Chinese](https://github.com/skyue/obsidian-nldates-chinese) | `skyue` | 支持中文自然语言输入日期，如 @今天、@下周三、@3天后 · 最后更新 2026-11 |
 | [VitePress Theme](https://github.com/weizwz/obsidian-vitepress) | `weizwz` | 把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组 · 最后更新 2026-11 |
+| [Mobile Home](https://github.com/ZhaoFeng521/mobile-navigator) | `ZhaoFeng521` | Mobile Home 为 Obsidian 提供专为手机设计的首页和文件浏览界面，也适配平板和电脑。 · 最后更新 2026-11 |
 
 > 新收录的插件候选池已移出首页，见 [OBSERVE.md](OBSERVE.md)。
 

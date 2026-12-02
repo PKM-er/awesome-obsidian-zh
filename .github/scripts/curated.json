@@ -434,7 +434,17 @@
     "Modular Diary": "以纯 Markdown 呈现每日一页，整合可绘制时间轴、自由拼装模块及周月计划视图。",
     "Margin Cards": "在页面留白处以卡片或悬浮气泡展示阅读批注，批注独立存于 JSON 文件，不改动 Markdown 原文。",
     "Desk Lamp": "房间大灯关掉，只留一盏——高亮当前行、句、段落或小节，其余内容柔和变暗的写作聚焦插件。",
-    "IStart-Note-AI": "AI 知识管理与写作助手，支持在 Obsidian 内对话检索库内笔记并辅助整理内容。"
+    "IStart-Note-AI": "AI 知识管理与写作助手，支持在 Obsidian 内对话检索库内笔记并辅助整理内容。",
+    "Study Time Statistics": "自动记录笔记和 PDF 的阅读时长与打开次数，并用趋势图、热力图和库内排行展示你的学习投入。",
+    "BigCaseManager3": "在笔记库内管理项目、待办、负责人与日程，用未完事项、今天和日历页面跟进，并支持 Excel 导入导出。",
+    "DeepSeek Harness (Embed)": "把运行中的 DeepSeek Harness 界面嵌入侧边栏，让当前笔记库成为工作区，并可直接发送选中文字。",
+    "Resume Atelier": "用 Markdown 写简历并实时预览 A4 纸面分页，可切换主题、拖动栏目并导出为 PDF。",
+    "Quick Drop": "把文件拖到新标签页，或拍照、录音，即可连同标题与标签一起生成笔记，原文件保持不变。",
+    "Postly": "把选中的笔记连同图片发布到 GitHub 仓库，供 Postly 生成博客，也可更新或撤下文章。",
+    "PrismGlass": "一键为 Obsidian 加上仿 macOS 毛玻璃界面与窗口透明，并用四级配色区分笔记、标题与正文。",
+    "bz bill": "把支付宝、微信和银行流水导入 Obsidian，自动查重归类，并用 AI 复核与解答。",
+    "Diagram Ink": "在 Obsidian 阅读视图与实时预览中渲染 Mermaid 与 PlantUML 图，双击标签即可改源文。",
+    "ReadEase": "在阅读视图用浮动面板调节主题、字体、行距与页宽，并开启护眼滤色和阅读辅助。"
   },
   "sections": {
     "obsidian-i18n": "效率与系统",
