@@ -3824,10 +3824,10 @@
   "irvinfaith/wolai-migration": {
     "archived": false,
     "stale": false,
-    "last_update": "2026-11-20T14:07:16Z",
+    "last_update": "2026-12-04T10:26:24Z",
     "ok": true,
     "full_name": "Irvinfaith/wolai-migration",
-    "checked_at": "2026-11-25T08:42:40.873738+00:00"
+    "checked_at": "2026-12-05T07:51:12.377618+00:00"
   },
   "senjanson/obsidian-strongbox": {
     "archived": false,
@@ -6964,5 +6964,29 @@
     "ok": true,
     "full_name": "nkyeah/better-calender",
     "checked_at": "2026-12-04T01:10:41.154761+00:00"
+  },
+  "syuanvenn/obsidian-diary-weather-china-aqi": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-04T01:38:40Z",
+    "ok": true,
+    "full_name": "SyuanVenn/obsidian-diary-weather-china-aqi",
+    "checked_at": "2026-12-05T07:51:12.418384+00:00"
+  },
+  "linyunerr/Journal-Sync": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-04T18:36:19Z",
+    "ok": true,
+    "full_name": "LinYunerr/Journal-Sync",
+    "checked_at": "2026-12-05T07:51:12.534908+00:00"
+  },
+  "kamijoucen/obsidian-short-notes": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-04T14:22:39Z",
+    "ok": true,
+    "full_name": "Kamijoucen/obsidian-short-notes",
+    "checked_at": "2026-12-05T07:51:12.694754+00:00"
   }
 }
