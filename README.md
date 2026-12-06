@@ -23,7 +23,6 @@
   - [其他工具](#其他工具)
 - [精选中文主题](#精选中文主题)
 - [社区汉化指引](#社区汉化指引)
-  - [欢迎参与汉化的热门插件](#欢迎参与汉化的热门插件)
 - [贡献指南](#贡献指南)
 - [Star History](#star-history)
 <!-- TOC:END -->
@@ -287,29 +286,13 @@
 
 ## 社区汉化指引
 
-**无需代码背景，你也可以为社区做贡献！**
+**无需代码背景，你也可以为社区做贡献！** 许多热门的国际插件都开放了社区翻译，你可以直接把下面这句提示词发给你的 AI Agent，让它按规程帮你补全或润色中文译文，确认 diff 后再提 PR：
 
-许多热门的国际插件都开放了社区翻译。通过简单的步骤，你就可以帮助它们更新中文语言文件，让更多中文用户受益。
+```text
+请先阅读 https://raw.githubusercontent.com/PKM-er/awesome-obsidian-zh/main/I18N_GUIDE.md 并严格按其中的「给 AI Agent 的执行规程」，帮我为 GitHub 仓库 <owner/repo> 补全或润色简体中文翻译，先展示改动摘要和 diff，等我确认后再 fork 并提交 PR。
+```
 
-- **通用教程**：
-    1. 在插件的 GitHub 仓库中找到语言文件目录（通常名为 `lang`, `locale`, `i18n`[^1], `l10n`[^2]）。
-    2. 找到中文文件（如 `zh.json` 或 `zh-cn.ts`）。
-    3. 参考同目录下的英文文件 (`en.json`)，将未翻译的或翻译不佳的文本进行修改。
-    4. 通过 `Pull Request` (PR) 将你的修改提交给原作者。
-    5. 等待作者审核合并。
-- **译名参考**: 为了保持一致性，请参考 [Obsidian 官方翻译库中的常用译名](https://github.com/obsidianmd/obsidian-translations/blob/master/translations/zh.txt)。
-
-### 欢迎参与汉化的热门插件
-
-|插件|汉化文件路径|
-|---|---|
-|[Admonition](https://github.com/ebullient/obsidian-admonition)|`src/lang/locale/zh-cn.ts`|
-|[Commander](https://github.com/jsmorabito/obsidian-commander)|`locale/zh-cn.json`|
-|[DB Folder](https://github.com/RafaelGB/obsidian-db-folder)|`src/lang/locale/zh-cn.ts`|
-|[Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin)|`src/lang/locale/zh-cn.ts`|
-|[Kanban](https://github.com/community-archive/obsidian-kanban)|`src/lang/locale/zh-cn.ts`|
-|[RSS Reader](https://github.com/joethei/obsidian-rss)|`src/l10n/locales/zh.ts`|
-|[Spaced Repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition)|`src/lang/locale/zh-cn.ts`|
+完整的 AI Agent 执行规程、手动参与步骤与欢迎汉化的热门插件列表，请查看 **[社区汉化指引（I18N_GUIDE.md）](I18N_GUIDE.md)**。
 
 ## 贡献指南
 
@@ -330,6 +313,3 @@
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=PKM-er/awesome-obsidian-zh&type=Date)](https://star-history.com/#PKM-er/awesome-obsidian-zh&Date)
-
-[^1]: i18n 意为 internationalization，国际化，i 和 n 之间有 18 个字母。
-[^2]: l10n 意为 localization，本地化，l 和 n 之间有 10 个字母。
