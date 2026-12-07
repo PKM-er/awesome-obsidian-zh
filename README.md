@@ -232,6 +232,7 @@
 | [Cobrain](https://github.com/originem0/obsidian-cobrain) | `originem0` | 文本副脑：以选中的笔记为对话材料，可讨论指定段落，材料、历史与草稿分别存档 · 最后更新 2026-10 |
 | [Password Protection](https://github.com/qing3962/password-protection) | `qing3962` | 为指定的笔记或文件夹设置访问密码。 · 最后更新 2026-08 |
 | [Bring to Front](https://github.com/rockbenben/bring-obsidian-to-front) | `rockbenben` | 后台出现弹窗或通知时自动把 Obsidian 窗口置顶 · 最后更新 2026-10 |
+| [Content Library Dashboard](https://github.com/sourit2001/content-library) | `sourit2001` | 给书、播客、网页剪辑与任意文件夹做液态玻璃风格看板首页，自动识别目录，主题包部分带环境音。 · 最后更新 2026-11 |
 
 ### 学术与写作
 
@@ -250,7 +251,6 @@
 | [Link Mindmap](https://github.com/licfcn/link-mindmap) | `licfcn` | 卢曼卡片盒式的链接思维导图：节点即笔记，用 frontmatter 建立关联 · 最后更新 2026-10 |
 | [Canvas Quick Mindmap](https://github.com/RainaJIA716/obsidian-canvas-quick-mindmap) | `RainaJIA716` | 在 Canvas 上用键盘画思维导图：Enter 加子节点、Tab 加同级节点并自动连线，可自动布局与搜索。 · 最后更新 2026-10 |
 | [MindBraid](https://github.com/Soren-ac/MindBraid) | `Soren-ac` | 将 Markdown 笔记转为可交互编辑的思维导图，支持多种布局、主题、搜索与导入导出。 · 最后更新 2026-11 |
-| [Content Library Dashboard](https://github.com/sourit2001/content-library) | `sourit2001` | 给书、播客、网页剪辑与任意文件夹做液态玻璃风格看板首页，自动识别目录，主题包部分带环境音。 · 最后更新 2026-11 |
 
 ### 娱乐与多媒体
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T04:10:12+00:00",
+  "generated_at": "2026-12-07T04:16:13+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable.",
@@ -2221,6 +2221,22 @@
       "plugin_id": "bring-to-front"
     },
     {
+      "name": "Content Library Dashboard",
+      "repo": "sourit2001/content-library",
+      "author": "sourit2001",
+      "category": "效率与系统",
+      "tier": "listed",
+      "description": "给书、播客、网页剪辑与任意文件夹做液态玻璃风格看板首页，自动识别目录，主题包部分带环境音。",
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "content-library-dashboard"
+    },
+    {
       "name": "AindentPaper",
       "repo": "louvlwu/obsidian-aindentpaper",
       "author": "louvlwu",
@@ -2347,22 +2363,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "obmind"
-    },
-    {
-      "name": "Content Library Dashboard",
-      "repo": "sourit2001/content-library",
-      "author": "sourit2001",
-      "category": "思维导图与阅读",
-      "tier": "listed",
-      "description": "给书、播客、网页剪辑与任意文件夹做液态玻璃风格看板首页，自动识别目录，主题包部分带环境音。",
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "content-library-dashboard"
     },
     {
       "name": "Vault Pet",

@@ -76,7 +76,7 @@
     "Vault Codex": "与本地 Codex 对话、处理笔记，并审阅代理的每一步操作",
     "Nihong AI explaination": "选中日语词句，生成 AI 讲解笔记、语法拆解、翻译、离线词典与朗读",
     "Tuopan": "让 Obsidian 常驻系统托盘：开机隐藏启动、关窗不退出、再启动不弹选库窗",
-    "gogoga icons": "gogoga 主题的配套插件：把内置 Lucide 图标换成 Phosphor 图标",
+    "gogoga icons": "gogoga 主题的配套插件：用 addIcon() 把约 110 个内置 Lucide 图标换成 Phosphor 图标。",
     "Octavo Toolbar": "选中文字弹出格式工具栏：加粗、链接、callout、块转换与纯文本复制",
     "Quiet Kanban": "给 Bases 用的紧凑看板视图：彩色卡片与可折叠预览",
     "Aio Explorer": "文件浏览器的一站式增强：排序、拖拽、专注模式、文件计数与清理",
@@ -469,6 +469,7 @@
     "Vault Pet": "娱乐与多媒体",
     "Desk Lamp": "编辑与格式化",
     "Collate": "编辑与格式化",
-    "Skill Switchboard": "AI 辅助"
+    "Skill Switchboard": "AI 辅助",
+    "Content Library Dashboard": "效率与系统"
   }
 }
