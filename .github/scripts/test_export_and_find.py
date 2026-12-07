@@ -598,6 +598,24 @@ class TestRecommendScript(unittest.TestCase):
         self.assertEqual(data["need"], "长篇写作")
         self.assertTrue(data["results"])
         self.assertEqual(data["labels"]["writing"], "写作辅助")
+        self.assertNotIn("groups", data)
+
+    def test_validate_plugins_json_catches_bad_updated_and_vendor_evidence(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            good_p = os.path.join(tmpdir, "good.json")
+            with open("plugins.json", encoding="utf-8") as f:
+                payload = json.load(f)
+            with open(good_p, "w", encoding="utf-8") as f:
+                json.dump(payload, f)
+            self.assertEqual(cp.validate_plugins_json(good_p), [])
+
+            bad_p = os.path.join(tmpdir, "bad.json")
+            payload["plugins"][0]["updated"] = "最后更新 2026-12"
+            payload["plugins"][0]["zh_evidence"] = "node_modules/moment/zh.js"
+            with open(bad_p, "w", encoding="utf-8") as f:
+                json.dump(payload, f)
+            issues = cp.validate_plugins_json(bad_p)
+            self.assertEqual(len(issues), 2)
 
 
 if __name__ == "__main__":

@@ -2926,6 +2926,45 @@ def export_plugins_json(refresh_zh=False):
     return payload
 
 
+def validate_plugins_json(path=PLUGINS_JSON):
+    """Validate plugins.json schema, date format, capabilities and zh_evidence."""
+    issues = []
+    if not os.path.exists(path):
+        return [f"{path} does not exist"]
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception as exc:
+        return [f"{path} invalid JSON: {exc}"]
+    if data.get("schema_version") != 1:
+        issues.append(f"{path}: bad schema_version: {data.get('schema_version')!r}")
+    plugins = data.get("plugins")
+    if not isinstance(plugins, list) or not plugins:
+        return issues + [f"{path}: plugins list empty"]
+    if data.get("counts", {}).get("plugins") != len(plugins):
+        issues.append(f"{path}: counts.plugins mismatch")
+    required = {
+        "name", "repo", "author", "category", "tier", "description",
+        "capabilities", "updated", "archived", "stale", "stars",
+        "zh", "zh_evidence", "in_registry", "plugin_id",
+    }
+    bad_dirs = {"node_modules", "dist", "build", "vendor", ".obsidian"}
+    for i, p in enumerate(plugins):
+        missing = required - set(p)
+        if missing:
+            issues.append(f"{path} entry {i} missing {sorted(missing)}")
+            continue
+        if not isinstance(p["capabilities"], list):
+            issues.append(f"{path} entry {i} capabilities not list")
+        upd = p["updated"]
+        if upd and not re.fullmatch(r"\d{4}-\d{2}", upd):
+            issues.append(f"{path} entry {i} bad updated: {upd!r}")
+        ev = p["zh_evidence"] or ""
+        if set(ev.split("/")) & bad_dirs:
+            issues.append(f"{path} entry {i} bad zh_evidence: {ev!r}")
+    return issues
+
+
 def main():
     args = sys.argv[1:]
     if "--export" in args:
@@ -2941,12 +2980,14 @@ def main():
             text = f.read()
         observe_text = read_observe_text()
         issues = validate_documents(text, observe_text)
+        if os.path.exists(PLUGINS_JSON):
+            issues.extend(validate_plugins_json(PLUGINS_JSON))
         if issues:
             print("README validation FAILED:")
             for i in issues:
                 print(" - " + i)
             sys.exit(1)
-        print("README validation passed.")
+        print("README and plugins.json validation passed.")
     else:
         run_scan(skip_stale="--skip-stale" in args)
 

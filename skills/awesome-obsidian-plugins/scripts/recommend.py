@@ -50,14 +50,6 @@ PREFER_WEIGHTS = {
 }
 
 
-def _hit(term, text):
-    if not term:
-        return False
-    if term.isascii():
-        return re.search(rf"(?<![a-z0-9]){re.escape(term)}(?![a-z0-9])", text) is not None
-    return term in text
-
-
 LANGUAGE_PREFERENCE_RE = re.compile(r"中文界面|简体中文|繁体中文|中文版|中文")
 
 
@@ -70,8 +62,8 @@ def need_capabilities(need, keywords):
     text = LANGUAGE_PREFERENCE_RE.sub(" ", need).lower()
     caps = []
     for cap, terms in (keywords or {}).items():
-        if any(_hit(t, text) for t in terms.get("cjk", [])) or any(
-            _hit(t, text) for t in terms.get("ascii", [])
+        if any(find.word_hit(t, text, always_bound_ascii=True) for t in terms.get("cjk", [])) or any(
+            find.word_hit(t, text, always_bound_ascii=True) for t in terms.get("ascii", [])
         ):
             caps.append(cap)
     return caps
@@ -114,18 +106,6 @@ def caveats(plugin):
     return flags
 
 
-def _maintained(plugin):
-    updated = plugin.get("updated") or ""
-    if not updated or plugin.get("archived"):
-        return 0
-    try:
-        year, month = (int(x) for x in updated.split("-")[:2])
-        now = find.time.gmtime()
-        return 1 if (now.tm_year - year) * 12 + (now.tm_mon - month) <= 6 else 0
-    except Exception:
-        return 0
-
-
 def score(plugin, groups, wanted, neighbor_caps, prefer):
     weights = PREFER_WEIGHTS.get(prefer or "", PREFER_WEIGHTS["stable"])
     caps = set(plugin.get("capabilities") or [])
@@ -139,7 +119,7 @@ def score(plugin, groups, wanted, neighbor_caps, prefer):
         + curated_bonus
         + tag_points
         + zh * weights["zh"]
-        + _maintained(plugin) * weights["maintained"]
+        + find.is_maintained(plugin) * weights["maintained"]
         + stars * weights["stars"],
     )
 
@@ -268,7 +248,8 @@ def main(argv=None):
 
     result = recommend(args.need.strip(), args.prefer, args.limit)
     if args.json:
-        print(json.dumps(result, ensure_ascii=False, indent=2, default=str))
+        payload = {k: v for k, v in result.items() if k != "groups"}
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
     else:
         render(result)
     return 0

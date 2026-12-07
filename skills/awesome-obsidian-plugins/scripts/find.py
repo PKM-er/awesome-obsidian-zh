@@ -166,12 +166,16 @@ def _is_ascii(text):
     return all(ord(ch) < 128 for ch in text)
 
 
-def _term_in_text(term, text):
+def word_hit(term, text, always_bound_ascii=False):
     if not term:
         return False
-    if _is_ascii(term) and (len(term) <= 3 or term in BOUNDED_ASCII_TERMS):
+    if _is_ascii(term) and (always_bound_ascii or len(term) <= 3 or term in BOUNDED_ASCII_TERMS):
         return re.search(rf"(?<![a-z0-9]){re.escape(term)}(?![a-z0-9])", text) is not None
     return term in text
+
+
+def _term_in_text(term, text):
+    return word_hit(term, text)
 
 
 def token_groups(query):
@@ -227,19 +231,22 @@ def relevance(plugin, groups):
     return total
 
 
+def is_maintained(plugin):
+    updated = plugin.get("updated") or ""
+    if not updated or plugin.get("archived"):
+        return 0
+    try:
+        year, month = (int(x) for x in updated.split("-")[:2])
+        now = time.gmtime()
+        return 1 if (now.tm_year - year) * 12 + (now.tm_mon - month) <= 6 else 0
+    except Exception:
+        return 0
+
+
 def score(plugin, groups=()):
     tier_rank = 1 if plugin.get("tier") != "observe" else 0
     zh = ZH_SCORE.get(plugin.get("zh", "unknown"), 0)
-    maintained = 0
-    updated = plugin.get("updated") or ""
-    if updated and not plugin.get("archived"):
-        try:
-            year, month = (int(x) for x in updated.split("-")[:2])
-            now = time.gmtime()
-            months_old = (now.tm_year - year) * 12 + (now.tm_mon - month)
-            maintained = 1 if months_old <= 6 else 0
-        except Exception:
-            maintained = 0
+    maintained = is_maintained(plugin)
     stars = math.log2(max(1, int(plugin.get("stars") or 0)) + 1)
     rel = relevance(plugin, groups)
     return (tier_rank, rel + zh * 20 + maintained * 10 + stars)

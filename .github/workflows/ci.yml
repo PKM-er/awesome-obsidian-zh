@@ -12,6 +12,7 @@ on:
       - "skills/**"
       - "plugins.json"
       - "llms.txt"
+      - "I18N_GUIDE.md"
   push:
     branches: [main]
     paths:
@@ -24,6 +25,7 @@ on:
       - "skills/**"
       - "plugins.json"
       - "llms.txt"
+      - "I18N_GUIDE.md"
   workflow_dispatch:
 
 jobs:
@@ -56,22 +58,5 @@ jobs:
           curl -fsSL "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz" | tar -xz -C /tmp actionlint
           /tmp/actionlint
 
-      - name: Validate README
+      - name: Validate README and plugins.json
         run: python .github/scripts/check_plugins.py --validate
-
-      - name: Validate plugins.json
-        run: |
-          python - <<'PY'
-          import json
-          with open("plugins.json", encoding="utf-8") as f:
-              data = json.load(f)
-          assert data.get("schema_version") == 1, "bad schema_version"
-          plugins = data.get("plugins")
-          assert isinstance(plugins, list) and plugins, "plugins list empty"
-          assert data.get("counts", {}).get("plugins") == len(plugins), "counts.plugins mismatch"
-          required = {"name", "repo", "author", "category", "tier", "description", "updated", "archived", "stale", "stars", "zh", "zh_evidence", "in_registry", "plugin_id"}
-          for i, p in enumerate(plugins):
-              missing = required - set(p)
-              assert not missing, f"entry {i} missing {missing}"
-          print(f"plugins.json valid ({len(plugins)} plugins)")
-          PY
