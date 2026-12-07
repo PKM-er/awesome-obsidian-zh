@@ -79,6 +79,15 @@ jobs:
           HTTP_TIMEOUT: 30
         run: python .github/scripts/check_plugins.py --freshness-readme
 
+      - name: Export AI agent plugin index
+        # plugins.json + zh_cache.json are generated from README/OBSERVE plus
+        # freshness and Chinese-support evidence. The 30-day zh cache keeps
+        # API usage bounded: only new or expired entries are re-checked.
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          HTTP_TIMEOUT: 30
+        run: python .github/scripts/check_plugins.py --export
+
       - name: Validate README and OBSERVE before commit
         # Single gate right before the atomic commit so a bad render can never
         # be pushed to main.
@@ -97,7 +106,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git add README.md OBSERVE.md .github/needs-desc.md .github/scripts/freshness_cache.json .github/scripts/checked_plugins.json
+          git add README.md OBSERVE.md .github/needs-desc.md .github/scripts/freshness_cache.json .github/scripts/checked_plugins.json plugins.json .github/scripts/zh_cache.json
           if git diff --cached --quiet; then
             echo "no scan changes to commit"
           else
@@ -105,6 +114,8 @@ jobs:
               MSG="${PR_TITLE} [skip ci]"
             elif [ "$CACHE_CHANGED" = "true" ]; then
               MSG="chore: refresh plugin cache and freshness markers [skip ci]"
+            elif ! git diff --cached --quiet -- plugins.json .github/scripts/zh_cache.json; then
+              MSG="chore: refresh AI agent plugin index [skip ci]"
             else
               MSG="chore: refresh freshness markers and needs-desc backlog [skip ci]"
             fi

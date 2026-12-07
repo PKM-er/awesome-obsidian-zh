@@ -1,0 +1,2921 @@
+{
+  "0918nobita/obsidian-zhongwen-block": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 35,
+    "checked_at": "2026-12-07T02:42:46.872995+00:00",
+    "zh_cjk": 9
+  },
+  "0xcjl/RecordNote": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:14.736100+00:00",
+    "zh_cjk": 2019
+  },
+  "0xTack/obsidian-under-the-sun": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:15.361861+00:00",
+    "zh_cjk": 1423
+  },
+  "0xTack/OmniBooks": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:15.504376+00:00",
+    "zh_cjk": 629
+  },
+  "1012-web/better-search-result-views": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:47.056708+00:00",
+    "zh_cjk": 1706
+  },
+  "1569y/html-export-preview": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:15.819082+00:00",
+    "zh_cjk": 727
+  },
+  "18030838922/quark-note-sync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:15.729343+00:00",
+    "zh_cjk": 3289
+  },
+  "3265204/obsidian-inline-predict": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-cn.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:15.773149+00:00",
+    "zh_cjk": 0
+  },
+  "abismalmx/MySecret": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh.ts",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:06.460344+00:00",
+    "zh_cjk": 0
+  },
+  "adventurer2008/wujie-hub": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:16.350238+00:00",
+    "zh_cjk": 2293
+  },
+  "afanos/notes-to-html-pages": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 15,
+    "checked_at": "2026-12-07T02:43:00.410442+00:00",
+    "zh_cjk": 1408
+  },
+  "ai-chen2050/obsidian-wechat-public-platform": {
+    "zh": "docs",
+    "zh_evidence": "README-zh.md",
+    "stars": 149,
+    "checked_at": "2026-12-07T02:43:00.625174+00:00",
+    "zh_cjk": 618
+  },
+  "aidenlx/cm-chs-patch": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 259,
+    "checked_at": "2026-12-07T02:42:42.586183+00:00",
+    "zh_cjk": 714
+  },
+  "AIPMwx/obsidian-md-annotator": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:16.308259+00:00",
+    "zh_cjk": 1776
+  },
+  "AlinaWang321/ai-linzi-obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:00.692964+00:00",
+    "zh_cjk": 13357
+  },
+  "alvinfunborn/lac-costset": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:16.677755+00:00",
+    "zh_cjk": 773
+  },
+  "anightmonarch/obsidian-wechat-workbench": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:17.449783+00:00",
+    "zh_cjk": 2001
+  },
+  "AnthemZhou/Nebula_Focus": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:17.497413+00:00",
+    "zh_cjk": 3419
+  },
+  "any-block/any-block": {
+    "zh": "ui",
+    "zh_evidence": "src/ABConverter/locales/zh-cn.ts",
+    "stars": 569,
+    "checked_at": "2026-12-07T02:42:46.822007+00:00",
+    "zh_cjk": 0
+  },
+  "ArctiCat14/obsidian-ai-connected": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:17.560236+00:00",
+    "zh_cjk": 2212
+  },
+  "aStudyMachine/sub-page": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:17.712884+00:00",
+    "zh_cjk": 951
+  },
+  "aurastywear3-netizen/homebound-webdav": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:17.766706+00:00",
+    "zh_cjk": 2515
+  },
+  "AuroraEchop/MindFlow": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:10.476873+00:00",
+    "zh_cjk": 1401
+  },
+  "Awen-9/obsidian-mindtree": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:17.942765+00:00",
+    "zh_cjk": 1001
+  },
+  "BADtoBad/obsidian-bucket-sidebar": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:42:40.135519+00:00",
+    "zh_cjk": 1121
+  },
+  "BADtoBad/with-keyline": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:42:47.533946+00:00",
+    "zh_cjk": 1744
+  },
+  "BCS1037/codian": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-CN.json",
+    "stars": 31,
+    "checked_at": "2026-12-07T02:42:55.051451+00:00",
+    "zh_cjk": 0
+  },
+  "beimohai/AniLink-Obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:43:18.306068+00:00",
+    "zh_cjk": 4505
+  },
+  "beimohai/Easy-Bookkeeping-Obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README_zh-CN.md",
+    "stars": 30,
+    "checked_at": "2026-12-07T02:42:51.220299+00:00",
+    "zh_cjk": 5342
+  },
+  "beimohai/TradeNote-Obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:18.293504+00:00",
+    "zh_cjk": 1962
+  },
+  "Benature/obsidian-co-notes": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:19.512042+00:00",
+    "zh_cjk": 1493
+  },
+  "berry51/berry-radio": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:20.434812+00:00",
+    "zh_cjk": 2787
+  },
+  "Bevis23/vault-hub": {
+    "zh": "docs",
+    "zh_evidence": "README_ZH.md",
+    "stars": 12,
+    "checked_at": "2026-12-07T02:42:40.211950+00:00",
+    "zh_cjk": 1741
+  },
+  "bigmanbaron/qingjian-home": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:19.314826+00:00",
+    "zh_cjk": 422
+  },
+  "bilibilijojo/obsidian-syntax-palette": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:48.421747+00:00",
+    "zh_cjk": 658
+  },
+  "Blontern/obsidian-media-marker": {
+    "zh": "docs",
+    "zh_evidence": "README_CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:54.119032+00:00",
+    "zh_cjk": 600
+  },
+  "bransoninbrazil/BigCaseManager3": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:19.823885+00:00",
+    "zh_cjk": 446
+  },
+  "bratietokone/Linker4Obsidian": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh-CN.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:19.063971+00:00",
+    "zh_cjk": 0
+  },
+  "BugStack27/obsidian-tag-relation": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:20.721020+00:00",
+    "zh_cjk": 1130
+  },
+  "busyoGG/SmoothCursor": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 7,
+    "checked_at": "2026-12-07T02:42:40.001309+00:00",
+    "zh_cjk": 238
+  },
+  "butfool/obsidian-hierarchy-navigator": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:21.458886+00:00",
+    "zh_cjk": 1127
+  },
+  "Cesemess/obsidian-uni-calendar": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:19.976434+00:00",
+    "zh_cjk": 20
+  },
+  "changxi4848/excalidraw-canvas-optimizer": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:43:21.053195+00:00",
+    "zh_cjk": 783
+  },
+  "Chartreuse310/obsidian-today-sidebar": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:51.561815+00:00",
+    "zh_cjk": 1914
+  },
+  "cherishh/obsidian-bear-cursor": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:21.267193+00:00",
+    "zh_cjk": 517
+  },
+  "chick26/resume-atelier": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:22.455760+00:00",
+    "zh_cjk": 1120
+  },
+  "chrisgurney/obsidian-note-toolbar": {
+    "zh": "ui",
+    "zh_evidence": "src/I18n/gallery/zh-CN.json",
+    "stars": 800,
+    "checked_at": "2026-12-07T02:42:39.812311+00:00",
+    "zh_cjk": 0
+  },
+  "church06/pen-canvas": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:21.671226+00:00",
+    "zh_cjk": 2483
+  },
+  "cimu233/obsidian-mesh-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:00.505252+00:00",
+    "zh_cjk": 869
+  },
+  "cimuyang/text-reference": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:21.991021+00:00",
+    "zh_cjk": 773
+  },
+  "cimuyang/xiaoji": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:22.443984+00:00",
+    "zh_cjk": 402
+  },
+  "Circleyan/whiteboat-obsidian-water": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:22.978984+00:00",
+    "zh_cjk": 2
+  },
+  "Citrussy/obsidian-cursor-smooth-jump": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:22.959668+00:00",
+    "zh_cjk": 1737
+  },
+  "clip2md/clip2md-desktop-tools": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:23.512518+00:00",
+    "zh_cjk": 2926
+  },
+  "crazy5/obsidian-transfer-latex-from-AI": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:23.215112+00:00",
+    "zh_cjk": 545
+  },
+  "crisxuan/native-file-drag": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:23.544010+00:00",
+    "zh_cjk": 473
+  },
+  "crli-idea/VaultBranch": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:24.134469+00:00",
+    "zh_cjk": 757
+  },
+  "CryingObsidian-CO/obsidian-layer-base": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:24.408128+00:00",
+    "zh_cjk": 3557
+  },
+  "Cyber-bike1949/LingXi1949": {
+    "zh": "ui",
+    "zh_evidence": "packages/obsidian-plugin/src/i18n/locales/zh-CN.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:55.375402+00:00",
+    "zh_cjk": 0
+  },
+  "Cynthia2023XY/obsidian-language-leaf": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/locale/zh-TW.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:23.664648+00:00",
+    "zh_cjk": 0
+  },
+  "Cynthia2023XY/obsidian-wechat-reader": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:25.662748+00:00",
+    "zh_cjk": 3926
+  },
+  "dan9574/office-flow": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:25.184871+00:00",
+    "zh_cjk": 1976
+  },
+  "Deepsealight/obsidian-relatetime": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:25.201566+00:00",
+    "zh_cjk": 1091
+  },
+  "deku0818/xSync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:25.386320+00:00",
+    "zh_cjk": 690
+  },
+  "DevilRoshan/obsidian-lunar-calendar": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 34,
+    "checked_at": "2026-12-07T02:42:51.513822+00:00",
+    "zh_cjk": 1051
+  },
+  "Devon22/obsidian-gridexplorer": {
+    "zh": "ui",
+    "zh_evidence": "src/translations/zh-TW.ts",
+    "stars": 85,
+    "checked_at": "2026-12-07T02:42:39.631807+00:00",
+    "zh_cjk": 0
+  },
+  "DiTingAI/obsidian-aiditing": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:25.588889+00:00",
+    "zh_cjk": 2065
+  },
+  "dlsdgj/obsidian-lan-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:25.820520+00:00",
+    "zh_cjk": 1740
+  },
+  "dmstory/obsidian-mermaid-standard": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:25.706204+00:00",
+    "zh_cjk": 57
+  },
+  "dodo13114arch/i-have-a-rock": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:27.326808+00:00",
+    "zh_cjk": 4
+  },
+  "dtta520-cpu/bingo-garden": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:27.151360+00:00",
+    "zh_cjk": 2655
+  },
+  "duany2026/important-days": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:27.149381+00:00",
+    "zh_cjk": 5809
+  },
+  "duany2026/obsidian-monthly-tasks": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:27.389146+00:00",
+    "zh_cjk": 1322
+  },
+  "edonyzpc/personal-assistant": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/pagelet/zh.json",
+    "stars": 150,
+    "checked_at": "2026-12-07T02:43:07.228290+00:00",
+    "zh_cjk": 0
+  },
+  "eduaiot/eduaiot-ai-notes": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:27.713696+00:00",
+    "zh_cjk": 438
+  },
+  "EdwinZhanCN/obsidian-icap-agent": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 122,
+    "checked_at": "2026-12-07T02:42:56.102099+00:00",
+    "zh_cjk": 1888
+  },
+  "elliott-json-park/obsidian-class-timetable": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 6,
+    "checked_at": "2026-12-07T02:42:51.521207+00:00",
+    "zh_cjk": 10
+  },
+  "elliott-json-park/obsidian-download-pulse": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:43:07.960282+00:00",
+    "zh_cjk": 431
+  },
+  "elliott-json-park/obsidian-tag-graph": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:42:48.131270+00:00",
+    "zh_cjk": 446
+  },
+  "elliott-json-park/obsidian-vault-orrery": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 7,
+    "checked_at": "2026-12-07T02:42:48.532237+00:00",
+    "zh_cjk": 350
+  },
+  "elliott-json-park/obsidian-vault-pet": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 41,
+    "checked_at": "2026-12-07T02:43:12.469610+00:00",
+    "zh_cjk": 355
+  },
+  "entire-vc/evc-team-relay-mcp": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:42:55.820994+00:00",
+    "zh_cjk": 0
+  },
+  "EwigMidori/obsidian-lean4": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:27.269526+00:00",
+    "zh_cjk": 1877
+  },
+  "Falling-anyway/zhushroom-calendar": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:27.446479+00:00",
+    "zh_cjk": 125
+  },
+  "fancykaras/cloud-vault-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:27.734172+00:00",
+    "zh_cjk": 1295
+  },
+  "fangjing2021/obsidian-synology-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 6,
+    "checked_at": "2026-12-07T02:43:01.299979+00:00",
+    "zh_cjk": 485
+  },
+  "fat-pumpkin/SmarTask": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:28.418987+00:00",
+    "zh_cjk": 0
+  },
+  "Feng6611/Obsidian-File-Ignore": {
+    "zh": "docs",
+    "zh_evidence": "README-zh.md",
+    "stars": 28,
+    "checked_at": "2026-12-07T02:43:12.583074+00:00",
+    "zh_cjk": 866
+  },
+  "flmaximwang/ObsidianPlugin-AnnexGallery": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:28.977950+00:00",
+    "zh_cjk": 1103
+  },
+  "Floernt/hypomnema": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:29.771180+00:00",
+    "zh_cjk": 11
+  },
+  "flovst/obsidian-paraflow": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:42:40.592302+00:00",
+    "zh_cjk": 595
+  },
+  "FlowerSea111222/obsidian-video-note-studio": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:29.138601+00:00",
+    "zh_cjk": 8399
+  },
+  "foxycape/obsidian-pdf": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-TW.json",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:43:01.000735+00:00",
+    "zh_cjk": 0
+  },
+  "fqm1149/latex-super-converter": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:28.964678+00:00",
+    "zh_cjk": 710
+  },
+  "frank6com/obsidian-harness-like": {
+    "zh": "ui",
+    "zh_evidence": "apps/plugin/src/i18n/zh.ts",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:42:55.714338+00:00",
+    "zh_cjk": 0
+  },
+  "Frank998-dpf/plugin-zh-notes": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:13.575897+00:00",
+    "zh_cjk": 2311
+  },
+  "Frecely/obsidian-merged-table": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:29.288940+00:00",
+    "zh_cjk": 1534
+  },
+  "GasonW/feishu-document-layout": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:29.366078+00:00",
+    "zh_cjk": 1780
+  },
+  "gengbl/articlewriter-obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:30.619628+00:00",
+    "zh_cjk": 4033
+  },
+  "gengyabc/naotu": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 10,
+    "checked_at": "2026-12-07T02:43:10.030391+00:00",
+    "zh_cjk": 0
+  },
+  "Gintmos/knowledge-workbench": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:30.700460+00:00",
+    "zh_cjk": 3278
+  },
+  "GitHub-Xzhi/obsidian-close-and-switch-to-recent-tab": {
+    "zh": "docs",
+    "zh_evidence": "README-ZH.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:48.647200+00:00",
+    "zh_cjk": 436
+  },
+  "GitHub-Xzhi/obsidian-remember-settings-window": {
+    "zh": "ui",
+    "zh_evidence": "src/locale/defaults/zh-cn.json",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:30.041378+00:00",
+    "zh_cjk": 0
+  },
+  "godfatherlg/fakecard": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:30.842825+00:00",
+    "zh_cjk": 2659
+  },
+  "Gonsix/daylight": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh-CN.json",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:30.697891+00:00",
+    "zh_cjk": 0
+  },
+  "goodends/arc-hover-sidebar": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:30.950480+00:00",
+    "zh_cjk": 821
+  },
+  "gorazenxu/pimate": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 13,
+    "checked_at": "2026-12-07T02:42:56.825415+00:00",
+    "zh_cjk": 272
+  },
+  "Gowntn/obsidian-folder-forge": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:31.089789+00:00",
+    "zh_cjk": 1822
+  },
+  "guopanqi/obsidian-canvas-authoring": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:31.625258+00:00",
+    "zh_cjk": 802
+  },
+  "guopenghui/obsidian-quiet-outline": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/locale/zh-TW.ts",
+    "stars": 605,
+    "checked_at": "2026-12-07T02:42:39.661560+00:00",
+    "zh_cjk": 0
+  },
+  "H9-G/checkbox-reminder": {
+    "zh": "docs",
+    "zh_evidence": "docs/README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:32.036157+00:00",
+    "zh_cjk": 526
+  },
+  "H9-G/editor-like-reading-view": {
+    "zh": "docs",
+    "zh_evidence": "docs/README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:32.609133+00:00",
+    "zh_cjk": 351
+  },
+  "H9-G/open-mode-control": {
+    "zh": "docs",
+    "zh_evidence": "docs/README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:33.049717+00:00",
+    "zh_cjk": 445
+  },
+  "H9-G/pdf-preview-print": {
+    "zh": "docs",
+    "zh_evidence": "docs/README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:32.480412+00:00",
+    "zh_cjk": 775
+  },
+  "H9-G/sidebar-tab-picker": {
+    "zh": "docs",
+    "zh_evidence": "docs/README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:32.463645+00:00",
+    "zh_cjk": 375
+  },
+  "Hadesls/Hadesr-obai": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:32.717299+00:00",
+    "zh_cjk": 1105
+  },
+  "Hadesls/MDbase64": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:32.783466+00:00",
+    "zh_cjk": 1144
+  },
+  "hansai-art/obsidian-hans-kanban": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-TW.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:51.680581+00:00",
+    "zh_cjk": 0
+  },
+  "hansai-art/obsidian-tw-tts": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-tw.ts",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:43:11.813001+00:00",
+    "zh_cjk": 0
+  },
+  "haochen12/obsidian-ask-your-notes": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:33.965552+00:00",
+    "zh_cjk": 2077
+  },
+  "HatanoChihiro/obsidian-webnovel-assistant": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-CN.json",
+    "stars": 273,
+    "checked_at": "2026-12-07T02:43:13.092145+00:00",
+    "zh_cjk": 0
+  },
+  "hcg1023/obsidian-infographic-plus": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/locale/zh-cn.ts",
+    "stars": 8,
+    "checked_at": "2026-12-07T02:42:48.052776+00:00",
+    "zh_cjk": 0
+  },
+  "helantianshen/oss-sync": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:34.622555+00:00",
+    "zh_cjk": 1608
+  },
+  "HoHoLab/vault-codex": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-CN.json",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:33.802512+00:00",
+    "zh_cjk": 0
+  },
+  "Hong-Da/Obsidian-multi-backup": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-CN.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:33.631069+00:00",
+    "zh_cjk": 0
+  },
+  "hotdog-box/obsidian-video-library": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:34.621152+00:00",
+    "zh_cjk": 5482
+  },
+  "HuiStin2021/obsidian-chinese-smart-numbering": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:34.493634+00:00",
+    "zh_cjk": 963
+  },
+  "HWY1dot0/obsidian-screenshot-selection": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:13.681223+00:00",
+    "zh_cjk": 982
+  },
+  "iam1maker/obsidian-link-peek": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:42:48.064856+00:00",
+    "zh_cjk": 0
+  },
+  "iBlinkQ/Flomo2Obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 40,
+    "checked_at": "2026-12-07T02:43:01.179328+00:00",
+    "zh_cjk": 1770
+  },
+  "iceblyte/tab-tray": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-cn.ts",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:42:48.352672+00:00",
+    "zh_cjk": 0
+  },
+  "ichris007/nav-dock": {
+    "zh": "docs",
+    "zh_evidence": "README_ZH.md",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:42:40.492191+00:00",
+    "zh_cjk": 1998
+  },
+  "iikira/obsidian-nihong-ai-explain": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:34.686832+00:00",
+    "zh_cjk": 690
+  },
+  "imsang27/obsidian-tab-groups": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-tw.json",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:42:49.038986+00:00",
+    "zh_cjk": 0
+  },
+  "incredible404-rgb/tuopan": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:35.014274+00:00",
+    "zh_cjk": 746
+  },
+  "inkad-code/AgentLens-for-Obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:35.846086+00:00",
+    "zh_cjk": 1759
+  },
+  "irisable/wp-publisher-for-obsidian": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-cn.json",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:01.265983+00:00",
+    "zh_cjk": 0
+  },
+  "Irvinfaith/wolai-migration": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:35.776642+00:00",
+    "zh_cjk": 1940
+  },
+  "ivaneye/obsidian-files-cooker": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 68,
+    "checked_at": "2026-12-07T02:43:07.961246+00:00",
+    "zh_cjk": 2832
+  },
+  "Ivansushkin/obsidian-vault-dock": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:35.678215+00:00",
+    "zh_cjk": 11
+  },
+  "Jackiechan24/WeChat_gzh_studio": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:36.349926+00:00",
+    "zh_cjk": 1262
+  },
+  "Jackiechan24/xhs_card_studio": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:36.179384+00:00",
+    "zh_cjk": 772
+  },
+  "JackWeiGogoga/gogoga-icons": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:14.566608+00:00",
+    "zh_cjk": 537
+  },
+  "JackWeiGogoga/gogoga-table": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 34,
+    "checked_at": "2026-12-07T02:42:43.207700+00:00",
+    "zh_cjk": 5708
+  },
+  "jem-code-sss/obsidian-voice-diary-recorder": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:36.618550+00:00",
+    "zh_cjk": 1767
+  },
+  "JH0531/obsidian-autogallery": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh.js",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:35.975170+00:00",
+    "zh_cjk": 0
+  },
+  "JiangYanCoder/MathBox": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:36.718995+00:00",
+    "zh_cjk": 0
+  },
+  "jiangyugang/obsidian-beautify": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:37.634803+00:00",
+    "zh_cjk": 951
+  },
+  "jiaoxiu20040903-crypto/Agent_Review": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:56.840549+00:00",
+    "zh_cjk": 3077
+  },
+  "jiaoyingxing/storage-cleanup": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-cn.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:37.317382+00:00",
+    "zh_cjk": 0
+  },
+  "JiayuREN1127/cjk-emphasis-fix": {
+    "zh": "docs",
+    "zh_evidence": "README_CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:38.266754+00:00",
+    "zh_cjk": 865
+  },
+  "jiuxianzai/obsidian-octavo-toolbar": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:38.051648+00:00",
+    "zh_cjk": 1055
+  },
+  "jjeejj/obsidian-quiet-kanban": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:37.854302+00:00",
+    "zh_cjk": 1109
+  },
+  "jmedzen/ezindex": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:41.749687+00:00",
+    "zh_cjk": 4
+  },
+  "joeseesun/qiaomu-audio": {
+    "zh": "docs",
+    "zh_evidence": "README_ZH.md",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:42:53.472075+00:00",
+    "zh_cjk": 1480
+  },
+  "Johns18104/obsidian-pdfmark": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:39.080031+00:00",
+    "zh_cjk": 2055
+  },
+  "joyitang/canvas-joy": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:38.765091+00:00",
+    "zh_cjk": 368
+  },
+  "JuckZ/awesome-brain-manager": {
+    "zh": "ui",
+    "zh_evidence": "apps/obsidian-plugin/src/locale/zh-cn.ts",
+    "stars": 104,
+    "checked_at": "2026-12-07T02:42:49.400312+00:00",
+    "zh_cjk": 0
+  },
+  "Juhao147/aio-explorer": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:41.414800+00:00",
+    "zh_cjk": 1195
+  },
+  "jukkau/HomePulse": {
+    "zh": "docs",
+    "zh_evidence": "README_ZH.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:43.298754+00:00",
+    "zh_cjk": 1374
+  },
+  "junhuihuang/obsidian-advanced-mindmap": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:43.753934+00:00",
+    "zh_cjk": 879
+  },
+  "Junzi-ana/better-quizbox": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:43:14.040601+00:00",
+    "zh_cjk": 761
+  },
+  "Junzi-ana/equation-ordinal": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:38.525763+00:00",
+    "zh_cjk": 1104
+  },
+  "JWCzju/markdown-treetable": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:39.071924+00:00",
+    "zh_cjk": 491
+  },
+  "Kamijoucen/obsidian-short-notes": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:39.352059+00:00",
+    "zh_cjk": 470
+  },
+  "katananananna/pinyin-companion": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:40.256189+00:00",
+    "zh_cjk": 85
+  },
+  "KeiYuHin/zotero-obsidian-bridge": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 13,
+    "checked_at": "2026-12-07T02:43:02.162636+00:00",
+    "zh_cjk": 1131
+  },
+  "keyoneway/hover-image": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:39.970771+00:00",
+    "zh_cjk": 642
+  },
+  "Kflho/obsidian-locally-save": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:40.257261+00:00",
+    "zh_cjk": 2627
+  },
+  "Kflho/obsidian-note-tidy": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:40.969082+00:00",
+    "zh_cjk": 3071
+  },
+  "kiefeng/merchart": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:40.419904+00:00",
+    "zh_cjk": 529
+  },
+  "kingbeyond/obsidian-super-table": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh-CN.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:41.162813+00:00",
+    "zh_cjk": 0
+  },
+  "KivenBig/obsidian-deepseek-chat": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:41.398260+00:00",
+    "zh_cjk": 850
+  },
+  "Kivisolipse/Rakkan": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:40.866290+00:00",
+    "zh_cjk": 1339
+  },
+  "ko-Ani/obsidian-virtual-mount": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:41.692944+00:00",
+    "zh_cjk": 1769
+  },
+  "KOFKINO/onenote-like-navigator": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:42.350610+00:00",
+    "zh_cjk": 2140
+  },
+  "kotoba-rin/LCTPlugin": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:42.214975+00:00",
+    "zh_cjk": 4528
+  },
+  "kqint/obsidian-zone-scroll-zoom": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh-CN.json",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:42:42.847677+00:00",
+    "zh_cjk": 0
+  },
+  "Kristinblue/blueee-notes": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:42.367846+00:00",
+    "zh_cjk": 2699
+  },
+  "Kryon-4Y4/mindmap-canvas": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:42.058449+00:00",
+    "zh_cjk": 137
+  },
+  "lacemou/RefactorLens": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:42.521848+00:00",
+    "zh_cjk": 1923
+  },
+  "laginae/note-reader-cosyvoice": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:02.648716+00:00",
+    "zh_cjk": 24690
+  },
+  "laginae/papermark": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:42.781001+00:00",
+    "zh_cjk": 3072
+  },
+  "Lapis0x0/obsidian-yolo": {
+    "zh": "ui",
+    "zh_evidence": "modules/learning/src/i18n/zh.ts",
+    "stars": 1407,
+    "checked_at": "2026-12-07T02:42:56.366276+00:00",
+    "zh_cjk": 0
+  },
+  "lazyloong/obsidian-fuzzy-chinese": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 78,
+    "checked_at": "2026-12-07T02:42:43.653043+00:00",
+    "zh_cjk": 549
+  },
+  "LCPYM/readease-obsidian": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:43.590517+00:00",
+    "zh_cjk": 4
+  },
+  "leftlive/mapdown": {
+    "zh": "docs",
+    "zh_evidence": "Readme-zh.md",
+    "stars": 7,
+    "checked_at": "2026-12-07T02:43:43.675716+00:00",
+    "zh_cjk": 2440
+  },
+  "leschamy4-del/obsidian-dedao-kb-sync": {
+    "zh": "docs",
+    "zh_evidence": "README_ZH.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:02.699687+00:00",
+    "zh_cjk": 943
+  },
+  "lesk-org/obsidian-bases-calendar": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:43.596503+00:00",
+    "zh_cjk": 315
+  },
+  "letheli710/obsidian-fluid-sidebar": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:44.129406+00:00",
+    "zh_cjk": 1186
+  },
+  "letheli710/obsidian-notebook-navigator-folder-tools": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:44.007879+00:00",
+    "zh_cjk": 1660
+  },
+  "licfcn/link-mindmap": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:10.895838+00:00",
+    "zh_cjk": 477
+  },
+  "LinYunerr/Journal-Sync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:43:44.075963+00:00",
+    "zh_cjk": 1776
+  },
+  "liyifan2004/obsidian-media-speed-enhancer": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:44.449258+00:00",
+    "zh_cjk": 447
+  },
+  "lizijing98/calendar-panel": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-CN.ts",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:42:51.616398+00:00",
+    "zh_cjk": 0
+  },
+  "ll905518294/obsidian-vault-doctor": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:44.782961+00:00",
+    "zh_cjk": 6646
+  },
+  "LLLLAAAA2333/vault-content-sync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:45.161026+00:00",
+    "zh_cjk": 1419
+  },
+  "LLllCCC/grove-reader": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:45.499559+00:00",
+    "zh_cjk": 6247
+  },
+  "lmce72/intelliscroll": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:45.741075+00:00",
+    "zh_cjk": 4
+  },
+  "louis-1448-2/obsidian-zh-search": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:46.364911+00:00",
+    "zh_cjk": 344
+  },
+  "louiseleeAI/pineapple-english": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:46.136941+00:00",
+    "zh_cjk": 3639
+  },
+  "louvlwu/obsidian-aindentpaper": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:43:09.581669+00:00",
+    "zh_cjk": 2257
+  },
+  "lufei150426/lumi-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:03.326616+00:00",
+    "zh_cjk": 437
+  },
+  "luoxin9510/inkwright": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:46.142335+00:00",
+    "zh_cjk": 2023
+  },
+  "magicbaobaoli/obsidian-getnote": {
+    "zh": "ui",
+    "zh_evidence": "locale/zh.json",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:45.811902+00:00",
+    "zh_cjk": 0
+  },
+  "makediff/obsidian-wucai": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 13,
+    "checked_at": "2026-12-07T02:43:02.637348+00:00",
+    "zh_cjk": 8
+  },
+  "maple110011/dsh-obsidian-math": {
+    "zh": "ui",
+    "zh_evidence": "locale/zh.json",
+    "stars": 9,
+    "checked_at": "2026-12-07T02:42:56.295091+00:00",
+    "zh_cjk": 0
+  },
+  "MarkMindCkm/obsidian-markmind": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1074,
+    "checked_at": "2026-12-07T02:42:43.729421+00:00",
+    "zh_cjk": 8
+  },
+  "MatsuriMW/card-walk": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:46.904281+00:00",
+    "zh_cjk": 1732
+  },
+  "MatsuriMW/emacs-logseq-inspired-outline": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:47.071815+00:00",
+    "zh_cjk": 936
+  },
+  "MatsuriMW/hover-outline": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:47.074049+00:00",
+    "zh_cjk": 369
+  },
+  "MatsuriMW/logseq-style-fold": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:47.696891+00:00",
+    "zh_cjk": 1748
+  },
+  "MatsuriMW/logseq-style-tasks": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:48.226804+00:00",
+    "zh_cjk": 0
+  },
+  "matthew-pot/obsidian-quick-drop": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-TW.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:47.596852+00:00",
+    "zh_cjk": 0
+  },
+  "mazaoshe/ypp-book-shelf": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:03.037937+00:00",
+    "zh_cjk": 1172
+  },
+  "meghan008288/obsidian-syncmedic": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:47.974063+00:00",
+    "zh_cjk": 2014
+  },
+  "menomemo/obsidian-better-folder-notes": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:48.120123+00:00",
+    "zh_cjk": 629
+  },
+  "miaoziguan/obsidian-bamboo-immortals": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 10,
+    "checked_at": "2026-12-07T02:43:08.476419+00:00",
+    "zh_cjk": 4341
+  },
+  "miaoziguan/obsidian-chinese-plugin-market": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 42,
+    "checked_at": "2026-12-07T02:42:57.317062+00:00",
+    "zh_cjk": 888
+  },
+  "milubxaq/obsidian-pangu-cn": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:48.544799+00:00",
+    "zh_cjk": 282
+  },
+  "mokeyish/obsidian-enhancing-export": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/zh-CN.ts",
+    "stars": 554,
+    "checked_at": "2026-12-07T02:43:02.547193+00:00",
+    "zh_cjk": 0
+  },
+  "Moxifeng11/novel-writer-ai": {
+    "zh": "ui",
+    "zh_evidence": "i18n/messages/zh-CN.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:48.807773+00:00",
+    "zh_cjk": 0
+  },
+  "moyanmoyu/obsidian-life-map": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:48.930606+00:00",
+    "zh_cjk": 1987
+  },
+  "Moyf/harbor-tab": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-CN.ts",
+    "stars": 8,
+    "checked_at": "2026-12-07T02:42:49.399480+00:00",
+    "zh_cjk": 0
+  },
+  "Moyf/keyword-decorator": {
+    "zh": "docs",
+    "zh_evidence": "README-zh.md",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:42:44.568116+00:00",
+    "zh_cjk": 2796
+  },
+  "MrDongShan/obsidian-html-widget": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:49.697070+00:00",
+    "zh_cjk": 135
+  },
+  "muzaijian/obsidian-chat-log-render": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:49.693768+00:00",
+    "zh_cjk": 478
+  },
+  "n0ctx/obsidian-meeting-live": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:49.822895+00:00",
+    "zh_cjk": 0
+  },
+  "NatLee/obsidian-attachmenter": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-Hans.ts",
+    "stars": 6,
+    "checked_at": "2026-12-07T02:42:54.149562+00:00",
+    "zh_cjk": 0
+  },
+  "NatLee/obsidian-word-mode": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:50.217360+00:00",
+    "zh_cjk": 6577
+  },
+  "neoalex11/prism-glass": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:49.895034+00:00",
+    "zh_cjk": 1955
+  },
+  "nextcaicai/WXLink": {
+    "zh": "docs",
+    "zh_evidence": "README_CN.md",
+    "stars": 49,
+    "checked_at": "2026-12-07T02:43:03.074064+00:00",
+    "zh_cjk": 2663
+  },
+  "nicholaskj/pin-indicator": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:50.296619+00:00",
+    "zh_cjk": 1054
+  },
+  "nightfall-yl/obsidian-astra": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:50.218614+00:00",
+    "zh_cjk": 0
+  },
+  "nkyeah/better-calender": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:51.022752+00:00",
+    "zh_cjk": 173
+  },
+  "nnq7/obsidian-drawio-preview": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:42.061791+00:00",
+    "zh_cjk": 1572
+  },
+  "nnq7/obsidian-heading-guard": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:51.566721+00:00",
+    "zh_cjk": 1374
+  },
+  "Norman-lawyer/notes-activity-calendar": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:51.385870+00:00",
+    "zh_cjk": 1451
+  },
+  "notesynchelper/chinabrat": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:08.709467+00:00",
+    "zh_cjk": 506
+  },
+  "notesynchelper/obsidian-notehelper-v2": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 8,
+    "checked_at": "2026-12-07T02:43:03.258564+00:00",
+    "zh_cjk": 0
+  },
+  "notoriouslab/vault-curate": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-TW.md",
+    "stars": 164,
+    "checked_at": "2026-12-07T02:42:49.991106+00:00",
+    "zh_cjk": 4747
+  },
+  "nutstore/obsidian-nutstore-sync": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh.json",
+    "stars": 678,
+    "checked_at": "2026-12-07T02:43:03.709892+00:00",
+    "zh_cjk": 0
+  },
+  "nyable/obsidian-text-finder": {
+    "zh": "docs",
+    "zh_evidence": "README-zh_CN.md",
+    "stars": 52,
+    "checked_at": "2026-12-07T02:42:44.461159+00:00",
+    "zh_cjk": 990
+  },
+  "obsidian-forged/better-manager": {
+    "zh": "docs",
+    "zh_evidence": "docs/README_CN.md",
+    "stars": 85,
+    "checked_at": "2026-12-07T02:43:08.798067+00:00",
+    "zh_cjk": 7775
+  },
+  "obsidian-forged/i18n": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 838,
+    "checked_at": "2026-12-07T02:43:08.510685+00:00",
+    "zh_cjk": 1882
+  },
+  "onecat-77/moye-notes-free": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:51.790453+00:00",
+    "zh_cjk": 532
+  },
+  "OneLastHuman/obsidian-better-canvas": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:42:57.804949+00:00",
+    "zh_cjk": 2793
+  },
+  "oooing/ima-share-sync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:51.898334+00:00",
+    "zh_cjk": 1153
+  },
+  "open-center/ai-note-agent": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:52.482228+00:00",
+    "zh_cjk": 1957
+  },
+  "oranipost/visual-math-editor": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:42:44.682824+00:00",
+    "zh_cjk": 1642
+  },
+  "originem0/obsidian-cobrain": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:09.017175+00:00",
+    "zh_cjk": 1149
+  },
+  "ouatis/obsidian-bigao": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh-CN.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:44.459775+00:00",
+    "zh_cjk": 0
+  },
+  "ouatis/obsidian-desklamp": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:44.999116+00:00",
+    "zh_cjk": 1025
+  },
+  "ouatis/obsidian-skill-switchboard": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh-CN.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:56.967780+00:00",
+    "zh_cjk": 0
+  },
+  "Paipa03/obsidian-three-d-model-gallery": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:51.903270+00:00",
+    "zh_cjk": 2
+  },
+  "PandoraReads/HiLighter": {
+    "zh": "docs",
+    "zh_evidence": "docs/README_ZH.md",
+    "stars": 29,
+    "checked_at": "2026-12-07T02:42:58.670987+00:00",
+    "zh_cjk": 6450
+  },
+  "perezamadorluisenrique-gif/claude-studio": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:57.808018+00:00",
+    "zh_cjk": 0
+  },
+  "Pilgrimagecoding/obsidian-handnote-public": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 20,
+    "checked_at": "2026-12-07T02:42:45.820731+00:00",
+    "zh_cjk": 3898
+  },
+  "pixelxzen/Zisuzi-Weread-MP": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 25,
+    "checked_at": "2026-12-07T02:43:04.605430+00:00",
+    "zh_cjk": 1195
+  },
+  "PKM-er/obsidian-editing-toolbar": {
+    "zh": "ui",
+    "zh_evidence": "src/translations/locale/zh-cn.ts",
+    "stars": 1605,
+    "checked_at": "2026-12-07T02:42:44.998261+00:00",
+    "zh_cjk": 0
+  },
+  "PKM-er/obsidian-floating-toc-plugin": {
+    "zh": "ui",
+    "zh_evidence": "src/translations/locale/zh-cn.ts",
+    "stars": 292,
+    "checked_at": "2026-12-07T02:42:41.633274+00:00",
+    "zh_cjk": 0
+  },
+  "play2003/best-mermaid": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:04.784233+00:00",
+    "zh_cjk": 582
+  },
+  "psiQAQ/obsidian-kb-manager": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:52.607122+00:00",
+    "zh_cjk": 3199
+  },
+  "Qihoo360/obsidian-yunpan-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:04.603984+00:00",
+    "zh_cjk": 3717
+  },
+  "qing3962/password-protection": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 75,
+    "checked_at": "2026-12-07T02:43:09.007547+00:00",
+    "zh_cjk": 820
+  },
+  "qingxuanlin-s/obsidian-thought-navigator": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/locale/zh.ts",
+    "stars": 6,
+    "checked_at": "2026-12-07T02:42:49.545715+00:00",
+    "zh_cjk": 0
+  },
+  "quasicry/lilium": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:52.906171+00:00",
+    "zh_cjk": 486
+  },
+  "quasicry/pluscan": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-tw.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:52.939846+00:00",
+    "zh_cjk": 0
+  },
+  "Quorafind/Obsidian-Thino": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1375,
+    "checked_at": "2026-12-07T02:42:52.762240+00:00",
+    "zh_cjk": 2
+  },
+  "QYY542/qyy-baidu-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:53.381851+00:00",
+    "zh_cjk": 2033
+  },
+  "raf-159357/deepseek-vault-agent": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:53.416666+00:00",
+    "zh_cjk": 5545
+  },
+  "RainaJIA716/obsidian-canvas-quick-mindmap": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:10.951252+00:00",
+    "zh_cjk": 101
+  },
+  "remageht/note-galaxy": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-cn.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:53.481273+00:00",
+    "zh_cjk": 0
+  },
+  "remi-huang/planfold": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:52.970101+00:00",
+    "zh_cjk": 338
+  },
+  "Rexxall/obsidian-ai-assistant-suite": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:53.717558+00:00",
+    "zh_cjk": 1456
+  },
+  "Rexxall/obsidian-git-history-view": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:54.412806+00:00",
+    "zh_cjk": 1816
+  },
+  "Rexxall/obsidian-polyglot-helper": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:54.844145+00:00",
+    "zh_cjk": 2046
+  },
+  "Rexxall/obsidian-video-summary": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:55.125416+00:00",
+    "zh_cjk": 1947
+  },
+  "Rexxall/tasknotes-countdown": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:54.710580+00:00",
+    "zh_cjk": 1580
+  },
+  "rimpk901/obsidian-svg-sticker": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:43:55.127040+00:00",
+    "zh_cjk": 2
+  },
+  "rockbenben/bring-obsidian-to-front": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:09.877290+00:00",
+    "zh_cjk": 1380
+  },
+  "ryzencool/dinox-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 28,
+    "checked_at": "2026-12-07T02:43:05.185233+00:00",
+    "zh_cjk": 2012
+  },
+  "SakenW/trans-hub-obsidian-localizer": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:42:58.124700+00:00",
+    "zh_cjk": 11
+  },
+  "saltcoffee/AttachmentAtlas": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:54.680140+00:00",
+    "zh_cjk": 0
+  },
+  "saltcoffee/hover-bar": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-cn.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:54.817835+00:00",
+    "zh_cjk": 0
+  },
+  "saltcoffee/murmline": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:55.509251+00:00",
+    "zh_cjk": 751
+  },
+  "saltcoffee/prop-craft": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-cn.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:55.776839+00:00",
+    "zh_cjk": 0
+  },
+  "saltcoffee/six-dots": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:56.030855+00:00",
+    "zh_cjk": 0
+  },
+  "saltcoffee/slip-stream": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:56.511646+00:00",
+    "zh_cjk": 1778
+  },
+  "sarahokra/noctilucent": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-TW.js",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:56.135404+00:00",
+    "zh_cjk": 0
+  },
+  "scstc/mark-to-go": {
+    "zh": "ui",
+    "zh_evidence": "src/locales/zh.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:56.508459+00:00",
+    "zh_cjk": 0
+  },
+  "SdKay/obsidian-rich-property": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:56.288483+00:00",
+    "zh_cjk": 0
+  },
+  "SdKay/obsidian-rich-search": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:42:53.980399+00:00",
+    "zh_cjk": 0
+  },
+  "senjanson/lan-vault-sync": {
+    "zh": "docs",
+    "zh_evidence": "README-zh.md",
+    "stars": 7,
+    "checked_at": "2026-12-07T02:43:04.764340+00:00",
+    "zh_cjk": 4032
+  },
+  "Shir0Tak1na/EpXsC-Syntax": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:56.796016+00:00",
+    "zh_cjk": 1561
+  },
+  "shiyi-sun/obsidian-plugins-sun-daoru": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:05.222458+00:00",
+    "zh_cjk": 1689
+  },
+  "shiyi-sun/obsidian-plugins-sun-home": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:57.693039+00:00",
+    "zh_cjk": 2221
+  },
+  "sigmalos/Note-Agent": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:57.604858+00:00",
+    "zh_cjk": 4459
+  },
+  "silence-lei/code-block-toolkit": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:57.679147+00:00",
+    "zh_cjk": 115
+  },
+  "silence-lei/configsync-hub": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:57.245261+00:00",
+    "zh_cjk": 0
+  },
+  "SiliconNomadLucas/Plan-To-Day": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:58.608889+00:00",
+    "zh_cjk": 1472
+  },
+  "simoneven/obsidian-banxin": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:10.466133+00:00",
+    "zh_cjk": 1580
+  },
+  "sissilab/obsidian-image-toolkit": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/locale/zh-cn.ts",
+    "stars": 432,
+    "checked_at": "2026-12-07T02:42:54.828364+00:00",
+    "zh_cjk": 0
+  },
+  "skyue/obsidian-nldates-chinese": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:14.195058+00:00",
+    "zh_cjk": 711
+  },
+  "snailhome/obsidian-ijipu": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:42:50.796872+00:00",
+    "zh_cjk": 3351
+  },
+  "softlight0629/excerpt-collector": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:58.301959+00:00",
+    "zh_cjk": 1946
+  },
+  "Soren-ac/MindBraid": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:43:11.519743+00:00",
+    "zh_cjk": 2228
+  },
+  "sourit2001/content-library": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:12.183309+00:00",
+    "zh_cjk": 268
+  },
+  "spark-ai-boy/obsidian-wordpress-publisher": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:57.702188+00:00",
+    "zh_cjk": 0
+  },
+  "springrain1/obsidian-desktop-sticky-notes": {
+    "zh": "docs",
+    "zh_evidence": "README_cn.md",
+    "stars": 6,
+    "checked_at": "2026-12-07T02:42:42.069075+00:00",
+    "zh_cjk": 1528
+  },
+  "SSShooter/obsidian-mindmap": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 55,
+    "checked_at": "2026-12-07T02:42:45.422565+00:00",
+    "zh_cjk": 502
+  },
+  "ST31Orange/NyaHome": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:58.661342+00:00",
+    "zh_cjk": 823
+  },
+  "strangelion/obsidian-formula-library": {
+    "zh": "docs",
+    "zh_evidence": "README-cn.md",
+    "stars": 6,
+    "checked_at": "2026-12-07T02:42:46.307775+00:00",
+    "zh_cjk": 5363
+  },
+  "summervvorm/github-vault-sync-desktop": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:59.008149+00:00",
+    "zh_cjk": 135
+  },
+  "superbaseballman/clear-unused-attachment-obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:59.704901+00:00",
+    "zh_cjk": 941
+  },
+  "sxinyuhoo/pickme": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:55.167126+00:00",
+    "zh_cjk": 6188
+  },
+  "sxinyuhoo/TLT-timeline-things": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:43:59.656898+00:00",
+    "zh_cjk": 2826
+  },
+  "sxpwx/DuoAI-Agent-hub": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:59.997447+00:00",
+    "zh_cjk": 946
+  },
+  "sxpwx/obsidian-ai-assistant": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:59.658780+00:00",
+    "zh_cjk": 848
+  },
+  "sylvaire/obsidian-diff-sync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:00.268060+00:00",
+    "zh_cjk": 2836
+  },
+  "SyuanVenn/obsidian-diary-weather-china-aqi": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:44:00.589769+00:00",
+    "zh_cjk": 2326
+  },
+  "Tang-Jay/obsidain-pdf-rect-editor": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:00.452469+00:00",
+    "zh_cjk": 1768
+  },
+  "Tangerine-Cat888/chinese-ui-translator": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:00.722315+00:00",
+    "zh_cjk": 3824
+  },
+  "Tangerine-Cat888/zhaohua-xishi": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:01.751471+00:00",
+    "zh_cjk": 3517
+  },
+  "tanjialin-labs/target-copy": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:01.377600+00:00",
+    "zh_cjk": 1868
+  },
+  "tanzy226/obsidian-study-time-statistics": {
+    "zh": "ui",
+    "zh_evidence": "src/language/locale/zh.json",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:44:01.034324+00:00",
+    "zh_cjk": 0
+  },
+  "TarsLab/obsidian-tars": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/locale/zh-cn.ts",
+    "stars": 337,
+    "checked_at": "2026-12-07T02:42:57.923062+00:00",
+    "zh_cjk": 0
+  },
+  "Tasete/symbol-stripper": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-cn.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:01.429617+00:00",
+    "zh_cjk": 0
+  },
+  "taskgenius/taskgenius-plugin": {
+    "zh": "ui",
+    "zh_evidence": "i18n/zh-cn.json",
+    "stars": 582,
+    "checked_at": "2026-12-07T02:42:52.590799+00:00",
+    "zh_cjk": 0
+  },
+  "tiffanyiong/easy-text-highlighter": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-TW.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:05.686735+00:00",
+    "zh_cjk": 1010
+  },
+  "tiffanyiong/obsidian-animal-island-calendar": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:01.812819+00:00",
+    "zh_cjk": 4
+  },
+  "tingke/obsidian-any-viewer": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:42:42.182952+00:00",
+    "zh_cjk": 1908
+  },
+  "tmdt5217/external-vault": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:02.878405+00:00",
+    "zh_cjk": 4283
+  },
+  "ToddZZF/obsidian-analog-canvas": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:44:02.917268+00:00",
+    "zh_cjk": 600
+  },
+  "totok22/feishu-docs-publisher": {
+    "zh": "docs",
+    "zh_evidence": "README_ZH.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:02.801006+00:00",
+    "zh_cjk": 5084
+  },
+  "turlamai/obsidian-postly": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:02.825380+00:00",
+    "zh_cjk": 438
+  },
+  "TYH-ART/markdown-memos": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:03.209752+00:00",
+    "zh_cjk": 495
+  },
+  "v-49/obsidian-49-notion-gpt": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:03.029742+00:00",
+    "zh_cjk": 1146
+  },
+  "VaalRL/obsidian-agent-terminal": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:03.401686+00:00",
+    "zh_cjk": 6
+  },
+  "val3344/obsidian-update-relative-links": {
+    "zh": "docs",
+    "zh_evidence": "README_zh.md",
+    "stars": 39,
+    "checked_at": "2026-12-07T02:42:50.813185+00:00",
+    "zh_cjk": 388
+  },
+  "Vara326/quarto_adapter": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:03.860163+00:00",
+    "zh_cjk": 1391
+  },
+  "venvk/obsidian-library-plugin": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 31,
+    "checked_at": "2026-12-07T02:43:12.153399+00:00",
+    "zh_cjk": 0
+  },
+  "ViaCai/Hymns": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:04.452323+00:00",
+    "zh_cjk": 3426
+  },
+  "ViaCai/living-stone": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:04.704245+00:00",
+    "zh_cjk": 2961
+  },
+  "ViaCai/obsidian-bible-search-reader": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:05.281774+00:00",
+    "zh_cjk": 9610
+  },
+  "VinVinVin444/A-Home-Releases": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:42:53.593936+00:00",
+    "zh_cjk": 623
+  },
+  "Violaria/Tabularium-Obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:04.988372+00:00",
+    "zh_cjk": 655
+  },
+  "Virkiin/inkstone-pdf": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:05.001585+00:00",
+    "zh_cjk": 2410
+  },
+  "volmodaoist/Beyond-CodeTab": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:05.510776+00:00",
+    "zh_cjk": 3398
+  },
+  "vrtmrz/obsidian-livesync": {
+    "zh": "docs",
+    "zh_evidence": "README_cn.md",
+    "stars": 13162,
+    "checked_at": "2026-12-07T02:43:05.940046+00:00",
+    "zh_cjk": 1051
+  },
+  "vryTfmcat/four-layer-todo": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:05.424518+00:00",
+    "zh_cjk": 892
+  },
+  "wangcccccct/penbook": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 9,
+    "checked_at": "2026-12-07T02:43:06.330094+00:00",
+    "zh_cjk": 1868
+  },
+  "wangxiaoqian2042/trade-journal": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:06.010371+00:00",
+    "zh_cjk": 1820
+  },
+  "Wanjin5508/vault-coach": {
+    "zh": "docs",
+    "zh_evidence": "README_CN.md",
+    "stars": 9,
+    "checked_at": "2026-12-07T02:42:58.845652+00:00",
+    "zh_cjk": 5655
+  },
+  "Wanxp/obsidian-douban": {
+    "zh": "ui",
+    "zh_evidence": "src/org/wanxp/lang/locale/zh-cn.ts",
+    "stars": 282,
+    "checked_at": "2026-12-07T02:43:05.962716+00:00",
+    "zh_cjk": 0
+  },
+  "weichen-ink/file-master": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:06.532692+00:00",
+    "zh_cjk": 1559
+  },
+  "weigram/obsidian-univer": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:06.699861+00:00",
+    "zh_cjk": 413
+  },
+  "weizwz/obsidian-vitepress": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh.ts",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:43:14.287081+00:00",
+    "zh_cjk": 0
+  },
+  "west-shell/obsidian-chess-tree": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.json",
+    "stars": 5,
+    "checked_at": "2026-12-07T02:43:11.943988+00:00",
+    "zh_cjk": 0
+  },
+  "west-shell/obsidian-xiangqi": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.json",
+    "stars": 18,
+    "checked_at": "2026-12-07T02:43:12.330126+00:00",
+    "zh_cjk": 0
+  },
+  "Wing-zlatan/obsidian-attachment-cards": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:07.093124+00:00",
+    "zh_cjk": 631
+  },
+  "WinterMosquito/Obsidian-Mindmap-Studio": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 7,
+    "checked_at": "2026-12-07T02:42:46.779647+00:00",
+    "zh_cjk": 10251
+  },
+  "wlunan/MdAssetSync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:07.175636+00:00",
+    "zh_cjk": 1493
+  },
+  "wonderez/tab-settings-enhanced": {
+    "zh": "docs",
+    "zh_evidence": "README.cn.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:07.089255+00:00",
+    "zh_cjk": 3878
+  },
+  "wsa0227/feishu-sync-double": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:07.165536+00:00",
+    "zh_cjk": 3812
+  },
+  "wucy-personal/obsidian-mind-tree": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:07.520941+00:00",
+    "zh_cjk": 33
+  },
+  "wuyifan-code/Claudian-plus": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-CN.json",
+    "stars": 22,
+    "checked_at": "2026-12-07T02:42:50.176456+00:00",
+    "zh_cjk": 0
+  },
+  "xczs666/obsidian-diagram-ink": {
+    "zh": "docs",
+    "zh_evidence": "docs/README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:07.686768+00:00",
+    "zh_cjk": 1947
+  },
+  "xiaotianhu/obsidian-messager": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 32,
+    "checked_at": "2026-12-07T02:43:06.334490+00:00",
+    "zh_cjk": 98
+  },
+  "xidianhush/knowledge-graph-obsidian-plugin": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:08.647165+00:00",
+    "zh_cjk": 1152
+  },
+  "XijlI/endnote-cite": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:08.706876+00:00",
+    "zh_cjk": 522
+  },
+  "XIKONGSAKET/claudian-scheduler": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:08.627506+00:00",
+    "zh_cjk": 475
+  },
+  "XinwangTao/obsidian-ai-vault-assistant": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:42:58.931578+00:00",
+    "zh_cjk": 815
+  },
+  "xinxinrana/agentNote-Obsidian-": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 4,
+    "checked_at": "2026-12-07T02:44:09.508621+00:00",
+    "zh_cjk": 866
+  },
+  "xkk1213/mubu-mindmap": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:09.092700+00:00",
+    "zh_cjk": 2909
+  },
+  "Xr-7777/private-qr-sync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:09.619756+00:00",
+    "zh_cjk": 1496
+  },
+  "xueh0635-design/chatgpt-dil-local": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:44:09.206827+00:00",
+    "zh_cjk": 287
+  },
+  "Xv-Bowen/Claude-Style-Obsidian-Enhance": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:09.654230+00:00",
+    "zh_cjk": 1158
+  },
+  "Yaki-Blake/Cpp-Input-Guard": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:10.357052+00:00",
+    "zh_cjk": 1550
+  },
+  "yaleiyale/obsidian-emo-uploader": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/locale/zh-cn.ts",
+    "stars": 50,
+    "checked_at": "2026-12-07T02:42:54.988738+00:00",
+    "zh_cjk": 0
+  },
+  "yan-istart/IStart-Note-AI-Plugin": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:10.812553+00:00",
+    "zh_cjk": 8510
+  },
+  "yanqingwang/github-vault-force-sync": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:11.310269+00:00",
+    "zh_cjk": 5620
+  },
+  "yanqingwang/opensource-AI-vault-agent": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:42:58.842475+00:00",
+    "zh_cjk": 2560
+  },
+  "Yaozhuwa/easy-typing-obsidian": {
+    "zh": "ui",
+    "zh_evidence": "src/lang/locale/zh-CN.ts",
+    "stars": 784,
+    "checked_at": "2026-12-07T02:42:46.093902+00:00",
+    "zh_cjk": 0
+  },
+  "yeshimei/bz-bill": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:44:10.212680+00:00",
+    "zh_cjk": 0
+  },
+  "yeshimei/bz-reader": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh-tw.ts",
+    "stars": 45,
+    "checked_at": "2026-12-07T02:42:59.451049+00:00",
+    "zh_cjk": 0
+  },
+  "yeshimei/bz-review": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 9,
+    "checked_at": "2026-12-07T02:42:59.262855+00:00",
+    "zh_cjk": 0
+  },
+  "yhjes2019/pulsewright": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2,
+    "checked_at": "2026-12-07T02:44:11.220201+00:00",
+    "zh_cjk": 6200
+  },
+  "yibai435-star/one-week": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:11.214497+00:00",
+    "zh_cjk": 1487
+  },
+  "yikhan519/latex-autofill": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 15,
+    "checked_at": "2026-12-07T02:43:10.223967+00:00",
+    "zh_cjk": 800
+  },
+  "yinfi/baizer": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/zh.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:10.973046+00:00",
+    "zh_cjk": 0
+  },
+  "YishenTu/claudian": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-CN.json",
+    "stars": 16194,
+    "checked_at": "2026-12-07T02:42:59.398904+00:00",
+    "zh_cjk": 0
+  },
+  "young-look/younglook-japanese": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:11.250761+00:00",
+    "zh_cjk": 1410
+  },
+  "YuanMouRenYe/obsidian-typora-keymap": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:12.256815+00:00",
+    "zh_cjk": 143
+  },
+  "yuBY-Crow/obsidian-cardbox": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:12.764158+00:00",
+    "zh_cjk": 89
+  },
+  "yuhanbo758/obsidian-yuhanbo-opencode": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:12.442426+00:00",
+    "zh_cjk": 988
+  },
+  "YukinaXSer/clowder-atlas": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:12.892335+00:00",
+    "zh_cjk": 2726
+  },
+  "yukisova/obsidian-novel-view": {
+    "zh": "ui",
+    "zh_evidence": "node_modules/moment/dist/locale/zh-cn.js",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:12.765509+00:00",
+    "zh_cjk": 0
+  },
+  "yunasuka/obsidian-r2-image-uploader": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:13.287985+00:00",
+    "zh_cjk": 1110
+  },
+  "YuunJiee/diary-cards": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-TW.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:13.166459+00:00",
+    "zh_cjk": 967
+  },
+  "Z-Mackintosh/playdown": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:12.949487+00:00",
+    "zh_cjk": 150
+  },
+  "zelvet-velvet/vellum": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-TW.md",
+    "stars": 3,
+    "checked_at": "2026-12-07T02:44:14.038026+00:00",
+    "zh_cjk": 3531
+  },
+  "Zenolzx/Canvas-Mind-Map": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:42:46.368483+00:00",
+    "zh_cjk": 2792
+  },
+  "zenpuro/countdown-day": {
+    "zh": "ui",
+    "zh_evidence": "src/settings-i18n/locales/zh.ts",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:14.007238+00:00",
+    "zh_cjk": 0
+  },
+  "zenyyxz/remotely-sync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-cn.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:14.409665+00:00",
+    "zh_cjk": 839
+  },
+  "zhao414/canvas-smart-paste": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:43:00.052800+00:00",
+    "zh_cjk": 209
+  },
+  "ZhaoFeng521/mobile-navigator": {
+    "zh": "ui",
+    "zh_evidence": "locales/zh-TW.json",
+    "stars": 8,
+    "checked_at": "2026-12-07T02:43:14.067349+00:00",
+    "zh_cjk": 0
+  },
+  "zhaohongxuan/journal-partner": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 99,
+    "checked_at": "2026-12-07T02:42:53.122159+00:00",
+    "zh_cjk": 3528
+  },
+  "zhaohongxuan/obsidian-weread-plugin": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 2338,
+    "checked_at": "2026-12-07T02:43:06.789389+00:00",
+    "zh_cjk": 4131
+  },
+  "zhouweico/obsidian-bilingual-reader": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:14.397064+00:00",
+    "zh_cjk": 1243
+  },
+  "ZHYX91/obsidian-docwen-assistant": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:15.738137+00:00",
+    "zh_cjk": 11
+  },
+  "zibochen6/dora-dashboard": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:15.159928+00:00",
+    "zh_cjk": 1215
+  },
+  "zimya/zhihu_obsidian": {
+    "zh": "ui",
+    "zh_evidence": "locales/zh-TW.ts",
+    "stars": 291,
+    "checked_at": "2026-12-07T02:43:07.095455+00:00",
+    "zh_cjk": 0
+  },
+  "zwpaper/obsidian-progressbar": {
+    "zh": "listed",
+    "zh_evidence": "",
+    "stars": 57,
+    "checked_at": "2026-12-07T02:42:54.430800+00:00",
+    "zh_cjk": 4
+  },
+  "zyk-13/family-tree-canvas": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 0,
+    "checked_at": "2026-12-07T02:44:14.987114+00:00",
+    "zh_cjk": 1327
+  },
+  "zzeitt/obsidian-org-live": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:15.107052+00:00",
+    "zh_cjk": 1683
+  },
+  "ZZZdragondYNGPHX/pageink": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "stars": 1,
+    "checked_at": "2026-12-07T02:44:15.675264+00:00",
+    "zh_cjk": 597
+  }
+}

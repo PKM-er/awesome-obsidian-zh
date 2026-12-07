@@ -23,6 +23,11 @@ Modes:
                     idempotent and self-correcting.
   --validate      check README.md for duplicate rows and broken/placeholder
                   descriptions; exits non-zero on any issue (CI gate).
+  --export        write plugins.json (machine-readable index for agents and
+                  the skills/awesome-obsidian-plugins skill) from README.md /
+                  OBSERVE.md / curated.json / the freshness cache, refreshing
+                  Chinese-support evidence (cached ZH_CACHE_DAYS days).
+                  --refresh-zh re-checks every entry instead of reusing cache.
   --skip-stale    skip the dormancy report (dry runs / rate-limit constrained
                   runs). Dormant rows are only reported either way, so this
                   never affects the README.
@@ -2418,9 +2423,371 @@ def do_apply_readme():
         f.write(body)
     emit_output("pr_title", title)
 
+# --------------------------------------------------------------------------
+# Machine-readable index (plugins.json)
+# --------------------------------------------------------------------------
+# Agents cannot scrape a 39 KB README table cheaply, and the "is this plugin
+# Chinese-friendly?" signal only exists as prose in the intro. This export
+# turns the same README + curated data + freshness cache into one JSON file the
+# skill under skills/awesome-obsidian-plugins/ reads. It is derived data: never
+# hand-edit it, and never let it disagree with README.md.
+PLUGINS_JSON = "plugins.json"
+ZH_CACHE_FILE = ".github/scripts/zh_cache.json"
+ZH_CACHE_DAYS = int(os.environ.get("ZH_CACHE_DAYS", "30"))
+# ui      = ships a zh locale file (界面可切中文)
+# docs    = README is Chinese (文档中文，界面未核验)
+# listed  = only curated here (收录，未核验)
+# unknown = the repo could not be read (rate limit / gone)
+ZH_TIERS = ("ui", "docs", "listed", "unknown")
+ZH_KNOWN_TIERS = ("ui", "docs", "listed")
+ZH_README_RE = re.compile(
+    r"^(docs/)?readme[._-]?(zh([_-]?(cn|tw|hans|hant|hk))?|cn)\.md$",
+    re.IGNORECASE,
+)
+OBSERVE_SECTION_LABEL = "新插件观察区"
+
+
+def _load_json_file(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def _write_json_file(path, data):
+    parent = os.path.dirname(os.path.abspath(path))
+    if parent:
+        os.makedirs(parent, exist_ok=True)
+    # newline="\n" matters: on Windows text mode would write CRLF and every CI
+    # run would see a whole-file diff, turning the index into commit noise.
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def _cache_age_days(checked_at):
+    try:
+        then = datetime.fromisoformat(checked_at.replace("Z", "+00:00"))
+        return (utcnow() - then).total_seconds() / 86400
+    except Exception:
+        return 1e9
+
+
+def _scan_repo_tree_for_zh(repo):
+    """Return (locale_path, zh_readme_path, tree_ok) from one Git Trees call."""
+    tree = gh_get(f"https://api.github.com/repos/{repo}/git/trees/HEAD?recursive=1")
+    if not isinstance(tree, dict):
+        return "", "", False
+    blob_paths = sorted(
+        item.get("path", "")
+        for item in tree.get("tree", [])
+        if item.get("type") == "blob" and item.get("path")
+    )
+    locale_path = ""
+    zh_readmes = []
+    for path in blob_paths:
+        if ZH_README_RE.match(path):
+            zh_readmes.append(path)
+        if locale_path:
+            continue
+        base = path.rsplit("/", 1)[-1].lower()
+        if not LOCALE_NAME_RE.match(base):
+            continue
+        parent = path.rsplit("/", 1)[0].lower() if "/" in path else ""
+        segments = set(parent.split("/")) if parent else set()
+        # A CLI/website locale is not the Obsidian UI: only count paths that
+        # live in a plugin-side locale dir.
+        if segments & {"cli", "docs", "doc", "website", "site", "scripts", "test", "tests"}:
+            continue
+        if re.search(r"(^|/)(lang|langs|locale|locales|i18n|l10n|translations)(/|$)", parent):
+            locale_path = path
+    zh_readme_path = ""
+    if zh_readmes:
+        zh_readmes.sort(key=lambda p: ("/" in p, p.lower()))
+        zh_readme_path = zh_readmes[0]
+    return locale_path, zh_readme_path, True
+
+
+def find_zh_locale(repo):
+    """First zh locale path in the repo tree, or ""."""
+    return _scan_repo_tree_for_zh(repo)[0]
+
+
+def _fetch_raw_file(repo, path):
+    """Fetch raw file text from HEAD via raw.githubusercontent.com, or ""."""
+    try:
+        r = requests.get(
+            f"https://raw.githubusercontent.com/{repo}/HEAD/{path}",
+            timeout=HTTP_TIMEOUT,
+        )
+    except requests.exceptions.RequestException:
+        return ""
+    if r.status_code == 200 and r.text.strip():
+        return r.text
+    return ""
+
+
+def _fetch_raw_readme(repo):
+    """README text via raw.githubusercontent.com (no API quota), or ""."""
+    for name in ("README.md", "readme.md", "Readme.md", "README.MD"):
+        text = _fetch_raw_file(repo, name)
+        if text:
+            return text
+    return ""
+
+
+def _count_cjk_body(text):
+    body = INLINE_CODE_RE.sub(" ", CODE_FENCE_RE.sub(" ", text))
+    return len(re.findall(r"[\u4e00-\u9fff]", body))
+
+
+def detect_zh_support(repo):
+    """(tier, evidence, cjk_chars) for one repo. Never raises.
+
+    A stray "中文" in a language list must not promote a plugin: 'docs' needs
+    README_CJK_BODY_MIN Han characters of real prose, not a marker alone.
+    """
+    try:
+        locale_path, zh_readme_path, tree_ok = _scan_repo_tree_for_zh(repo)
+        if locale_path:
+            return "ui", locale_path, 0
+        if zh_readme_path:
+            zh_text = _fetch_raw_file(repo, zh_readme_path)
+            if zh_text:
+                zh_cjk = _count_cjk_body(zh_text)
+                if zh_cjk >= README_CJK_BODY_MIN:
+                    return "docs", zh_readme_path, zh_cjk
+        text = _fetch_raw_readme(repo)
+        if not text:
+            return ("listed", "", 0) if tree_ok else ("unknown", "", 0)
+        cjk = _count_cjk_body(text)
+        if cjk >= README_CJK_BODY_MIN:
+            return "docs", "README 中文", cjk
+        return "listed", "", cjk
+    except Exception:
+        return "unknown", "", 0
+
+
+def _zh_worker(repo, cache_entry, force=False):
+    """Refresh one repo's zh/stars evidence, reusing a fresh known cache entry."""
+    entry = dict(cache_entry or {})
+    if (
+        not force
+        and entry.get("zh") in ZH_KNOWN_TIERS
+        and _cache_age_days(entry.get("checked_at", "")) < ZH_CACHE_DAYS
+    ):
+        return repo, entry
+    zh, evidence, cjk = detect_zh_support(repo)
+    meta = repo_meta(repo) or {}
+    entry.update(
+        {
+            "zh": zh,
+            "zh_evidence": evidence,
+            "zh_cjk": cjk,
+            "stars": meta.get("stars", 0) or 0,
+            "checked_at": utcnow().isoformat(),
+        }
+    )
+    return repo, entry
+
+
+def _refresh_zh_cache(repos, cache, force=False):
+    """Fill the zh cache for every repo; unknown entries always retry next run."""
+    repo_set = set(repos)
+    if repo_set:
+        cache = {k: v for k, v in cache.items() if k in repo_set}
+    else:
+        cache = dict(cache)
+    stale = [
+        r
+        for r in repos
+        if force
+        or cache.get(r, {}).get("zh") not in ZH_KNOWN_TIERS
+        or _cache_age_days(cache.get(r, {}).get("checked_at", "")) >= ZH_CACHE_DAYS
+    ]
+    if stale:
+        print(f"zh-cache: refreshing {len(stale)}/{len(repos)} repos", file=sys.stderr)
+        workers = min(8, max(1, len(stale)))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futures = {
+                pool.submit(_zh_worker, repo, cache.get(repo, {}), force): repo
+                for repo in stale
+            }
+            for fut in as_completed(futures):
+                repo = futures[fut]
+                try:
+                    _, entry = fut.result()
+                except Exception as exc:
+                    print(f"zh-cache: {repo} failed: {exc}", file=sys.stderr)
+                    entry = {"zh": "unknown", "zh_evidence": "", "stars": 0, "checked_at": utcnow().isoformat()}
+                cache[repo] = entry
+    return dict(sorted(cache.items(), key=lambda kv: kv[0].lower()))
+
+
+def _row_description(line):
+    cells = markdown_cells(line)
+    if len(cells) < 3:
+        return ""
+    return strip_freshness_decorations(cells[2]).strip()
+
+
+def _observe_rows(observe_text):
+    """Rows from OBSERVE.md (same table shape, no section headings)."""
+    rows = []
+    for line in (observe_text or "").splitlines():
+        m = PLUGIN_ROW_RE.match(line)
+        if not m or m.group(1).strip() in ("插件", "Plugin"):
+            continue
+        rows.append(
+            {
+                "section": OBSERVE_SECTION_LABEL,
+                "name": m.group(1).strip(),
+                "repo": m.group(2).rstrip("/"),
+                "author": m.group(3).strip(),
+                "line": line,
+            }
+        )
+    return rows
+
+
+def _stabilize_generated_at(payload):
+    """Reuse the previous generated_at when nothing else changed.
+
+    The workflow commits only when files differ. A fresh timestamp on every
+    scan would otherwise produce an empty index commit every two days.
+    """
+    old = _load_json_file(PLUGINS_JSON, None)
+    body = {k: v for k, v in payload.items() if k != "generated_at"}
+    if isinstance(old, dict):
+        old_at = old.pop("generated_at", "")
+        if old_at and old == body:
+            payload["generated_at"] = old_at
+            return
+    payload["generated_at"] = utcnow().replace(microsecond=0).isoformat()
+
+
+def export_plugins_json(refresh_zh=False):
+    """Write plugins.json from README/OBSERVE + curated + freshness + zh cache."""
+    with open(README_PATH, encoding="utf-8") as f:
+        readme_text = f.read()
+    rows = parse_plugin_rows(readme_text)
+    rows += _observe_rows(read_observe_text())
+
+    freshness = _load_json_file(FRESHNESS_CACHE_FILE, {})
+    zh_cache = _load_json_file(ZH_CACHE_FILE, {})
+    repos = [r["repo"] for r in rows]
+    zh_cache = _refresh_zh_cache(repos, zh_cache, force=refresh_zh)
+
+    old_payload = _load_json_file(PLUGINS_JSON, None)
+    old_by_repo = {}
+    if isinstance(old_payload, dict):
+        for p in old_payload.get("plugins", []):
+            if isinstance(p, dict) and p.get("repo"):
+                old_by_repo[p["repo"].lower()] = p
+
+    registry = []
+    registry_ok = False
+    try:
+        resp = requests.get(COMMUNITY_URL, timeout=HTTP_TIMEOUT)
+        resp.raise_for_status()
+        parsed = resp.json()
+        if isinstance(parsed, list) and parsed:
+            registry = parsed
+            registry_ok = True
+        else:
+            print("export: registry payload empty or invalid", file=sys.stderr)
+    except Exception as exc:
+        print(f"export: registry fetch failed: {exc}", file=sys.stderr)
+    if not registry_ok:
+        if old_by_repo:
+            print(
+                "export: preserving prior in_registry/plugin_id values",
+                file=sys.stderr,
+            )
+        else:
+            raise RuntimeError("registry fetch failed and no prior plugins.json available")
+    by_repo = {}
+    for p in registry:
+        if p.get("repo"):
+            by_repo[f"https://github.com/{p['repo']}".lower()] = p
+
+    categories = []
+    plugins = []
+    for row in rows:
+        key = f"https://github.com/{row['repo']}".lower()
+        if registry_ok:
+            reg = by_repo.get(key, {})
+            in_registry = bool(reg)
+            plugin_id = reg.get("id", "")
+        else:
+            prev = old_by_repo.get(row["repo"].lower(), {})
+            in_registry = bool(prev.get("in_registry"))
+            plugin_id = prev.get("plugin_id", "")
+        fresh = freshness.get(row["repo"], {}) or {}
+        zh = zh_cache.get(row["repo"], {}) or {}
+        last_update = fresh.get("last_update", "")
+        ym = _format_update_ym(last_update) if last_update else ""
+        if not ym:
+            m = FRESHNESS_DATE_RE.search(row["line"])
+            ym = m.group(0).strip(" ·") if m else ""
+        category = row["section"] or "未分类"
+        if category != OBSERVE_SECTION_LABEL and category not in categories:
+            categories.append(category)
+        plugins.append(
+            {
+                "name": row["name"],
+                "repo": row["repo"],
+                "author": row["author"],
+                "category": category,
+                "tier": "observe" if category == OBSERVE_SECTION_LABEL else "listed",
+                "description": _row_description(row["line"]),
+                "updated": ym,
+                "archived": bool(fresh.get("archived")),
+                "stale": bool(fresh.get("stale")),
+                "stars": int(zh.get("stars", 0) or 0),
+                "zh": zh.get("zh", "unknown"),
+                "zh_evidence": zh.get("zh_evidence", ""),
+                "in_registry": in_registry,
+                "plugin_id": plugin_id,
+            }
+        )
+
+    counts = {"plugins": len(plugins), "categories": len(categories)}
+    for tier in ZH_TIERS:
+        counts[f"zh_{tier}"] = sum(1 for p in plugins if p["zh"] == tier)
+    counts["in_registry"] = sum(1 for p in plugins if p["in_registry"])
+
+    payload = {
+        "schema_version": 1,
+        "generated_at": "",
+        "source": "https://github.com/PKM-er/awesome-obsidian-zh",
+        "readme": "README.md",
+        "note": (
+            "Derived from README.md, OBSERVE.md, and the freshness/zh caches. "
+            "Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, "
+            "listed = curated here but UI language unverified, unknown = repo unreadable."
+        ),
+        "counts": counts,
+        "categories": categories,
+        "plugins": plugins,
+    }
+    _stabilize_generated_at(payload)
+    _write_json_file(PLUGINS_JSON, payload)
+    _write_json_file(ZH_CACHE_FILE, zh_cache)
+    print(
+        f"exported {len(plugins)} plugins -> {PLUGINS_JSON} "
+        f"(zh ui={counts['zh_ui']} docs={counts['zh_docs']} listed={counts['zh_listed']} "
+        f"unknown={counts['zh_unknown']}, registry={counts['in_registry']})"
+    )
+    return payload
+
+
 def main():
     args = sys.argv[1:]
-    if "--apply-readme" in args:
+    if "--export" in args:
+        export_plugins_json(refresh_zh="--refresh-zh" in args)
+    elif "--apply-readme" in args:
         do_apply_readme()
     elif "--cleanup-readme" in args:
         cleanup_readme()

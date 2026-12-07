@@ -9,6 +9,9 @@ on:
       - "requirements.txt"
       - "README.md"
       - "OBSERVE.md"
+      - "skills/**"
+      - "plugins.json"
+      - "llms.txt"
   push:
     branches: [main]
     paths:
@@ -18,6 +21,9 @@ on:
       - "requirements.txt"
       - "README.md"
       - "OBSERVE.md"
+      - "skills/**"
+      - "plugins.json"
+      - "llms.txt"
   workflow_dispatch:
 
 jobs:
@@ -43,7 +49,7 @@ jobs:
       - name: Lint Python (undefined names, unused imports, duplicate dict keys)
         run: |
           pip install "ruff==0.17.3"
-          ruff check --no-cache .github/scripts
+          ruff check --no-cache .github/scripts skills/awesome-obsidian-plugins/scripts
 
       - name: Lint GitHub Workflows (actionlint)
         run: |
@@ -52,3 +58,20 @@ jobs:
 
       - name: Validate README
         run: python .github/scripts/check_plugins.py --validate
+
+      - name: Validate plugins.json
+        run: |
+          python - <<'PY'
+          import json
+          with open("plugins.json", encoding="utf-8") as f:
+              data = json.load(f)
+          assert data.get("schema_version") == 1, "bad schema_version"
+          plugins = data.get("plugins")
+          assert isinstance(plugins, list) and plugins, "plugins list empty"
+          assert data.get("counts", {}).get("plugins") == len(plugins), "counts.plugins mismatch"
+          required = {"name", "repo", "author", "category", "tier", "description", "updated", "archived", "stale", "stars", "zh", "zh_evidence", "in_registry", "plugin_id"}
+          for i, p in enumerate(plugins):
+              missing = required - set(p)
+              assert not missing, f"entry {i} missing {missing}"
+          print(f"plugins.json valid ({len(plugins)} plugins)")
+          PY
