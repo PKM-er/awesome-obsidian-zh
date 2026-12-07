@@ -2626,6 +2626,107 @@ def _refresh_zh_cache(repos, cache, force=False):
     return dict(sorted(cache.items(), key=lambda kv: kv[0].lower()))
 
 
+# --- capability tags -------------------------------------------------------
+# Coarse "what does it do" tags derived from the curated description. They let
+# an agent go from a scenario ("手机上也想看笔记") to three candidates without
+# scanning 400 rows; the tags are exported to plugins.json, not rendered in the
+# README.
+CAPABILITY_LABELS = {
+    "sync": "同步备份",
+    "publish": "发布导出",
+    "writing": "写作辅助",
+    "knowledge": "知识管理",
+    "tasks": "任务日程",
+    "reading": "阅读标注",
+    "media": "图片附件",
+    "ai": "AI 助手",
+    "ui": "界面外观",
+    "editing": "编辑排版",
+    "data": "数据处理",
+    "translation": "翻译本地化",
+    "dev": "开发调试",
+    "automation": "自动化流程",
+}
+
+# (Chinese substrings, ASCII words). ASCII words match on word boundaries so
+# "ai" does not hit "main" and "sync" does not hit "syncopate".
+CAPABILITY_KEYWORDS = {
+    "sync": (
+        ("同步", "备份", "云盘", "网盘", "云端", "多端", "增量"),
+        ("sync", "backup", "webdav", "s3", "dropbox", "onedrive"),
+    ),
+    "publish": (
+        ("发布", "导出", "博客", "静态站点", "站点", "公众号", "导出为"),
+        ("publish", "deploy", "export", "hugo", "hexo", "jekyll", "blog"),
+    ),
+    "writing": (
+        ("写作", "长篇", "小说", "章节", "字数", "稿件", "正文", "专注写作"),
+        ("writing", "novel", "draft", "prose", "longform", "wordcount"),
+    ),
+    "knowledge": (
+        ("知识", "双链", "图谱", "卡片", "反向链接", "索引", "检索", "大纲", "关系图"),
+        ("graph", "backlink", "zettel", "dataview", "outline", "index"),
+    ),
+    "tasks": (
+        ("任务", "待办", "日程", "日历", "提醒", "番茄", "甘特", "看板", "习惯"),
+        ("task", "todo", "calendar", "gantt", "kanban", "habit", "project"),
+    ),
+    "reading": (
+        ("阅读", "划线", "摘录", "书签", "高亮", "标注", "文献", "豆瓣", "微信读书", "读完"),
+        ("reader", "highlight", "annotation", "epub", "kindle", "weread", "book"),
+    ),
+    "media": (
+        ("图片", "附件", "图床", "压缩", "视频", "音频", "相册", "截图", "素材"),
+        ("image", "attachment", "upload", "media", "gallery", "photo", "video"),
+    ),
+    "ai": (
+        ("大模型", "问答", "提示词", "对话", "向量", "AI 助手"),
+        ("ai", "llm", "gpt", "copilot", "ollama", "openai", "embedding", "chat"),
+    ),
+    "ui": (
+        ("界面", "主题", "图标", "外观", "侧边栏", "标签页", "面板", "布局", "字体", "动画", "美化"),
+        ("theme", "icon", "sidebar", "panel", "layout", "css", "style", "tab"),
+    ),
+    "editing": (
+        ("排版", "缩进", "快捷键", "代码块", "公式", "拼写", "格式化", "行内编辑"),
+        ("markdown", "latex", "vim", "snippet", "format", "spell", "editor"),
+    ),
+    "data": (
+        ("数据", "表格", "数据库", "查询", "统计", "图表", "元数据", "属性", "字段"),
+        ("csv", "json", "spreadsheet", "chart", "frontmatter", "properties", "sql", "table"),
+    ),
+    "translation": (
+        ("翻译", "汉化", "本地化", "多语言"),
+        ("translate", "translation", "i18n", "localization", "locale"),
+    ),
+    "dev": (
+        ("开发", "调试", "测试", "热重载", "开发者", "插件模板"),
+        ("api", "debug", "sdk", "typescript", "brat", "dev"),
+    ),
+    "automation": (
+        ("自动化", "模板", "脚本", "定时", "命令", "工作流", "批量"),
+        ("template", "script", "automation", "workflow", "macro", "command"),
+    ),
+}
+
+
+def _capability_hit(term, text):
+    if term.isascii():
+        return re.search(rf"(?<![a-z0-9]){re.escape(term)}(?![a-z0-9])", text) is not None
+    return term in text
+
+
+def derive_capabilities(name, description):
+    """Return capability keys in canonical order for a plugin row."""
+    text = f"{name} {description}".lower()
+    return [
+        cap
+        for cap, (cjk_terms, ascii_terms) in CAPABILITY_KEYWORDS.items()
+        if any(_capability_hit(t, text) for t in cjk_terms)
+        or any(_capability_hit(t, text) for t in ascii_terms)
+    ]
+
+
 def _row_description(line):
     cells = markdown_cells(line)
     if len(cells) < 3:
@@ -2736,6 +2837,7 @@ def export_plugins_json(refresh_zh=False):
         category = row["section"] or "未分类"
         if category != OBSERVE_SECTION_LABEL and category not in categories:
             categories.append(category)
+        description = _row_description(row["line"])
         plugins.append(
             {
                 "name": row["name"],
@@ -2743,7 +2845,8 @@ def export_plugins_json(refresh_zh=False):
                 "author": row["author"],
                 "category": category,
                 "tier": "observe" if category == OBSERVE_SECTION_LABEL else "listed",
-                "description": _row_description(row["line"]),
+                "description": description,
+                "capabilities": derive_capabilities(row["name"], description),
                 "updated": ym,
                 "archived": bool(fresh.get("archived")),
                 "stale": bool(fresh.get("stale")),
@@ -2759,6 +2862,16 @@ def export_plugins_json(refresh_zh=False):
     for tier in ZH_TIERS:
         counts[f"zh_{tier}"] = sum(1 for p in plugins if p["zh"] == tier)
     counts["in_registry"] = sum(1 for p in plugins if p["in_registry"])
+    capability_counts = {
+        cap: sum(1 for p in plugins if cap in p["capabilities"])
+        for cap in CAPABILITY_LABELS
+    }
+    # Exported so recommend.py can map a need to tags without duplicating the
+    # rules; the exporter stays the single source of truth.
+    capability_keywords = {
+        cap: {"cjk": list(cjk), "ascii": list(ascii_terms)}
+        for cap, (cjk, ascii_terms) in CAPABILITY_KEYWORDS.items()
+    }
 
     payload = {
         "schema_version": 1,
@@ -2768,9 +2881,13 @@ def export_plugins_json(refresh_zh=False):
         "note": (
             "Derived from README.md, OBSERVE.md, and the freshness/zh caches. "
             "Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, "
-            "listed = curated here but UI language unverified, unknown = repo unreadable."
+            "listed = curated here but UI language unverified, unknown = repo unreadable. "
+            "capabilities are coarse scenario tags derived from the curated description."
         ),
         "counts": counts,
+        "capability_labels": CAPABILITY_LABELS,
+        "capability_counts": capability_counts,
+        "capability_keywords": capability_keywords,
         "categories": categories,
         "plugins": plugins,
     }

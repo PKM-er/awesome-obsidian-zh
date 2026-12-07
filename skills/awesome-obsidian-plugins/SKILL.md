@@ -16,11 +16,13 @@ fallback, not the default.
 
 ```bash
 # inside this skill directory
-python scripts/find.py 看板
+python scripts/recommend.py --ask                     # the two questions to ask
+python scripts/recommend.py --need "手机上同步笔记" --prefer zh
+python scripts/find.py 看板                            # keyword/category browsing
 python scripts/find.py 同步 --zh ui,docs --limit 3
 python scripts/find.py --category 任务与日程管理
 python scripts/find.py 搜索 --json
-python scripts/find.py 本地搜索 --registry   # curated miss -> full marketplace, unvetted
+python scripts/find.py 本地搜索 --registry             # curated miss -> full marketplace, unvetted
 ```
 
 If Python is unavailable, query `plugins.json` directly: it is a flat JSON list
@@ -28,6 +30,15 @@ with the fields described under [Data](#data).
 
 ## Workflow
 
+0. **Ask first, recommend second.** Unless the user already said both the
+   scenario and the trade-off they care about, ask two questions and stop:
+
+   1. 你要解决的具体场景是什么？（例如「手机上也想看笔记」「把公众号文章存进来」）
+   2. 你更看重哪一点？中文界面 / 上手快 / 稳定省心 / 功能最全
+
+   Then run `python scripts/recommend.py --need "<their answer>" --prefer zh|easy|stable|rich`.
+   Give exactly 3 candidates: one main pick plus two alternatives, each with a
+   one-line reason. Do not dump the table.
 1. **Map the need.** Turn the request into one category (see
    [references/categories.md](references/categories.md)) plus 1–3 keywords.
    Use the user's own words; the synonym table in `find.py` already covers

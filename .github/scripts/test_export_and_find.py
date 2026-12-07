@@ -338,5 +338,213 @@ class TestFindScript(unittest.TestCase):
         self.assertEqual(out["plugins"][0]["name"], "Kanban Helper")
 
 
+RECOMMEND_PATH = os.path.join(
+    REPO_ROOT, "skills", "awesome-obsidian-plugins", "scripts", "recommend.py"
+)
+_REC_SPEC = importlib.util.spec_from_file_location("awesome_recommend", RECOMMEND_PATH)
+rec = importlib.util.module_from_spec(_REC_SPEC)
+assert _REC_SPEC and _REC_SPEC.loader
+_REC_SPEC.loader.exec_module(rec)
+
+RECOMMEND_INDEX = {
+    "capability_labels": {"sync": "同步备份", "writing": "写作辅助"},
+    "capability_keywords": {
+        "sync": {"cjk": ["同步", "备份", "网盘"], "ascii": ["sync", "backup", "webdav"]},
+        "writing": {"cjk": ["写作", "长篇", "章节"], "ascii": ["writing", "novel"]},
+    },
+    "plugins": [
+        {
+            "name": "LiveSync",
+            "repo": "v/livesync",
+            "author": "v",
+            "category": "数据同步与集成",
+            "tier": "listed",
+            "description": "利用自托管服务实现多设备实时同步。",
+            "capabilities": ["sync"],
+            "updated": "2026-11",
+            "archived": False,
+            "stale": False,
+            "stars": 13000,
+            "zh": "docs",
+            "zh_evidence": "README_cn.md",
+            "in_registry": True,
+            "plugin_id": "obsidian-livesync",
+        },
+        {
+            "name": "Nutstore Sync",
+            "repo": "nutstore/sync",
+            "author": "nutstore",
+            "category": "数据同步与集成",
+            "tier": "listed",
+            "description": "通过 WebDAV 与坚果云双向同步，支持增量同步。",
+            "capabilities": ["sync"],
+            "updated": "2026-11",
+            "archived": False,
+            "stale": False,
+            "stars": 600,
+            "zh": "ui",
+            "zh_evidence": "src/i18n/locales/zh.json",
+            "in_registry": False,
+            "plugin_id": "",
+        },
+        {
+            "name": "Novel Studio",
+            "repo": "n/novel",
+            "author": "n",
+            "category": "学术与写作",
+            "tier": "listed",
+            "description": "长篇小说写作，章节与字数统计。",
+            "capabilities": ["writing"],
+            "updated": "2026-10",
+            "archived": False,
+            "stale": False,
+            "stars": 900,
+            "zh": "ui",
+            "zh_evidence": "langs/zh-CN.json",
+            "in_registry": True,
+            "plugin_id": "novel-studio",
+        },
+        {
+            "name": "LAN Sync",
+            "repo": "s/lan-sync",
+            "author": "s",
+            "category": "数据同步与集成",
+            "tier": "listed",
+            "description": "局域网内两台设备直接同步，无需云盘。",
+            "capabilities": ["sync"],
+            "updated": "2026-09",
+            "archived": False,
+            "stale": False,
+            "stars": 40,
+            "zh": "listed",
+            "zh_evidence": "",
+            "in_registry": True,
+            "plugin_id": "lan-sync",
+        },
+        {
+            "name": "Old Sync",
+            "repo": "o/old-sync",
+            "author": "o",
+            "category": "数据同步与集成",
+            "tier": "listed",
+            "description": "同步到旧网盘，已停止维护。",
+            "capabilities": ["sync"],
+            "updated": "2023-01",
+            "archived": True,
+            "stale": True,
+            "stars": 5000,
+            "zh": "listed",
+            "zh_evidence": "",
+            "in_registry": True,
+            "plugin_id": "old-sync",
+        },
+    ],
+}
+
+
+class TestCapabilities(unittest.TestCase):
+    def test_tags_sync_and_writing_rows(self):
+        self.assertEqual(cp.derive_capabilities("X", "同步到坚果云，支持备份。"), ["sync"])
+        self.assertIn("writing", cp.derive_capabilities("Y", "长篇小说写作与章节管理。"))
+
+    def test_ascii_tags_match_on_word_boundaries(self):
+        self.assertEqual(cp.derive_capabilities("Plain", "纯文本编辑"), [])
+        self.assertEqual(cp.derive_capabilities("Main", "main branch helper"), [])
+        self.assertIn("ai", cp.derive_capabilities("Chat", "AI 对话与提示词"))
+
+    def test_export_writes_capabilities_and_counts(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            ok_resp = mock.Mock()
+            ok_resp.json.return_value = [{"repo": "u/alpha", "id": "alpha-id"}]
+            ok_resp.raise_for_status.return_value = None
+            readme_p = os.path.join(tmpdir, "README.md")
+            observe_p = os.path.join(tmpdir, "OBSERVE.md")
+            with open(readme_p, "w", encoding="utf-8") as f:
+                f.write(TestExportPluginsJson.README_SAMPLE)
+            with open(observe_p, "w", encoding="utf-8") as f:
+                f.write(TestExportPluginsJson.OBSERVE_SAMPLE)
+            recent = datetime.now(timezone.utc).isoformat()
+            fresh_p = os.path.join(tmpdir, "freshness_cache.json")
+            zh_p = os.path.join(tmpdir, "zh_cache.json")
+            with open(fresh_p, "w", encoding="utf-8") as f:
+                json.dump({}, f)
+            with open(zh_p, "w", encoding="utf-8") as f:
+                json.dump(
+                    {
+                        "u/alpha": {"zh": "ui", "zh_evidence": "zh.ts", "stars": 1, "checked_at": recent},
+                        "u/beta": {"zh": "listed", "zh_evidence": "", "stars": 1, "checked_at": recent},
+                    },
+                    f,
+                )
+            with (
+                mock.patch.object(cp, "README_PATH", readme_p),
+                mock.patch.object(cp, "PLUGINS_JSON", os.path.join(tmpdir, "plugins.json")),
+                mock.patch.object(cp, "FRESHNESS_CACHE_FILE", fresh_p),
+                mock.patch.object(cp, "ZH_CACHE_FILE", zh_p),
+                mock.patch.object(cp, "read_observe_text", return_value=TestExportPluginsJson.OBSERVE_SAMPLE),
+                mock.patch.object(cp.requests, "get", return_value=ok_resp),
+            ):
+                payload = cp.export_plugins_json()
+            self.assertIn("capabilities", payload["plugins"][0])
+            self.assertIsInstance(payload["plugins"][0]["capabilities"], list)
+            self.assertEqual(set(payload["capability_counts"]), set(cp.CAPABILITY_LABELS))
+            self.assertIn("dev", payload["plugins"][0]["capabilities"])
+            self.assertEqual(payload["capability_labels"]["dev"], "开发调试")
+            self.assertIn("cjk", payload["capability_keywords"]["dev"])
+
+
+class TestRecommendScript(unittest.TestCase):
+    def _run(self, argv):
+        buf = io.StringIO()
+        with (
+            mock.patch.object(rec.find, "load_index", return_value=RECOMMEND_INDEX),
+            redirect_stdout(buf),
+        ):
+            rc = rec.main(argv)
+        return rc, buf.getvalue()
+
+    def test_ask_prints_the_two_questions(self):
+        rc, out = self._run(["--ask"])
+        self.assertEqual(rc, 0)
+        self.assertIn("先回答两个问题", out)
+        self.assertIn("具体场景", out)
+        self.assertIn("中文界面", out)
+
+    def test_short_need_falls_back_to_questions(self):
+        rc, out = self._run(["--need", "板"])
+        self.assertEqual(rc, 0)
+        self.assertIn("先回答两个问题", out)
+
+    def test_need_returns_three_candidates_with_install_and_reason(self):
+        rc, out = self._run(["--need", "手机上同步笔记"])
+        self.assertEqual(rc, 0)
+        self.assertIn("### 1.", out)
+        self.assertIn("### 2.", out)
+        self.assertIn("### 3.", out)
+        self.assertIn("为什么", out)
+        self.assertIn("安装", out)
+        self.assertNotIn("Old Sync", out)  # archived entries never recommended
+
+    def test_alternatives_skip_archived_entries(self):
+        result = rec.recommend("手机上同步笔记", None, 3)
+        names = [p["name"] for p in result["results"] + result["alternatives"]]
+        self.assertNotIn("Old Sync", names)
+
+    def test_prefer_zh_puts_chinese_ui_first(self):
+        with mock.patch.object(rec.find, "load_index", return_value=RECOMMEND_INDEX):
+            result = rec.recommend("手机上同步笔记", "zh", 3)
+        names = [p["name"] for p in result["results"]]
+        self.assertEqual(names[0], "Nutstore Sync")
+        self.assertNotIn("Old Sync", names)
+
+    def test_recommend_json_payload(self):
+        rc, out = self._run(["--need", "长篇写作", "--json"])
+        self.assertEqual(rc, 0)
+        data = json.loads(out)
+        self.assertEqual(data["need"], "长篇写作")
+        self.assertTrue(data["results"])
+        self.assertEqual(data["labels"]["writing"], "写作辅助")
+
+
 if __name__ == "__main__":
     unittest.main()

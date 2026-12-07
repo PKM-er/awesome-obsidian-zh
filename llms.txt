@@ -10,7 +10,7 @@
 
 ## 数据
 
-`plugins.json`：`{schema_version, generated_at, source, counts, categories, plugins[]}`。每条插件字段：
+`plugins.json`：`{schema_version, generated_at, source, counts, categories, capability_labels, capability_counts, plugins[]}`。每条插件字段：
 
 - `name` / `repo`（owner/name）/ `author`
 - `category`：12 个分类之一；观察区条目的 `category` 为「新插件观察区」，用 `tier` 区分
@@ -20,15 +20,31 @@
 - `stars`
 - `zh`：中文支持分级 —— `ui`（仓库内有 zh 语言文件，证据见 `zh_evidence`）> `docs`（中文 README / `README.zh-CN.md` 等正文 ≥200 字，界面未核验）> `listed`（仅收录）> `unknown`
 - `in_registry` / `plugin_id`：是否在官方市场、可直接 `obsidian://show-plugin?id=` 安装
+- `capabilities`：能力标签数组（如 `sync`、`writing`、`ui`）；中文名见 `capability_labels`，每类数量见 `capability_counts`
 
-## 怎么用（给 agent 的最短路径）
+## 怎么用（两步：先问，再给 3 条）
 
-1. 把用户需求映射到分类与关键词（分类见 README 或 skill 的 references/categories.md）。
-2. 查 `plugins.json`：主表（`listed`）永远排在观察区（`observe`）之前；同档内优先匹配度高且支持中文（`zh=ui`，其次 `docs`）的插件。
-3. 回答时给：插件名 + 仓库 + `plugin_id` + 中文分级与证据 + 最后更新 + 一句适配理由。
-4. 查不到：直说清单未收录（不等于不存在），可选回退官方 `community-plugins.json` 全量检索并标注未核验。
+第 1 步 —— 先问两个问题（用户已经说清时可跳过）：
 
-也可以直接运行：`python skills/awesome-obsidian-plugins/scripts/find.py 看板`
+1. 你要解决的具体场景是什么？（例如「手机上也想看笔记」「把公众号文章存进来」「写作时不想被格式打断」）
+2. 你更看重哪一点？中文界面 / 上手快 / 稳定省心 / 功能最全
+
+第 2 步 —— 拿到回答后给 3 条，不是 40 条：
+
+```bash
+python skills/awesome-obsidian-plugins/scripts/recommend.py --need "手机上同步笔记" --prefer zh
+```
+
+- `--prefer`：`zh`=中文界面、`easy`=上手快、`stable`=稳定省心、`rich`=功能最全；没有偏好可省略。
+- 每条给出：名字 + 仓库 + `plugin_id`（或 BRAT 仓库）+ 中文分级与证据 + 最后更新 + 一句「为什么适合你」。
+- 3 条要有分工（一条主推、两条替代），说清差异；不要罗列长表。
+- 没有合适的就直说「清单里没有」，再考虑 `find.py --registry` 回退官方市场并标注未核验。
+
+也可以用 `find.py` 按关键词/分类自己筛：
+
+```bash
+python skills/awesome-obsidian-plugins/scripts/find.py 看板
+```
 
 ## 排序建议
 

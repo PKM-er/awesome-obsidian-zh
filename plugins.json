@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T04:16:13+00:00",
+  "generated_at": "2026-12-07T04:27:08+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
-  "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable.",
+  "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
     "plugins": 417,
     "categories": 12,
@@ -12,6 +12,328 @@
     "zh_listed": 37,
     "zh_unknown": 0,
     "in_registry": 402
+  },
+  "capability_labels": {
+    "sync": "同步备份",
+    "publish": "发布导出",
+    "writing": "写作辅助",
+    "knowledge": "知识管理",
+    "tasks": "任务日程",
+    "reading": "阅读标注",
+    "media": "图片附件",
+    "ai": "AI 助手",
+    "ui": "界面外观",
+    "editing": "编辑排版",
+    "data": "数据处理",
+    "translation": "翻译本地化",
+    "dev": "开发调试",
+    "automation": "自动化流程"
+  },
+  "capability_counts": {
+    "sync": 52,
+    "publish": 40,
+    "writing": 29,
+    "knowledge": 64,
+    "tasks": 44,
+    "reading": 49,
+    "media": 53,
+    "ai": 58,
+    "ui": 75,
+    "editing": 79,
+    "data": 52,
+    "translation": 8,
+    "dev": 6,
+    "automation": 27
+  },
+  "capability_keywords": {
+    "sync": {
+      "cjk": [
+        "同步",
+        "备份",
+        "云盘",
+        "网盘",
+        "云端",
+        "多端",
+        "增量"
+      ],
+      "ascii": [
+        "sync",
+        "backup",
+        "webdav",
+        "s3",
+        "dropbox",
+        "onedrive"
+      ]
+    },
+    "publish": {
+      "cjk": [
+        "发布",
+        "导出",
+        "博客",
+        "静态站点",
+        "站点",
+        "公众号",
+        "导出为"
+      ],
+      "ascii": [
+        "publish",
+        "deploy",
+        "export",
+        "hugo",
+        "hexo",
+        "jekyll",
+        "blog"
+      ]
+    },
+    "writing": {
+      "cjk": [
+        "写作",
+        "长篇",
+        "小说",
+        "章节",
+        "字数",
+        "稿件",
+        "正文",
+        "专注写作"
+      ],
+      "ascii": [
+        "writing",
+        "novel",
+        "draft",
+        "prose",
+        "longform",
+        "wordcount"
+      ]
+    },
+    "knowledge": {
+      "cjk": [
+        "知识",
+        "双链",
+        "图谱",
+        "卡片",
+        "反向链接",
+        "索引",
+        "检索",
+        "大纲",
+        "关系图"
+      ],
+      "ascii": [
+        "graph",
+        "backlink",
+        "zettel",
+        "dataview",
+        "outline",
+        "index"
+      ]
+    },
+    "tasks": {
+      "cjk": [
+        "任务",
+        "待办",
+        "日程",
+        "日历",
+        "提醒",
+        "番茄",
+        "甘特",
+        "看板",
+        "习惯"
+      ],
+      "ascii": [
+        "task",
+        "todo",
+        "calendar",
+        "gantt",
+        "kanban",
+        "habit",
+        "project"
+      ]
+    },
+    "reading": {
+      "cjk": [
+        "阅读",
+        "划线",
+        "摘录",
+        "书签",
+        "高亮",
+        "标注",
+        "文献",
+        "豆瓣",
+        "微信读书",
+        "读完"
+      ],
+      "ascii": [
+        "reader",
+        "highlight",
+        "annotation",
+        "epub",
+        "kindle",
+        "weread",
+        "book"
+      ]
+    },
+    "media": {
+      "cjk": [
+        "图片",
+        "附件",
+        "图床",
+        "压缩",
+        "视频",
+        "音频",
+        "相册",
+        "截图",
+        "素材"
+      ],
+      "ascii": [
+        "image",
+        "attachment",
+        "upload",
+        "media",
+        "gallery",
+        "photo",
+        "video"
+      ]
+    },
+    "ai": {
+      "cjk": [
+        "大模型",
+        "问答",
+        "提示词",
+        "对话",
+        "向量",
+        "AI 助手"
+      ],
+      "ascii": [
+        "ai",
+        "llm",
+        "gpt",
+        "copilot",
+        "ollama",
+        "openai",
+        "embedding",
+        "chat"
+      ]
+    },
+    "ui": {
+      "cjk": [
+        "界面",
+        "主题",
+        "图标",
+        "外观",
+        "侧边栏",
+        "标签页",
+        "面板",
+        "布局",
+        "字体",
+        "动画",
+        "美化"
+      ],
+      "ascii": [
+        "theme",
+        "icon",
+        "sidebar",
+        "panel",
+        "layout",
+        "css",
+        "style",
+        "tab"
+      ]
+    },
+    "editing": {
+      "cjk": [
+        "排版",
+        "缩进",
+        "快捷键",
+        "代码块",
+        "公式",
+        "拼写",
+        "格式化",
+        "行内编辑"
+      ],
+      "ascii": [
+        "markdown",
+        "latex",
+        "vim",
+        "snippet",
+        "format",
+        "spell",
+        "editor"
+      ]
+    },
+    "data": {
+      "cjk": [
+        "数据",
+        "表格",
+        "数据库",
+        "查询",
+        "统计",
+        "图表",
+        "元数据",
+        "属性",
+        "字段"
+      ],
+      "ascii": [
+        "csv",
+        "json",
+        "spreadsheet",
+        "chart",
+        "frontmatter",
+        "properties",
+        "sql",
+        "table"
+      ]
+    },
+    "translation": {
+      "cjk": [
+        "翻译",
+        "汉化",
+        "本地化",
+        "多语言"
+      ],
+      "ascii": [
+        "translate",
+        "translation",
+        "i18n",
+        "localization",
+        "locale"
+      ]
+    },
+    "dev": {
+      "cjk": [
+        "开发",
+        "调试",
+        "测试",
+        "热重载",
+        "开发者",
+        "插件模板"
+      ],
+      "ascii": [
+        "api",
+        "debug",
+        "sdk",
+        "typescript",
+        "brat",
+        "dev"
+      ]
+    },
+    "automation": {
+      "cjk": [
+        "自动化",
+        "模板",
+        "脚本",
+        "定时",
+        "命令",
+        "工作流",
+        "批量"
+      ],
+      "ascii": [
+        "template",
+        "script",
+        "automation",
+        "workflow",
+        "macro",
+        "command"
+      ]
+    }
   },
   "categories": [
     "界面与视图增强",
@@ -35,6 +357,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "按项目把笔记、PDF 和文件夹分组，不移动也不复制原文件",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -51,6 +376,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "在一个界面里浏览、预览、编辑多个本地库，不用切换窗口",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -67,6 +395,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "美化光标，使其移动和键入时如丝般顺滑。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-06",
       "archived": false,
       "stale": false,
@@ -83,6 +414,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "在笔记顶部添加可自定义的命令工具栏。",
+      "capabilities": [
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -99,6 +433,7 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "以网格视图浏览笔记文件。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -115,6 +450,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "实时预览下的结构化列表编辑，附 Typora 风格的阅读与编辑样式",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -131,6 +469,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "提供一个功能更强大、更美观的大纲视图。",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -147,6 +488,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "把导航笔记和速查页放在侧栏图标旁的浮窗里，不占标签页",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -163,6 +507,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "为笔记和文件夹快速生成索引与目录",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -179,6 +526,7 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "文件浏览器的一站式增强：排序、拖拽、专注模式、文件计数与清理",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -195,6 +543,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "在笔记里做类数据库表格：类型化字段、筛选、排序、分组与多视图",
+      "capabilities": [
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -211,6 +562,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "在 Obsidian 里直接预览 .drawio 图表，支持缩放、平移与多页",
+      "capabilities": [
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -227,6 +581,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "在笔记侧边生成一个浮动的目录大纲。",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-01",
       "archived": false,
       "stale": false,
@@ -243,6 +600,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "拟物风格的桌面便笺与小组件，实时预览，贴壁纸，与库同步",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -259,6 +619,9 @@
       "category": "界面与视图增强",
       "tier": "listed",
       "description": "在笔记中插入并预览任意文件，Word、Excel、PPT 可内嵌渲染，其他格式显示文件卡片并用系统应用打开",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -275,6 +638,7 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "优化中文分词，使得双击可以精确选中中文词语。",
+      "capabilities": [],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -291,6 +655,10 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "把笔记里的表格变成可点击编辑的表格视图，支持单元格配色、合并与公式列，文件内容仍是纯文本表格",
+      "capabilities": [
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -307,6 +675,10 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "组件化的个人主页仪表盘：网格布局、拖拽编辑与工作流小组件",
+      "capabilities": [
+        "ui",
+        "automation"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -323,6 +695,9 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "把 Markdown 笔记渲染成可编辑的思维导图，增删改节点直接写回原笔记",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -339,6 +714,10 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "用快捷键缩放界面或字号，缩放位置跟随鼠标",
+      "capabilities": [
+        "ui",
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -355,6 +734,7 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "提供中文拼音模糊搜索功能，支持拼音、首字母搜索。",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -371,6 +751,9 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "在 Obsidian 中创建和编辑思维导图，并支持 PDF 标注。",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -387,6 +770,10 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "给关键词加可视标记：文字样式、emoji、图标或图片，不改原文",
+      "capabilities": [
+        "media",
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -403,6 +790,7 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "在编辑模式下提供一个类似 VSCode 的查找/替换窗口。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -419,6 +807,9 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "不写 LaTeX 也能记数学、化学、物理笔记，可画函数图与三维曲面",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -435,6 +826,9 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "并排对照两篇笔记，按词高亮差异",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -451,6 +845,10 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "房间大灯关掉，只留一盏——高亮当前行、句、段落或小节，其余内容柔和变暗的写作聚焦插件。",
+      "capabilities": [
+        "writing",
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -467,6 +865,9 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "在笔记页上手写绘图，可转文字与公式，也能批注 PDF 与 Office 文档",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -483,6 +884,7 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "添加一个类似 Word 的浮动编辑工具栏，提供可视化操作。",
+      "capabilities": [],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -499,6 +901,9 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "为 Obsidian 提供 Markdown 转思维导图 + 内嵌思维导图功能。",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -515,6 +920,11 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "可视化 LaTeX 编辑、公式库检索、模板、Mermaid 与函数绘图",
+      "capabilities": [
+        "knowledge",
+        "editing",
+        "automation"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -531,6 +941,11 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "在 Obsidian 里创建和编辑专业思维导图：六种布局、节点搜索、拖拽排序，支持内部链接、附件导入和图片导出",
+      "capabilities": [
+        "publish",
+        "media",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -547,6 +962,7 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "增强中文输入体验，如智能标点转换、格式清理等。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -563,6 +979,10 @@
       "category": "编辑与格式化",
       "tier": "listed",
       "description": "从 Markdown 生成可折叠的 Canvas 思维导图，内置七种布局",
+      "capabilities": [
+        "ui",
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -579,6 +999,7 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "为中文学习者提供专门的练习和展示块。",
+      "capabilities": [],
       "updated": "2025-07",
       "archived": false,
       "stale": false,
@@ -595,6 +1016,7 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "搜索结果按标题分组，文内查找统一在浮窗，跨换行、标签或页码也能搜到",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -611,6 +1033,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "灵活创建内容块，支持列表转表格、引用转换等。",
+      "capabilities": [
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -627,6 +1052,10 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "选区工具、块手柄、页面提及与文件图标等写作导航增强，配 Keyline 主题",
+      "capabilities": [
+        "writing",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -643,6 +1072,10 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "给 Markdown 代码块上色，15 套主题，可选行号与自动换行",
+      "capabilities": [
+        "ui",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -659,6 +1092,10 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "Bases 关系图谱：标签、文件夹与属性成为枢纽节点，拖动笔记即可打标签，可合并、重命名或隐藏标签",
+      "capabilities": [
+        "knowledge",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -675,6 +1112,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "把库画成星系：文件夹是恒星、笔记是行星，可倒带重放整个库逐年长成的过程；点行星即读笔记，侧栏常驻迷你星图，界面含中文。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -691,6 +1131,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "关闭当前标签页后，自动切换到最近使用的标签页。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -707,6 +1150,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "把 AntV Infographic 语法嵌进笔记渲染信息图，支持缩放平移、全屏查看与 PNG/SVG 导出，拖拽可改尺寸。",
+      "capabilities": [
+        "publish"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -723,6 +1169,10 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "悬停外链弹出 OpenGraph 预览卡片，支持实时预览、阅读视图与画布",
+      "capabilities": [
+        "knowledge",
+        "reading"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -739,6 +1189,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "给原生标签栏加上浏览器式的固定与分组，并持久保存",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -755,6 +1208,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "像 Chrome 一样给标签分组并加彩色标签，可折叠、重排、整组拖动",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -771,6 +1227,7 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "集成多种实用功能，解决日常使用中的琐碎问题。",
+      "capabilities": [],
       "updated": "2026-02",
       "archived": false,
       "stale": false,
@@ -787,6 +1244,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "浏览器式首页标签页：即时搜索文件、星标与最近文件",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -803,6 +1263,10 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "本地中文语义搜索与 AI 整理插件，三路融合检索（BM25 + 语义 + 模糊），WebGPU 加速，AI 整理默认关闭。",
+      "capabilities": [
+        "knowledge",
+        "ai"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -819,6 +1283,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "可视化知识工作台：连接笔记、搭 MOC、做思维导图，把卡片盒变成可导航的思考地图",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -835,6 +1302,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "在笔记里用 jps 代码块写简谱，渲染为 SVG 并可试听，桌面端内置完整编辑器。",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -851,6 +1321,7 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "当文件移动时，自动更新指向该文件的相对路径链接。",
+      "capabilities": [],
       "updated": "2025-10",
       "archived": false,
       "stale": false,
@@ -867,6 +1338,7 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "以 Codex 为主的多智能体工作台，把编码代理接进库里的笔记与会话",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -883,6 +1355,11 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "本地优先的极简记账：键盘速录、手机表单、图表看板，数据存为 Markdown",
+      "capabilities": [
+        "tasks",
+        "editing",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -899,6 +1376,10 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "原生侧栏：每日笔记、文件快捷入口与任务进度",
+      "capabilities": [
+        "tasks",
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -915,6 +1396,9 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "一个支持显示农历和节气的日历插件。",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2025-12",
       "archived": false,
       "stale": false,
@@ -931,6 +1415,10 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "侧栏周课表：课程时间取自笔记 frontmatter，点课程展开该课的作业与讲义，可一键建当天笔记，界面支持中文。",
+      "capabilities": [
+        "ui",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -947,6 +1435,12 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "为 Bases 提供看板与瀑布流卡片视图：整卡按属性着色、卡片上直接切换状态、可调列宽、泳道与极简模式，界面支持英文与繁体中文。",
+      "capabilities": [
+        "knowledge",
+        "tasks",
+        "ui",
+        "data"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -963,6 +1457,10 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "日记与周记的日历面板，用日历视图浏览和跳转每日笔记",
+      "capabilities": [
+        "tasks",
+        "ui"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -979,6 +1477,7 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "强大的日记与信息捕捉工具，支持回顾和碎片化记录。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -995,6 +1494,9 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "在一个首页里规划日、周、月、年，纯 Markdown 计划器",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1011,6 +1513,9 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "提供全面的任务管理功能。",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1027,6 +1532,9 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "All-in-one 个人工作台，在一个主页中集中管理看板、计划、任务、笔记、倒数日、进度与生活记录。",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1043,6 +1551,12 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "自动高亮日记区的时间戳，用快速记录面板写入想法、图片、语音与待办",
+      "capabilities": [
+        "tasks",
+        "reading",
+        "media",
+        "ui"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -1059,6 +1573,9 @@
       "category": "任务与日程管理",
       "tier": "listed",
       "description": "使用代码块在笔记中轻松生成和展示各种样式的进度条。",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2025-10",
       "archived": false,
       "stale": true,
@@ -1075,6 +1592,9 @@
       "category": "多媒体与附件",
       "tier": "listed",
       "description": "点转录文档里的时间戳即可跳转播放嵌入的音视频",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -1091,6 +1611,11 @@
       "category": "多媒体与附件",
       "tier": "listed",
       "description": "把笔记导出成音频或带字幕视频，支持朗读与听写，可选系统、本地或云端语音",
+      "capabilities": [
+        "sync",
+        "publish",
+        "media"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -1107,6 +1632,9 @@
       "category": "多媒体与附件",
       "tier": "listed",
       "description": "每篇笔记一个附件夹：粘贴图片归档、远程图片下载到本地、扫描修复旧附件",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1123,6 +1651,7 @@
       "category": "多媒体与附件",
       "tier": "listed",
       "description": "跨文件搜索：全词与正则，可限定目录与文件类型，也能搜 PDF、Excel 等格式",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1139,6 +1668,9 @@
       "category": "多媒体与附件",
       "tier": "listed",
       "description": "提供点击查看大图、旋转、缩放等图片浏览功能。",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2024-10",
       "archived": false,
       "stale": true,
@@ -1155,6 +1687,9 @@
       "category": "多媒体与附件",
       "tier": "listed",
       "description": "在笔记与 PDF 里选中即提问，批注存成独立 Markdown 文件，原文不改",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1171,6 +1706,9 @@
       "category": "多媒体与附件",
       "tier": "listed",
       "description": "聚合多种图床，支持 GitHub、腾讯云 COS 等。",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2024-08",
       "archived": false,
       "stale": false,
@@ -1187,6 +1725,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "多provider的 AI 代理工作台：把本地编码代理接进库、会话、技能与工具",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -1203,6 +1744,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "把笔记与上下文一键送给 AI 代理，支持本地与远程终端会话",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1219,6 +1763,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "在笔记段落间做解释、回忆提问与反馈的学习助手，保留内容为纯 Markdown",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1235,6 +1782,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "通过 MCP 协议让 AI 编程工具直接读写 Obsidian 笔记库。",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-02",
       "archived": false,
       "stale": false,
@@ -1251,6 +1801,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "DeepSeek Harness 理念的桌面端实现：内置 Cordis 插件体系与 AI agent，可带审批读写笔记，并支持在对话内创建 Cordis 插件。",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-09",
       "archived": false,
       "stale": false,
@@ -1267,6 +1820,10 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "在库内嵌入 Pi Coding Agent 与 Antigravity CLI，不离编辑器即可对话、改文件和执行命令。",
+      "capabilities": [
+        "ai",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1283,6 +1840,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "结构化阅读批注：高亮、便签、关系线，支持人机协作，纯本地",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -1299,6 +1859,10 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "Agent 式 AI 助手：对话、写作、白板、学习，支持 RAG、MCP、Skills 与工具调用",
+      "capabilities": [
+        "writing",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1315,6 +1879,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "数学笔记的 AI 长期记忆助手：跨会话收集、打磨并连接证明与灵感，纯本地",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -1331,6 +1898,11 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "面向中文用户的 Obsidian 社区插件搜索工具：输入关键词即可检索并展示翻译后的插件卡片，支持 AI 语义 / 名称 / 作者搜索。",
+      "capabilities": [
+        "knowledge",
+        "ai",
+        "translation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1347,6 +1919,12 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "给画布加主题、卡片样式、标注与 AI 提问，边写边把零散想法连成一张图",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "ai",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1363,6 +1941,7 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "在 Obsidian 里维护技能，并分发到各 agent 运行时",
+      "capabilities": [],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -1379,6 +1958,11 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "把高亮变成可管理的笔记卡片：多色标注、AI 分析、思维导图与 FSRS 复习",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1395,6 +1979,10 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "Notion 风格的 AI 写作、对话与库操作，由本地 Claude Code CLI 驱动",
+      "capabilities": [
+        "writing",
+        "ai"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -1411,6 +1999,11 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "给社区插件界面套本地化翻译：优先自带译文、复用社区译词，不用 AI",
+      "capabilities": [
+        "ai",
+        "ui",
+        "translation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1427,6 +2020,7 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "基于笔记标签和上下文，提供智能文本生成建议。",
+      "capabilities": [],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -1443,6 +2037,10 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "AI 学习助手：带引用的问答、语义检索、按笔记出练习题、学习地图与掌握度",
+      "capabilities": [
+        "knowledge",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1459,6 +2057,10 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "本地 AI 助手：整理库内笔记、构建关联、列出插件与命令，可接 MCP 供外部 Agent 调用",
+      "capabilities": [
+        "ai",
+        "automation"
+      ],
       "updated": "2026-09",
       "archived": false,
       "stale": false,
@@ -1475,6 +2077,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "国内可直连的 AI 库代理，支持 DeepSeek、GLM、Kimi、Qwen，能自主搜索与编辑笔记",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1491,6 +2096,11 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "把 Obsidian 变成全能本地阅读器，支持 PDF 与漫画、AI 全书问答、离线有声书及阅读统计。",
+      "capabilities": [
+        "reading",
+        "ai",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1507,6 +2117,11 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "由 AI 自动制卡与整理卡片，并结合 FSRS-7 间隔重复算法安排复习，让你专注阅读与记忆。",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1523,6 +2138,10 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "把 Claude Code／Codex 嵌进 Obsidian，当 AI 协作者做代码与写作辅助",
+      "capabilities": [
+        "writing",
+        "ai"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -1539,6 +2158,7 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "Obsidian 插件：智能粘贴剪贴板内容到 Canvas。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1555,6 +2175,11 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "将 Markdown 长笔记导出为清晰可读、带目录和批注的 HTML 阅读页，并支持在 Obsidian 内直接阅读。",
+      "capabilities": [
+        "publish",
+        "reading",
+        "editing"
+      ],
       "updated": "2026-06",
       "archived": false,
       "stale": false,
@@ -1571,6 +2196,11 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "将笔记内容排版并同步到微信公众号平台。",
+      "capabilities": [
+        "sync",
+        "publish",
+        "editing"
+      ],
       "updated": "2026-04",
       "archived": false,
       "stale": false,
@@ -1587,6 +2217,12 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "把 AI霖子接入 Obsidian 数字大脑，支持侧边栏对话、Vault 搜索、内容创作、文章配图、公众号排版与发布。",
+      "capabilities": [
+        "publish",
+        "ai",
+        "ui",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1603,6 +2239,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "无服务器局域网同步：自动发现设备、加密传输、亚秒级更新",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -1619,6 +2258,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "通过群晖 File Station 与 QuickConnect 把笔记库双向同步到 NAS",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1635,6 +2277,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "内嵌 PDF 阅读器，高亮、引文与深链都能回到原文",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1651,6 +2296,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "🔒 100% 本地离线解析 · 数据不离开你的设备",
+      "capabilities": [
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1667,6 +2315,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "把笔记发布到 WordPress 并做受控双向同步：Gutenberg 区块、媒体去重、预览与多站点发布。",
+      "capabilities": [
+        "sync",
+        "publish"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1683,6 +2335,7 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "中文说明见 README.zh-CN.md.",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1699,6 +2352,12 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "朗读笔记、文本 PDF、本地 HTML 与网页，支持高亮、大纲导航与音频导出",
+      "capabilities": [
+        "publish",
+        "knowledge",
+        "reading",
+        "media"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -1715,6 +2374,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "同步得到大脑知识库与订阅内容到 Obsidian，按库/博主自动建文件夹并打标签",
+      "capabilities": [
+        "sync",
+        "knowledge"
+      ],
       "updated": "2026-09",
       "archived": false,
       "stale": false,
@@ -1731,6 +2394,12 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "LUMI 是跨平台知识资产统一入库工具，将微信、飞书、网页等渠道的文章、聊天、音视频和文本等数字资产，经 AI 整理后自动沉淀到vault仓库。",
+      "capabilities": [
+        "sync",
+        "knowledge",
+        "media",
+        "ai"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -1747,6 +2416,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "同步\"五彩\"高亮标注服务中的内容。",
+      "capabilities": [
+        "sync",
+        "reading"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -1763,6 +2436,11 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "把知识库里的书籍笔记显示成封面书架，并从微信读书 / 豆瓣补全封面与书籍属性。",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1779,6 +2457,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "通过 Pandoc 增强导出功能，支持多种格式如 Docx, LaTeX。",
+      "capabilities": [
+        "publish",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1795,6 +2477,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "微信与库之间的消息桥：收发消息、附件与文章",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1811,6 +2496,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "同步微信「笔记同步助手」收集的公众号、小红书、得到等内容到 Obsidian",
+      "capabilities": [
+        "sync",
+        "publish"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -1827,6 +2516,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "通过 WebDAV 协议与坚果云进行双向同步，支持增量同步和智能冲突解决。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1843,6 +2535,12 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "微信读书公众号盯采：登录后自动抓取书架里订阅的公众号更新，把每篇文章（含图片）归档为本地 Markdown 笔记。",
+      "capabilities": [
+        "publish",
+        "reading",
+        "media",
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -1859,6 +2557,11 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "接管阅读视图的 Mermaid 渲染：跟随主题、风格包、缩放平移与导出 PNG",
+      "capabilities": [
+        "publish",
+        "reading",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1875,6 +2578,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "与 360AI 云盘双向同步整个仓库：增量传输、跟随删除与重命名、冲突时保留本地副本。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1891,6 +2597,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "将 Dinox 笔记同步到 Obsidian，也可以将 Obsidian 笔记推送到 Dinox。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1907,6 +2616,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "局域网内多台设备直连同步笔记与附件，按字符合并双方编辑避免冲突，无需云端与服务器",
+      "capabilities": [
+        "sync",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1923,6 +2636,11 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "把 Word (.docx) 文档导入为 Markdown 笔记，提取图片和替代文字，保留标题、列表、表格与链接，并列出没能导入的内容。",
+      "capabilities": [
+        "media",
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1939,6 +2657,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "高亮、下划线并归类选中文字，可按颜色或样式筛选后复制或导出",
+      "capabilities": [
+        "publish",
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1955,6 +2677,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "利用自托管的 CouchDB 或类似服务实现多设备实时同步。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -1971,6 +2696,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "本地手写笔记本、S Pen 压感书写、PDF 批注、页面管理与导入导出。",
+      "capabilities": [
+        "publish"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -1987,6 +2715,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "从豆瓣导入你的书影音数据。",
+      "capabilities": [
+        "reading",
+        "data"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -2003,6 +2735,9 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "通过微信、HTTP API 或邮件把消息发进 Obsidian",
+      "capabilities": [
+        "dev"
+      ],
       "updated": "2026-03",
       "archived": false,
       "stale": false,
@@ -2019,6 +2754,10 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "同步微信读书的书籍、标注和想法。",
+      "capabilities": [
+        "sync",
+        "reading"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -2035,6 +2774,11 @@
       "category": "数据同步与集成",
       "tier": "listed",
       "description": "允许你在 Obsidian 内将 markdown 内容直接发布到知乎（中文问答平台）。",
+      "capabilities": [
+        "publish",
+        "ai",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2051,6 +2795,10 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "用 AES-256-GCM 与 Argon2id 加密笔记和附件，不破坏搜索与关系图",
+      "capabilities": [
+        "knowledge",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2067,6 +2815,9 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "自动化管理你的库，如定期创建笔记、整理文件等。",
+      "capabilities": [
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2083,6 +2834,11 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "插件作者的下载分析看板：各插件下载量、排名与里程碑，可监控竞品并导出分享卡片",
+      "capabilities": [
+        "publish",
+        "knowledge",
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2099,6 +2855,9 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "对库内文件进行批量操作和处理。",
+      "capabilities": [
+        "automation"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2115,6 +2874,9 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "竹林修仙传：基于 OGAS 理念的中国风目标自动化管理",
+      "capabilities": [
+        "automation"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -2131,6 +2893,9 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "粘贴一个插件文件地址即可安装，内置三个示例地址，解决访问Github 慢导致的插件无法安装问题。",
+      "capabilities": [
+        "dev"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -2147,6 +2912,10 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "一个帮助用户翻译其他插件界面的工具。",
+      "capabilities": [
+        "ui",
+        "translation"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -2163,6 +2932,9 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "更强的插件管理器：延迟启动、批量启停、分组与标签、从 GitHub 安装与冲突诊断",
+      "capabilities": [
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2179,6 +2951,9 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "文本副脑：以选中的笔记为对话材料，可讨论指定段落，材料、历史与草稿分别存档",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2195,6 +2970,7 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "为指定的笔记或文件夹设置访问密码。",
+      "capabilities": [],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -2211,6 +2987,7 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "后台出现弹窗或通知时自动把 Obsidian 窗口置顶",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2227,6 +3004,10 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "给书、播客、网页剪辑与任意文件夹做液态玻璃风格看板首页，自动识别目录，主题包部分带环境音。",
+      "capabilities": [
+        "tasks",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2243,6 +3024,10 @@
       "category": "学术与写作",
       "tier": "listed",
       "description": "按东亚排版习惯给段落加首行缩进，可拆分硬换行，并叠加纸质纹理背景；段距与行高可调。",
+      "capabilities": [
+        "tasks",
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2259,6 +3044,11 @@
       "category": "学术与写作",
       "tier": "listed",
       "description": "像 Word 一样用图形界面排版中文笔记：字号、中英文字体、行距、首行缩进、标题编号，内置国标公文与学术论文模板",
+      "capabilities": [
+        "ui",
+        "editing",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2275,6 +3065,11 @@
       "category": "学术与写作",
       "tier": "listed",
       "description": "在 $…$ 里输中文关键词就补出 LaTeX 模板，Tab 跳占位符，内置公式搜索，完全离线",
+      "capabilities": [
+        "ui",
+        "editing",
+        "automation"
+      ],
       "updated": "2026-09",
       "archived": false,
       "stale": false,
@@ -2291,6 +3086,9 @@
       "category": "思维导图与阅读",
       "tier": "listed",
       "description": "把任意笔记原位切成可编辑放射状导图，同一文件不新建，改动直写回 Markdown",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2307,6 +3105,7 @@
       "category": "思维导图与阅读",
       "tier": "listed",
       "description": "真正的思维地图，不只是示意图。",
+      "capabilities": [],
       "updated": "2026-06",
       "archived": false,
       "stale": false,
@@ -2323,6 +3122,10 @@
       "category": "思维导图与阅读",
       "tier": "listed",
       "description": "卢曼卡片盒式的链接思维导图：节点即笔记，用 frontmatter 建立关联",
+      "capabilities": [
+        "knowledge",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2339,6 +3142,9 @@
       "category": "思维导图与阅读",
       "tier": "listed",
       "description": "在 Canvas 上用键盘画思维导图：Enter 加子节点、Tab 加同级节点并自动连线，可自动布局与搜索。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2355,6 +3161,11 @@
       "category": "思维导图与阅读",
       "tier": "listed",
       "description": "将 Markdown 笔记转为可交互编辑的思维导图，支持多种布局、主题、搜索与导入导出。",
+      "capabilities": [
+        "publish",
+        "ui",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2371,6 +3182,10 @@
       "category": "娱乐与多媒体",
       "tier": "listed",
       "description": "写作养成游戏：每日字数目标、专注计时与完成任务换经验金币，像素猫随写作成长",
+      "capabilities": [
+        "writing",
+        "tasks"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -2387,6 +3202,9 @@
       "category": "娱乐与多媒体",
       "tier": "listed",
       "description": "用系统内置繁中语音朗读笔记，逐句反白跟读，界面全为繁体中文。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-09",
       "archived": false,
       "stale": false,
@@ -2403,6 +3221,12 @@
       "category": "娱乐与多媒体",
       "tier": "listed",
       "description": "把电影、剧集、书籍、动漫、游戏和音乐整理成封面卡片墙：应用内搜索自动填充元数据，按集和章节记录进度与评分，界面和说明文档均有中文。",
+      "capabilities": [
+        "writing",
+        "knowledge",
+        "ui",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2419,6 +3243,7 @@
       "category": "娱乐与多媒体",
       "tier": "listed",
       "description": "国际象棋（含 Chess960）变着树",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2435,6 +3260,7 @@
       "category": "娱乐与多媒体",
       "tier": "listed",
       "description": "中国象棋变体树，用于在 Obsidian 中可视化棋局分支。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2451,6 +3277,9 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "用点前缀管理文件索引，真正隐藏或排除文件，体验类似 .gitignore",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2467,6 +3296,7 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "给已装插件补充中文别名、用途说明和个人备注，内置 6329 条离线译名",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2483,6 +3313,11 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "网文与故事写作一站式套件：字数统计与每日目标、章节快照、时间线与伏笔、设定图谱。",
+      "capabilities": [
+        "writing",
+        "knowledge",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2499,6 +3334,7 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "把选中的内容截成 PNG 并复制到剪贴板",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2515,6 +3351,9 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "gogoga 主题的配套插件：用 addIcon() 把约 110 个内置 Lucide 图标换成 Phosphor 图标。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2531,6 +3370,7 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "专为配合 Spaced Repetition 插件的复习流程而设计：记忆卡翻面重渲染时，选项顺序与已作答的内容都会保留。",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2547,6 +3387,7 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "支持中文自然语言输入日期，如 @今天、@下周三、@3天后",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2563,6 +3404,11 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组",
+      "capabilities": [
+        "writing",
+        "ui",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2579,6 +3425,9 @@
       "category": "其他工具",
       "tier": "listed",
       "description": "Mobile Home 为 Obsidian 提供专为手机设计的首页和文件浏览界面，也适配平板和电脑。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2595,6 +3444,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把录音转写成 Markdown，并生成摘要、待办清单与改进建议，支持多种转写与整理服务。",
+      "capabilities": [
+        "tasks",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2611,6 +3464,12 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把书籍笔记变成书架、阅读视图、时间线和阅读统计。微信读书与苹果图书可同时同步，AI 还会给出阅读分析、推荐与反向推荐。",
+      "capabilities": [
+        "sync",
+        "reading",
+        "ai",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2627,6 +3486,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "订阅 RSS 与热榜生成可溯源的每日日报与合订本，支持话题跟踪、正文补全与按证据链拆解事实的 AI 解读。",
+      "capabilities": [
+        "writing",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2643,6 +3506,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把带样式的笔记导出为自包含 HTML：可实时预览、调整版式，图片图表一并打包",
+      "capabilities": [
+        "publish",
+        "media",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2659,6 +3527,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "通过夸克网盘在 Windows 与 Android 之间直接同步笔记，无需电脑中转或常驻辅助服务。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2675,6 +3546,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "行内 AI 补全：灰字预览、分步接受、本地用量统计，兼容 OpenAI 接口",
+      "capabilities": [
+        "ai",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2691,6 +3566,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "插件安装中心：经 GitHub 镜像搜索、安装与升级社区插件，并管理无界同步版本与回退",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2707,6 +3585,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中文字写修改意见，以 CriticMarkup 格式写入 Markdown，方便交给 AI 按批注修改。",
+      "capabilities": [
+        "ai",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2723,6 +3605,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用 TOML 管理个人物品清单：价格、日期、标签、回收价值与每日成本趋势",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2739,6 +3622,12 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "公众号草稿的发布工作台：写作、排版、预览、复制与同步",
+      "capabilities": [
+        "sync",
+        "publish",
+        "writing",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2755,6 +3644,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "为 Obsidian 提供 Notion-like 的页面侧栏、Bases 表格、卡片和原位编辑。",
+      "capabilities": [
+        "knowledge",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2771,6 +3664,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 Obsidian 笔记库变成 AI Agent 可直接读写的工作区。",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2787,6 +3683,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在侧栏把笔记组织成可展开的页面树，正文可用列表或卡片展示子页面。",
+      "capabilities": [
+        "writing",
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2803,6 +3703,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把加密后的笔记与附件同步到自建 WebDAV 服务器，多个库各用一把独立密钥。",
+      "capabilities": [
+        "sync",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2819,6 +3723,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 Markdown 大纲渲染成 XMind 风格导图，标题与列表即节点，改动写回 Markdown",
+      "capabilities": [
+        "knowledge",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2835,6 +3743,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "番剧检索、RSS 订阅下载、媒体播放与弹幕，支持 Bangumi 收藏、观看进度和评价同步。",
+      "capabilities": [
+        "sync",
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2851,6 +3763,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本地优先的 Markdown 交易复盘、日历与可选 AI 日报周报分析。",
+      "capabilities": [
+        "tasks",
+        "ai",
+        "editing"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -2867,6 +3784,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把多个文件夹的笔记源放进同一日历视图，用颜色标出每天各来源是否有笔记，点击色块即可打开或新建",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2883,6 +3803,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "全球在线电台：笔记内嵌播放器、侧栏电台面板、状态栏迷你播放器，三处共享同一个播放实例。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -2899,6 +3822,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一个简洁的 Obsidian 自用首页：RSS 阅读、待办、每日瞬间、提醒、内容收集和快捷入口。",
+      "capabilities": [
+        "tasks",
+        "reading"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2915,6 +3842,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在笔记库内管理项目、待办、负责人与日程，用未完事项、今天和日历页面跟进，并支持 Excel 导入导出。",
+      "capabilities": [
+        "publish",
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2931,6 +3862,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "自动嵌入附件和 YouTube 视频，同时让笔记保持普通 Wiki 链接",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2947,6 +3881,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本插件通过 BRAT 安装。",
+      "capabilities": [
+        "dev"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2963,6 +3900,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在每篇笔记顶部渲染父级、同级、子级导航块，不改源文件",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -2979,6 +3917,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "课表侧栏：上课倒计时、课程模板、科目文件夹映射与自动链接笔记",
+      "capabilities": [
+        "tasks",
+        "automation"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -2995,6 +3937,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "Excalidraw 配套优化：导航小地图 + 顺滑缩放拖动，几千笔画也不卡。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3011,6 +3954,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "为编辑器加入受 Bear 启发的红色 2px 插入光标，高度跟随当前行并柔和闪烁。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3027,6 +3971,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用 Markdown 写简历并实时预览 A4 纸面分页，可切换主题、拖动栏目并导出为 PDF。",
+      "capabilities": [
+        "publish",
+        "ui",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3043,6 +3992,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "Obsidian 无限画布 + 手写插件。电脑和安卓平板都能用。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3059,6 +4009,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中任意文字即可复制引用并粘贴进别的笔记，引文与出处合成行内链接，接入原生反向链接，原文改动时提示核对。",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3075,6 +4028,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "简洁的小记空间：在原生 Markdown 里记录、查找与回顾想法",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3091,6 +4047,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "从一片静水开始，把一个念头变成新的 Canvas",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3107,6 +4064,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给 Obsidian 编辑器加一个会滑动的光标。光标改变位置时不再瞬间闪现，而是像 VS Code 那样滑过去。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3123,6 +4081,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "为剪藏笔记补充来源元信息、视频、字幕、图片与评论，素材保存至当前知识库.",
+      "capabilities": [
+        "knowledge",
+        "media"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -3139,6 +4101,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一键把 AI 回复里的 LaTeX 公式转成 Obsidian 能渲染的 MathJax 语法。",
+      "capabilities": [
+        "ai",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3155,6 +4121,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把文件面板中的笔记和附件直接拖到系统文件管理器或桌面应用中。",
+      "capabilities": [
+        "media",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3171,6 +4141,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 桌面端内置 Git 版本控制，侧栏可暂存提交、拉取推送、对比编辑差异、解决冲突并浏览提交图",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3187,6 +4158,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用 .layer 文件存多维表格与看板：16 种字段、公式、关联与汇总，表格看板双视图",
+      "capabilities": [
+        "tasks",
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3203,6 +4179,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在原生 Markdown 里阅读、查词、收录词句，存成间隔重复闪卡",
+      "capabilities": [
+        "reading",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3219,6 +4199,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "订阅 RSS、Atom 和微信公众号，阅读、收藏并归档为 Markdown.",
+      "capabilities": [
+        "publish",
+        "reading",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3235,6 +4220,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "任务笔记的工作流：行内任务按钮、进度卡片、首页与收藏快捷入口",
+      "capabilities": [
+        "knowledge",
+        "tasks",
+        "automation"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -3251,6 +4241,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用 React 与 D3 把人物设定画成随时间变化的关系图谱，支持 LLM 推断与冲突提示",
+      "capabilities": [
+        "knowledge",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3267,6 +4261,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "端到端加密的跨设备同步，可自建服务器并分享给朋友",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -3283,6 +4280,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 B站视频（多P合集可整季提交）和本地音视频转成带时间戳的笔记，逐句可跳回原音",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3299,6 +4299,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "零配置的局域网双向同步，电脑做服务端、手机做纯客户端，无需账号或云端。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3315,6 +4318,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "接管 Obsidian 自研的 Pele 渲染引擎，改用官方 mermaid，使主题与外观配置重新生效。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3331,6 +4337,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "连接 Zotero 与 Obsidian：仅本机读取文献与批注图，不联网上传",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3347,6 +4356,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把想做的事情放进一张棋盘：完成一项，点亮一格；横、竖、对角线连成一线，就收获一次 Bingo。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3363,6 +4373,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "1. 打开本仓库的 Releases 页面，下载最新版本里的 important-days-<版本号.zip",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3379,6 +4390,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一款为 Obsidian 打造的滴答清单风格月视图任务管理插件，支持农历显示、节假日标注和调休信息展示。",
+      "capabilities": [
+        "tasks",
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3395,6 +4410,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "基于自己笔记做 AI 问答与语义检索，带每日回顾、周报和笔记整理建议",
+      "capabilities": [
+        "knowledge",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3411,6 +4430,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在笔记里校验 Lean 4 代码块与共享会话，查看证明目标",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -3427,6 +4449,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在标签页打开完整日历，含周月年视图、课程表、DDL 倒计时、习惯打卡与每日复盘。",
+      "capabilities": [
+        "tasks",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3443,6 +4469,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用 Google Drive 与百度网盘在电脑和手机间双向同步仓库，支持端到端加密与三路合并。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -3459,6 +4488,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "高性能、易操作的智能任务管理插件。支持多视图、快速创建、智能查询。",
+      "capabilities": [
+        "tasks",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -3475,6 +4508,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一份数据一张卡，封面、名称与关键元数据并排铺开，按样品、日期、参数一筛就只剩你关心的那几张。",
+      "capabilities": [
+        "media",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3491,6 +4528,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在段落或某个点上写批注、回复并分类，批注以纯文本存回笔记，可全库搜索",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3507,6 +4545,14 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "独立播放器窗口播放链接/本地视频；B站、抖音、公众号、网盘、网页贴链接转笔记；时间戳、AI 摘要、翻译、OCR、Canvas 拆解、拆书、使用习惯记录。",
+      "capabilities": [
+        "sync",
+        "publish",
+        "tasks",
+        "media",
+        "ai",
+        "translation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3523,6 +4569,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一键把 AI 输出的不规范 LaTeX 改成可渲染写法，转换定界符并识别无定界符的裸公式，不动表格与代码块。",
+      "capabilities": [
+        "ai",
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3539,6 +4590,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "创建并编辑带合并单元格的表格，也能把已有普通 Markdown 表格转换成可合并表格。",
+      "capabilities": [
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3555,6 +4610,13 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "提供接近飞书文档的排版：编号标题、多级嵌套列表、任务状态、列宽可调表格与带图注图片行。",
+      "capabilities": [
+        "tasks",
+        "media",
+        "ui",
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3571,6 +4633,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "Obsidian 写书工具：建书建卷建章、多种 AI 协作、实时字数统计",
+      "capabilities": [
+        "writing",
+        "ai",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3587,6 +4654,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "三种方式任选其一：",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3603,6 +4671,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "记住并恢复【在独立窗口中打开设置】窗口的尺寸和位置。",
+      "capabilities": [],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -3619,6 +4688,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "从笔记生成间隔重复卡片，卡片单独存在库内文件夹，原始笔记只读不会被改动。",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3635,6 +4707,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用时间轴、看板和项目页管理每日任务与工作时段，数据都存成 Markdown 笔记",
+      "capabilities": [
+        "tasks",
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3651,6 +4728,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "像 ARC 浏览器那样，鼠标扫到窗口左边缘时侧边栏滑出，横向划过面板右边界后才收回",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3667,6 +4747,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "从缩进文本或名称列表批量生成文件夹与 Markdown 笔记。",
+      "capabilities": [
+        "editing",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3683,6 +4767,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "沿用标准的 nodes 和 edges 数组。需要自定义外观时，在节点对象上直接写入以下可选值。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -3699,6 +4786,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给任意复选框设提醒，到期发桌面通知，并按到期日汇总",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3715,6 +4805,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "阅读视图按编辑器的样子渲染，保留空行、缩进、行内空格以及引用与标注块内的空行缩进，不改动原笔记",
+      "capabilities": [
+        "reading",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3731,6 +4825,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "已有笔记用阅读视图打开、新笔记用编辑视图打开，可按文件或文件夹设例外",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3747,6 +4844,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把笔记按 PDF 页面预览后保存或打印，可选纸张、行号与黑白，保留原有空行",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3763,6 +4861,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选择右侧栏显示哪些标签页、以什么顺序，重启后保持",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3779,6 +4880,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中文字即可改写，支持行内补全、AI 对话与 16 个写作动作，兼容 OpenAI、Anthropic 与 Google.",
+      "capabilities": [
+        "writing",
+        "ai"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -3795,6 +4900,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "将当前笔记导出为图片内联的单文件 Markdown，支持 Wiki 与标准图片语法，不依赖 Electron，桌面与移动端通用.",
+      "capabilities": [
+        "publish",
+        "media",
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -3811,6 +4921,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把笔记或选中段落带进侧边栏问答，可接 OpenAI 兼容接口，不自动索引整个库",
+      "capabilities": [
+        "knowledge",
+        "ai",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3827,6 +4942,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "自建同步与分享：单文件服务端，同步笔记与附件，可协作编辑并发布公开博客",
+      "capabilities": [
+        "sync",
+        "publish",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3843,6 +4963,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "与本地 Codex 对话、处理笔记，并审阅代理的每一步操作",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -3859,6 +4982,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一次备份到多处：本地文件夹、Git、WebDAV、S3 兼容存储与网盘，可选主目标",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3875,6 +5001,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 B 站、YouTube 与本地视频收进带封面的网格，按分类、标签和收藏整理",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3891,6 +5020,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "中文序号自动续号：公文多级编号、回车续号、Tab 换级、自定义模板",
+      "capabilities": [
+        "ui",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3907,6 +5040,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中日语词句，生成 AI 讲解笔记、语法拆解、翻译、离线词典与朗读",
+      "capabilities": [
+        "ai",
+        "translation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3923,6 +5060,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "让 Obsidian 常驻系统托盘：开机隐藏启动、关窗不退出、再启动不弹选库窗",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -3939,6 +5077,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 TikTok、小红书等平台的公开帖子存为带来源链接的 Markdown 笔记，需 AgentLens 账号。",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3955,6 +5096,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 wolai 导出的 HTML ZIP 拖入即可迁移笔记，重建子页面层级、分栏折叠与表格，并附带图片附件和内链。",
+      "capabilities": [
+        "publish",
+        "media",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3971,6 +5117,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在侧边栏为每个已登记仓库生成磁贴，点击即可一键切换仓库并把对应窗口调到前台。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3987,6 +5136,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 里给公众号文章套用六套排版风格，图文一起复制到公众号编辑器。",
+      "capabilities": [
+        "publish",
+        "ui",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4003,6 +5157,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用一篇已有的教程、工作复盘或学习笔记做底稿，在同一个工作台完成封面编辑、正文分页和图片导出。",
+      "capabilities": [
+        "publish",
+        "writing",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4019,6 +5178,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 里录音并保存原始音频，交给电脑端插件本地转写",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4035,6 +5197,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "自动排布笔记中的图片，连续图片合成等高行，单图按比例定宽并可让文字环绕，排版参数写在图片标题里",
+      "capabilities": [
+        "media",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4051,6 +5217,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一个显式的上下分栏公式编辑器：上方实时渲染、下方编辑 LaTeX 源码，中间选项栏控制字号 / 字体 /",
+      "capabilities": [
+        "ui",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4067,6 +5237,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "让文件列表像 Notion：目录即页面、拖拽排序、彩色图标、按属性切换视图",
+      "capabilities": [
+        "ui",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4083,6 +5257,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "像手机存储空间一样查看仓库占用，按类目统计内容、插件数据与回收站大小，可清理大文件、0 字节文件与空文件夹。",
+      "capabilities": [
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4099,6 +5276,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "修复实时预览中加粗、斜体紧邻中日韩标点时被显示成星号的问题",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4115,6 +5293,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中文字弹出格式工具栏：加粗、链接、callout、块转换与纯文本复制",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4131,6 +5310,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给 Bases 用的紧凑看板视图：彩色卡片与可折叠预览",
+      "capabilities": [
+        "knowledge",
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4147,6 +5330,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在库内阅读和批注 PDF，支持高亮、手写、形状和便签，批注可导出为 Markdown 笔记或写入 PDF。",
+      "capabilities": [
+        "publish",
+        "reading",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4163,6 +5351,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在原生 Canvas 上提供 Heptabase 风格的笔记卡、分区、思维导图、聚焦模式与画布内搜索。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4179,6 +5368,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给 Obsidian 的行间公式做自动编号，并支持 LaTeX 风格的 \\label / \\ref 交叉引用。",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4195,6 +5387,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "可折叠的 Markdown 表格，支持富文本单元格、分组与嵌套记录",
+      "capabilities": [
+        "editing",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4211,6 +5407,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "随手记录短笔记，按正文和日期查找。 Capture Markdown notes and find them by text and date.",
+      "capabilities": [
+        "writing",
+        "editing"
+      ],
       "updated": "最后更新 2026-12",
       "archived": false,
       "stale": false,
@@ -4227,6 +5427,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "局限于 ju xian yu → 局限于 jú xiàn yú",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4243,6 +5444,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给笔记里的文字或链接绑定库内图片，鼠标悬停即可预览，不占正文空间",
+      "capabilities": [
+        "writing",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4259,6 +5464,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把整个仓库（或只把自上次完整副本以来改动的那部分）打成一个 .lsave 文件，",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4275,6 +5481,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "张三 2024/1/5 14:30:25你好，文件收到了吗",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4291,6 +5498,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "无需手写 Mermaid 语法，按缩进逐行填写节点并实时预览渲染，自动生成标识符并规范全角标点",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4307,6 +5517,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "自带 API Key 在 Obsidian 里用 DeepSeek 对话，支持联网与深度搜索",
+      "capabilities": [
+        "ai",
+        "dev"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4323,6 +5537,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用行内标记区分自己写的、AI 写的与他人引用的文字，按模型着色并在状态栏统计各部分占比",
+      "capabilities": [
+        "ai",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4339,6 +5557,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在文件列表中把真实文件夹或单篇笔记挂载成虚拟子目录，文件不复制不移动，同一文件可出现在多处",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4355,6 +5574,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "以 OneNote 风格浏览文件夹，左栏显示子目录右栏显示直属笔记，可直接管理真实文件。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4371,6 +5591,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "阅读拉康研讨班法文原译文的助手，支持法中双语对照、逐段编辑、章节笔记与法语查词。",
+      "capabilities": [
+        "writing",
+        "reading",
+        "translation"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -4387,6 +5612,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在多台设备间加密同步所选笔记、附件与插件清单，支持仅拉取、仅推送或双向同步并能自动合并冲突。",
+      "capabilities": [
+        "sync",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4403,6 +5632,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 中创建和编辑思维导图。基于 Markdown 嵌套列表存储结构，提供可缩放、可拖拽的无限画布。",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4419,6 +5651,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在编辑器内比对两版稿件，行内标出增删与段落搬移，可恢复删除文字、暂存灵感，并调用 Codex 改写。",
+      "capabilities": [
+        "writing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4435,6 +5670,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把图片合成 PDF、加可搜索的 OCR 文字并编辑书签，默认本地处理",
+      "capabilities": [
+        "reading",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4451,6 +5690,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在阅读视图用浮动面板调节主题、字体、行距与页宽，并开启护眼滤色和阅读辅助。",
+      "capabilities": [
+        "reading",
+        "ui"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -4467,6 +5710,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 Markdown 笔记当思维导图编辑，图与正文共用同一文件、双向同步，可嵌入笔记",
+      "capabilities": [
+        "sync",
+        "writing",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4483,6 +5731,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "为 Obsidian Bases 提供日历与议程视图：把带日期属性的笔记集合显示在月历上，或按日期排成议程列表。",
+      "capabilities": [
+        "tasks",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4499,6 +5751,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "让手机版 Obsidian 的侧边栏像原生 App 一样跟手，笔记缩成圆角卡片推开",
+      "capabilities": [
+        "knowledge",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4515,6 +5771,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给 Notebook Navigator 列表加子文件夹下钻、目录缩进线与子文件夹分组",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4531,6 +5790,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 中记录日记并发布到 flomo、Telegram、Mastodon、Misskey 和 Notion，无需额外后端服务。",
+      "capabilities": [
+        "sync",
+        "publish"
+      ],
       "updated": "最后更新 2026-12",
       "archived": false,
       "stale": false,
@@ -4547,6 +5810,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给原生音视频播放器加后退前进与按住倍速，可自定义倍速菜单",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4563,6 +5829,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "扫描笔记库的九类健康问题如失效链接、未引用资源与重复文件，安全清理并顺带压缩图片。",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4579,6 +5848,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "将本地笔记库与 WebDAV 目录做内容比对，支持逐段合并冲突并确认后再提交同步。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4595,6 +5867,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "支持多种电子书格式的阅读与划线批注，一键生成可回跳原文的笔记。",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4611,6 +5886,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "按间隔重复把旧笔记重新推到你面前，像刷信息流一样",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4627,6 +5903,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "面向中文的全文搜索：分词、BM25 相关度排序与摘要预览",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4643,6 +5920,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "英语播客与 Newsletter 的精听精读台，做成 Obsidian 插件。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4659,6 +5937,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 里写、试玩与调试 ink 互动小说，可导出网页",
+      "capabilities": [
+        "publish",
+        "writing",
+        "dev"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4675,6 +5958,12 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把“得到大脑（Get笔记）”搬进本地库：三栏 Markdown 笔记面板，浏览、搜索、编辑、反链、大纲、标签全部离线可用；云端同步与录音卡导入是可选增强.",
+      "capabilities": [
+        "sync",
+        "knowledge",
+        "ui",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4691,6 +5980,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用 Anki 排程复习笔记里的 #card 与挖空，手机上的作答几秒内同步回电脑",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4707,6 +5999,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "借鉴 Logseq 与 Emacs 的大纲编辑：整块选中、跨块移动、跳到父块",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4723,6 +6018,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "编辑器角落藏着一列短横，悬停展开成大纲卡片",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4739,6 +6037,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把列表折叠状态写成 collapsed:: true 存进笔记，标记文字可配置",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4755,6 +6056,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "面向 Logseq 式日志的关键词任务：todos 块、优先级简写与自定义循环热键",
+      "capabilities": [
+        "tasks",
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4771,6 +6076,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把文件拖到新标签页，或拍照、录音，即可连同标题与标签一起生成笔记，原文件保持不变。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -4787,6 +6095,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在本机解析 Remotely Save 和 LiveSync 日志，匹配已知同步故障并给出证据与修复步骤。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4803,6 +6114,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把任意一篇笔记变成某个文件夹的目录页，可展开层级、拖动排序并就地新建文件。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4819,6 +6131,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "自动在中英文、中文与数字之间补空格，整理中文标点；支持粘贴时自动排版与整篇/选区/文件夹批量处理。",
+      "capabilities": [
+        "editing",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4835,6 +6151,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "全流程 AI 长篇小说创作系统，在 Obsidian 内完成构思、大纲、设定管理、正文生成与质量复盘。",
+      "capabilities": [
+        "writing",
+        "knowledge",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4851,6 +6172,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把笔记属性里的坐标、GeoJSON、CSV 与接口数据汇到一张地图上，支持多图层叠加、搜索筛选与地点聚合",
+      "capabilities": [
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4867,6 +6191,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 vault 里的 .html 文件渲染成笔记里的可交互组件，两种写法都行：",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4883,6 +6208,12 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把微信、QQ 等原始聊天记录粘进 chat 代码块，阅读视图里自动渲染成聊天气泡卡片。",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "ai",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4899,6 +6230,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在笔记里开会：本地录音、火山引擎实时语音识别、AI 阶段总结与会议笔记",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4915,6 +6249,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "像用 Word 一样编辑笔记，提供功能区工具栏和表格、公式、图表编辑器，文件仍保存为纯 Markdown。",
+      "capabilities": [
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4931,6 +6269,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一键为 Obsidian 加上仿 macOS 毛玻璃界面与窗口透明，并用四级配色区分笔记、标题与正文。",
+      "capabilities": [
+        "writing",
+        "ui"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -4947,6 +6289,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "笔记被固定时，在「更多选项」按钮上显示一把锁",
+      "capabilities": [
+        "automation"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -4963,6 +6308,12 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把速记、任务、项目看板、日历和写作统计收进一页仪表盘，另带全文搜索与 OneDrive 同步",
+      "capabilities": [
+        "sync",
+        "writing",
+        "tasks",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4979,6 +6330,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在右侧栏显示月历，有日记的日期带圆点，点击日期即可打开或按自定义路径格式新建日记。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4995,6 +6347,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "按自定义规则给标题分级编号，编号变化时同步更新笔记内标题链接",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5011,6 +6366,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "侧栏日历：展示笔记的创建与修改，带农历与每日笔记快捷入口",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -5027,6 +6385,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在库内手写批注 PDF、创建手写笔记本，批注单独保存并能导出带标注的 PDF 副本。",
+      "capabilities": [
+        "publish",
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5043,6 +6405,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 IMA 里别人分享的文章与文件存进 Obsidian，方便回看与 AI 分析",
+      "capabilities": [
+        "sync",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5059,6 +6425,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "侧边栏内与多家大模型对话，让 AI 直接读取、检索、新建与修改笔记，每次改动都有差异预览和撤销按钮。",
+      "capabilities": [
+        "knowledge",
+        "ai",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5075,6 +6446,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在笔记中直接查看三维模型，可浏览同目录模型并播放动画与骨架。",
+      "capabilities": [
+        "media",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5091,6 +6466,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在同一仓库中管理多个独立知识库，各自带目录、模板、检验规则和 Git 历史。",
+      "capabilities": [
+        "knowledge",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5107,6 +6486,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "划词即查多语种词典，支持梵藏蒙等十七套转写方案，查词结果可导出为笔记",
+      "capabilities": [
+        "publish"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -5123,6 +6505,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "从库内的本地文件夹或 zip 安装插件，安装前有确认卡片",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -5139,6 +6524,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "通过百度网盘增量同步笔记和附件，保留冲突版本并记录待同步改动.",
+      "capabilities": [
+        "sync",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5155,6 +6544,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "手机优先的 DeepSeek 助手，语音或拍照即可联网检索、读链接并自动写成笔记。",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5171,6 +6563,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "三维笔记关系图，笔记化作星体绕黑洞运转，带仪表盘与辉光特效，界面支持简体中文。",
+      "capabilities": [
+        "knowledge",
+        "ui"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -5187,6 +6583,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "AI 提议标题、标签、文件夹与更整洁的正文，你确认后才应用",
+      "capabilities": [
+        "writing",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5203,6 +6603,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "浏览笔记的 Git 历史、比较任意两版，可只恢复某一段",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5219,6 +6620,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "一次在多个词典里查词，并把结果存成学习笔记",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5235,6 +6637,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "为 TaskNotes 任务的截止日期做倒计时，给出剩余步骤数、所需节奏、应开始日期以及正在等待的对象",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5251,6 +6656,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把视频变成可搜索的笔记，配浏览器扩展与自建 n8n 工作流",
+      "capabilities": [
+        "media",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5267,6 +6676,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给笔记、文件夹和 Make.md 空间贴上自定义 SVG 图标，可批量分配",
+      "capabilities": [
+        "ui",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5283,6 +6696,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "找出重复与未被引用的图片，查看引用关系，回收时可恢复",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5299,6 +6715,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中文字弹出轻量浮动工具栏，可调颜色、高亮与内链",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -5315,6 +6734,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在笔记库里写微博式短想法，每条最多 140 字并按时间线排列。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5331,6 +6751,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "限定笔记范围后合并标签、重命名字段、批量加属性并规范化日期，零代码",
+      "capabilities": [
+        "data",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5347,6 +6771,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给 Markdown 块加拖拽手柄，像 Notion 一样重排段落与列表",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -5363,6 +6790,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把文件夹、标签或双链合集变成连续滚动的资料卡片流，可直接拖拽引用",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5379,6 +6809,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "为 PDF、Office 与 Markdown 阅读视图提供自由高亮和批注卡片，批注以可移动便签贴近原文展开。",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5395,6 +6830,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "导出可分享的 Markdown，图片托管到 PicList，本地笔记不受影响",
+      "capabilities": [
+        "publish",
+        "media",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5411,6 +6851,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用下拉选择代替手动输入来编辑笔记属性，字段随笔记类型变化并标出违规值",
+      "capabilities": [
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5427,6 +6870,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "为述无空语构造记号 EpXsC 的代码块注册 Prism 语法；词表自动读自《述无空语词典》。",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5443,6 +6889,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 Obsidian 首页变成知识库卡片墙，以真实文件夹分组，点击进入知识库的树状目录；支持拖拽排序、置顶与隐藏文件。",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5459,6 +6908,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "接入自有大模型，集侧边栏对话、仓库级 Agent、Diff 预览编辑、行内补全与本地语义检索。",
+      "capabilities": [
+        "knowledge",
+        "ai",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5475,6 +6929,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "给围栏代码块加上语言自动补全、复制按钮、行号、折叠与智能选区，编辑体验接近 Typora。",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5491,6 +6948,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "跨库同步配置：插件、主题、CSS 片段、快捷键与设置一次配置多库生效",
+      "capabilities": [
+        "sync",
+        "ui",
+        "editing"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -5507,6 +6969,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本地优先的任务与目标规划插件，把长期目标拆成年度、季度、月度、周计划，再把周目标转为今日任务",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5523,6 +6988,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中任意笔记中的文字，一次操作即可复制并追加到预设的目标笔记中，原笔记内容保持不变",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5539,6 +7005,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把笔记发布为 WordPress 文章：分类标签、特色图、定时发布、多站点同步",
+      "capabilities": [
+        "sync",
+        "publish",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5555,6 +7026,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "统一的 Obsidian 主页与本地优先工作台，可选接入在线日历和邮箱",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5571,6 +7045,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把库直接当 Git 工作区与 GitHub 仓库同步：定时提交、拉取、三方合并，冲突时保留副本",
+      "capabilities": [
+        "sync",
+        "automation"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -5587,6 +7065,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本插件通过删除不再在 Markdown 笔记中引用的图片，帮助您保持 vault 的整洁。",
+      "capabilities": [
+        "media",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5603,6 +7085,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "以时间线为中心的任务与项目管理：日历、里程碑、人员负荷与消息中心",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5619,6 +7104,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "自定义大模型接口地址与密钥，在笔记里完成续写、总结、翻译、润色和光标停留自动续写。",
+      "capabilities": [
+        "ai",
+        "translation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5635,6 +7124,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "侧边栏调用千问办公、Qoder、Claude Code、Codex、豆包等 Agent 操作笔记库，操作前分级确认。",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5651,6 +7143,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "基于 WebDAV 的块级差分同步，只传输变化的数据块，改名零成本，冲突双方内容都保留。",
+      "capabilities": [
+        "sync",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5667,6 +7163,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "中文说明见下方 中文说明。",
+      "capabilities": [],
       "updated": "最后更新 2026-12",
       "archived": false,
       "stale": false,
@@ -5683,6 +7180,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "拖动调整已有 PDF++ 矩形选区，并同步更新 Markdown 链接与 Excalidraw 图片裁切。",
+      "capabilities": [
+        "sync",
+        "media",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5699,6 +7201,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。",
+      "capabilities": [
+        "ui",
+        "translation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5715,6 +7221,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "从日记里随机回顾或按「往年今日」翻旧文，并把今天的感想追加到当日笔记",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5731,6 +7238,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "按目标应用复制笔记：为文档、Notion、Slack 等生成合适格式，本地转换不改原文",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5747,6 +7255,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "自动记录笔记和 PDF 的阅读时长与打开次数，并用趋势图、热力图和库内排行展示你的学习投入。",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5763,6 +7274,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中文本，一键剔除指定字符或正则匹配的内容",
+      "capabilities": [],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -5779,6 +7291,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "纸感风格的日期时间选择器，给笔记属性选日期",
+      "capabilities": [
+        "tasks",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -5795,6 +7311,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "直接编辑库外的 Markdown 笔记，图片自动存到库外附件目录，并支持库内与库外笔记的一键搬运。",
+      "capabilities": [
+        "media",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5811,6 +7331,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 里绘制电路图的插件。电路存成 .icproj 文件，可以在笔记里用嵌入引用：",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5827,6 +7348,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "通过本地 lark-cli 把笔记、文件夹与 PDF 发布到飞书文档并保持同步",
+      "capabilities": [
+        "sync",
+        "publish"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5843,6 +7368,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把选中的笔记连同图片发布到 GitHub 仓库，供 Postly 生成博客，也可更新或撤下文章。",
+      "capabilities": [
+        "publish",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5859,6 +7388,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "快速记录面板把每条备忘存成独立 Markdown 文件，可搜索、贴标签与加附件",
+      "capabilities": [
+        "media",
+        "ui",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5875,6 +7409,14 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "统一阅读样式、富文本粘贴、图片对齐、表格列宽与双窗滚动同步",
+      "capabilities": [
+        "sync",
+        "reading",
+        "media",
+        "ai",
+        "ui",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -5891,6 +7433,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5907,6 +7452,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 里读写 Quarto 文档，图表、公式、交叉引用与引文都能补全，并可离线排版。",
+      "capabilities": [
+        "editing",
+        "data"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -5923,6 +7472,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在库内检索、阅读与投影多版本中文圣经，含注解串珠与多版本对照",
+      "capabilities": [
+        "knowledge",
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5939,6 +7492,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "诗歌浏览、搜索与播放：按编号或关键词实时查找，预览 PDF、播放 MP3，收藏成播放列表",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5955,6 +7509,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在Obsidian中阅读md格式的书报：书库在左栏，支持全库检索；阅读器在标签页，支持全文检索、记住阅读进度和历史，纲目在滑轨上以圆点定位等。",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5971,6 +7530,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "与自建 Tabularium 服务器端到端加密同步，路径混淆，口令只存本机",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -5987,6 +7549,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 内直接手写批注 PDF，支持压感、图层、布尔橡皮与撤销重做，原文件不被改动。",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6003,6 +7566,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本项目是一个 Obsidian 插件，能够增强原生的 code block，把它变成了 code tabs！",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6019,6 +7583,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "四层任务工作台：白板放当前任务，工作台、任务池与长期对象分层流转，数据存 Markdown",
+      "capabilities": [
+        "tasks",
+        "editing",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6035,6 +7604,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本地优先的交易日志：CSV 导入、盈亏看板、日历热力图与资金曲线",
+      "capabilities": [
+        "tasks",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6051,6 +7624,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "自建存储的附件管理：剪贴板自动上传、SHA-256 去重与零断链批量迁移",
+      "capabilities": [
+        "media",
+        "automation"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -6067,6 +7644,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 里打开、编辑和新建 Univer 表格与关系型数据库",
+      "capabilities": [
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6083,6 +7663,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 PDF、Word 等文档嵌入压成可点的文件卡片，保留原生语法，点击即打开原文件",
+      "capabilities": [
+        "knowledge",
+        "media"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6099,6 +7683,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "将外部 Markdown 文件导入笔记库，按其原始文件夹解析相对路径，把本地图片一并复制到附件目录",
+      "capabilities": [
+        "media",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6115,6 +7703,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "增强标签管理：控制新标签打开位置、可搜索的标签导航与相对定位",
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6131,6 +7722,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把飞书知识库的多层目录与单篇分享文档拉取到本地，支持多库管理与只读保护",
+      "capabilities": [
+        "sync",
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6147,6 +7742,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "AI 导图与主题笔记深度绑定：层级即思路路径，每个主题对应一篇独立笔记",
+      "capabilities": [
+        "ai",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6163,6 +7762,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 阅读视图与实时预览中渲染 Mermaid 与 PlantUML 图，双击标签即可改源文。",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -6179,6 +7781,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用嵌套圆展示文件夹、笔记与标题的层级关系，连线呈现笔记间链接，支持缩放预览、拖拽调整布局并在设备间同步布局。",
+      "capabilities": [
+        "sync",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6195,6 +7801,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "直接读取 EndNote 本地文献库，输入方括号加 @ 可自动补全插入引用，按样式实时渲染并导出文献",
+      "capabilities": [
+        "publish",
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6211,6 +7821,12 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "定时向 Claudian 的指定对话框发送任务：把请求排到 DeepSeek 低谷时段（北京时间 00:30-08:30）自动发出，节省 API 成本。",
+      "capabilities": [
+        "tasks",
+        "ai",
+        "dev",
+        "automation"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -6227,6 +7843,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本地优先：把笔记与文件共享给 AI agent，并私密记录哪些知识被复用",
+      "capabilities": [
+        "knowledge",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6243,6 +7863,12 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 Markdown 笔记转成幕布式思维导图，标题列表自动成树，正文表格图片不截断，调层级不改原文。",
+      "capabilities": [
+        "writing",
+        "media",
+        "editing",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6259,6 +7885,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在可信局域网内加密同步多台设备的笔记库，无需云服务器或账号。",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6275,6 +7904,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "离线渲染 ChatGPT 导出的交互图表，把含 DIL 标签的 Markdown 转成可操作的伴生笔记",
+      "capabilities": [
+        "publish",
+        "editing",
+        "data"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6291,6 +7925,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "Claude Style 主题的配套插件：补齐文件卡片、按钮与列表等需代码实现的细节",
+      "capabilities": [
+        "knowledge",
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6307,6 +7945,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "写 C/C++ 笔记时，防止尖括号、方括号、星号等被 Markdown 误当语法",
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6323,6 +7964,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "AI 知识管理与写作助手，支持在 Obsidian 内对话检索库内笔记并辅助整理内容。",
+      "capabilities": [
+        "writing",
+        "knowledge",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6339,6 +7985,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "通过系统 git 把整库强制或增量同步到 GitHub 远端，大文件跳过并记日志",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6355,6 +8004,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把支付宝、微信和银行流水导入 Obsidian，自动查重归类，并用 AI 复核与解答。",
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6371,6 +8023,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本地知识脉冲：贡献分、年度热力图、知识地层、月相日历、年度画像、知识复盘、笔记地图、笔记洞察、分享卡。全部本地计算，无授权校验.",
+      "capabilities": [
+        "knowledge",
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6387,6 +8043,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "围绕课表安排一周：任务、习惯、月历与艾森豪威尔矩阵",
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6403,6 +8062,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "与库对话、行内 AI 补全，并把笔记编译成可搜索的知识库",
+      "capabilities": [
+        "knowledge",
+        "ai"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6419,6 +8082,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把本机里的动漫视频和字幕，变成可以拆开、查词、练习、复习的日语学习素材。",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6435,6 +8101,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把 Typora 的编辑快捷键搬到 Obsidian，支持标题快捷键再按一次退回正文以及标题升降级。",
+      "capabilities": [
+        "writing",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6451,6 +8121,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "Writeathon 风格卡片盒：快速捕获、双链子卡、瀑布流与全局搜索",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6467,6 +8140,13 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在侧边栏集成 OpenCode 与库内笔记对话、检索及改写选区，付费版另含定时任务与邮件通知。",
+      "capabilities": [
+        "knowledge",
+        "tasks",
+        "ai",
+        "ui",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6483,6 +8163,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "用透镜与三维星图查看笔记的来源和链接，可让伴读猫猫讨论选段并写回",
+      "capabilities": [],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6499,6 +8180,11 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "面向长篇小说写作的工作流插件，整合卷章管理、设定资料库、文字标记、查找替换与字数统计。",
+      "capabilities": [
+        "writing",
+        "data",
+        "automation"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6515,6 +8201,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把网页剪藏的图片存进自己的 Cloudflare R2，避免图床失效",
+      "capabilities": [
+        "media"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6531,6 +8220,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把每日笔记呈现成卡片，支持照片月历、心情记录与快速记录。",
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6547,6 +8239,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "基于播放列表的笔记导航插件：创建播放列表、按顺序浏览笔记、管理阅读流程。",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -6563,6 +8258,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "按真机尺寸在库里画 App 界面草稿，每屏存成 JSON 交给 coding agent 改",
+      "capabilities": [
+        "ui",
+        "data"
+      ],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -6579,6 +8278,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "倒数日与纪念日管理，支持公历与农历",
+      "capabilities": [],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
@@ -6595,6 +8295,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "借多种云存储在不同设备间同步笔记",
+      "capabilities": [
+        "sync"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6611,6 +8314,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把当前笔记译成指定语言并另存为新文件——原文一个字都不改。",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6627,6 +8333,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 里调本机 DocWen：导出 Word、转换表格、校对只报不改、标题编号",
+      "capabilities": [
+        "publish",
+        "data"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6643,6 +8353,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "本地优先的看板首页，安排待办与项目、习惯打卡、写日记和整理阅读摘录与财务记录。",
+      "capabilities": [
+        "tasks",
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -6659,6 +8373,7 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在画布上手绘家谱：一行一代，不必为每个人建笔记",
+      "capabilities": [],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6675,6 +8390,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 里编辑与阅读 Org-mode 文件，带实时预览与阅读视图",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-10",
       "archived": false,
       "stale": false,
@@ -6691,6 +8409,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在 Obsidian 中写文字、逐页绘写、展开无边画布，也能批注 PDF，用独立草稿纸演算和摘录。",
+      "capabilities": [
+        "reading"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,

@@ -32,6 +32,10 @@
 
 - 🀄本项目旨在持续汇集 GitHub 上的 [Obsidian](https://obsidian.md/) **原生中文插件**和**自带中文翻译**的活跃插件，为中文用户提供一个发现、安装和参与贡献的中文资源索引。
 
+> **只想让 Agent 帮你挑插件？** 把下面这段复制给它：
+>
+> 「用 PKM-er/awesome-obsidian-zh 的插件索引（`plugins.json`，约 400 条中文精选）帮我选 Obsidian 插件。先问我两个问题：① 你要解决的具体场景是什么；② 更看重中文界面、上手快、稳定省心还是功能最全。然后只给 3 个候选（1 主推 + 2 替代），每条说明中文支持情况、安装方式和一句为什么适合我；没有合适的就直说，不要硬凑。」
+
 ## 新手入门
 
 第一次用 Obsidian 或第一次装社区插件？按下面三步即可：
@@ -302,9 +306,9 @@
 
 列表除了给人看，也给 Agent 用。下面三份机器可读入口都由 `.github/scripts/check_plugins.py --export` 从 README / OBSERVE / 新鲜度缓存生成，随每轮扫描自动更新：
 
-- **[`plugins.json`](plugins.json)** —— 收录的全部插件（主表 + 观察区）：`name`/`repo`/`author`/`category`/`tier`/`description`/`updated`/`archived`/`stars`/`zh`（中文支持分级：`ui` > `docs` > `listed`）/`zh_evidence`/`in_registry`/`plugin_id`。
-- **[`llms.txt`](llms.txt)** —— 给 LLM 的场景化使用说明：什么任务查哪里、怎么排序、怎么回答。
-- **[`skills/awesome-obsidian-plugins/`](skills/awesome-obsidian-plugins/SKILL.md)** —— 一个 Agent Skill：`SKILL.md` + 分类/中文核验/安装/贡献四份参考 + 纯标准库检索脚本 `scripts/find.py`。
+- **[`plugins.json`](plugins.json)** —— 收录的全部插件（主表 + 观察区）：`name`/`repo`/`author`/`category`/`tier`/`description`/`capabilities`（能力标签，如「同步备份」「写作辅助」）/`updated`/`archived`/`stars`/`zh`（中文支持分级：`ui` > `docs` > `listed`）/`zh_evidence`/`in_registry`/`plugin_id`。
+- **[`llms.txt`](llms.txt)** —— 给 LLM 的场景化使用说明：先问两个问题、再给 3 条、怎么排序、怎么回答。
+- **[`skills/awesome-obsidian-plugins/`](skills/awesome-obsidian-plugins/SKILL.md)** —— 一个 Agent Skill：`SKILL.md` + 分类/中文核验/安装/贡献四份参考 + 纯标准库脚本 `scripts/recommend.py`（先问后推）与 `scripts/find.py`（关键词检索）。
 
 30 秒上手：
 
@@ -312,8 +316,11 @@
 curl -s https://raw.githubusercontent.com/PKM-er/awesome-obsidian-zh/main/plugins.json \
   | jq '[.plugins[] | select(.zh=="ui")] | length'
 
-python skills/awesome-obsidian-plugins/scripts/find.py 看板
+python skills/awesome-obsidian-plugins/scripts/recommend.py --ask
+python skills/awesome-obsidian-plugins/scripts/recommend.py --need "手机上同步笔记" --prefer zh
 ```
+
+它的推荐是「先问两个问题，再给 3 条」：① 你要解决的具体场景；② 更看重中文界面、上手快、稳定省心还是功能最全。答完才给候选，而不是甩一张长表。
 
 它有两点明确的边界：
 
