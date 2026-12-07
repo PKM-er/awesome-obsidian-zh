@@ -28,7 +28,7 @@
     "Claudian Plus": "以 Codex 为主的多智能体工作台，把编码代理接进库里的笔记与会话",
     "Calendar Panel": "日记与周记的日历面板，用日历视图浏览和跳转每日笔记",
     "Qiaomu Audio": "把笔记导出成音频或带字幕视频，支持朗读与听写，可选系统、本地或云端语音",
-    "Codian": "多provider的 AI 代理工作台：把本地编码代理接进库、会话、技能与工具",
+    "Codian": "多 Provider 的 AI 代理工作台：把本地编码代理接进库、会话、技能与工具",
     "YOLO": "Agent 式 AI 助手：对话、写作、白板、学习，支持 RAG、MCP、Skills 与工具调用",
     "HiLighter": "把高亮变成可管理的笔记卡片：多色标注、AI 分析、思维导图与 FSRS 复习",
     "claudian": "把 Claude Code／Codex 嵌进 Obsidian，当 AI 协作者做代码与写作辅助",
@@ -471,7 +471,11 @@
     "gogoga Image": "Markdown 图片排版与整理工具：支持对齐、环绕、缩放编辑与批量清理。",
     "Koalablog": "在 Obsidian 中直接浏览、编辑并保存你自己的 Koalablog 站点文章。",
     "S3 Bridge": "通过 S3 兼容对象存储同步 Obsidian 笔记、附件及其他插件配置。",
-    "LexDays": "将每日笔记变成纸感手账计划器，支持今日、周视图、事件与习惯打卡，自带中文界面。"
+    "LexDays": "将每日笔记变成纸感手账计划器，支持今日、周视图、事件与习惯打卡，自带中文界面。",
+    "Flomo ZIP Import": "纯本地离线导入 flomo 导出的 ZIP 压缩包，批量转为 Obsidian Markdown 笔记",
+    "MindCanvas": "在 Obsidian 中创建和编辑脑图与思维地图，支持节点展开与结构化梳理",
+    "China BRAT": "粘贴插件仓库地址即可安装社区插件，面向国内网络环境提供镜像示例地址",
+    "LUMI Sync": "跨平台知识入库工具：将微信、飞书、网页的文章、聊天与音视频经 AI 整理后沉淀到笔记库"
   },
   "sections": {
     "obsidian-i18n": "效率与系统",
@@ -495,6 +499,19 @@
     "Desk Lamp": "编辑与格式化",
     "Collate": "编辑与格式化",
     "Skill Switchboard": "AI 辅助",
-    "Content Library Dashboard": "效率与系统"
+    "Content Library Dashboard": "效率与系统",
+    "Advanced Mindmap": "思维导图与阅读",
+    "MarkMind": "思维导图与阅读",
+    "Mind Elixir Mindmap": "思维导图与阅读",
+    "MindMap Studio": "思维导图与阅读",
+    "Canvas Mind Map": "思维导图与阅读",
+    "Foxycape PDF": "思维导图与阅读",
+    "Easy Text Highlighter": "思维导图与阅读",
+    "Claudian Plus": "AI 辅助",
+    "Cobrain": "AI 辅助",
+    "Cozy Read Aloud": "多媒体与附件",
+    "Penbook Notes": "多媒体与附件",
+    "Best Mermaid": "编辑与格式化",
+    "Rich Search": "链接与知识管理"
   }
 }

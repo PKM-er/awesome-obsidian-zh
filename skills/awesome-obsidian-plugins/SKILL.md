@@ -30,8 +30,11 @@ with the fields described under [Data](#data).
 
 ## Workflow
 
-0. **Ask first, recommend second.** Unless the user already said both the
-   scenario and the trade-off they care about, ask two questions and stop:
+0. **Use memory first; ask only on cold start.** If conversation context,
+   long-term memory, or vault context already shows the user's workflow,
+   preferences, or installed plugins, state your inference in one sentence and
+   jump straight to recommending (avoid suggesting plugins they already have).
+   Only when key context is missing, ask 1–2 short questions and stop:
 
    1. 你要解决的具体场景是什么？（例如「手机上也想看笔记」「把公众号文章存进来」）
    2. 你更看重哪一点？中文界面 / 上手快 / 稳定省心 / 功能最全

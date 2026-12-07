@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:37:14+00:00",
+  "generated_at": "2026-12-07T08:01:43+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
@@ -35,23 +35,23 @@
   },
   "capability_counts": {
     "sync": 55,
-    "publish": 41,
+    "publish": 42,
     "writing": 32,
     "knowledge": 67,
     "tasks": 52,
     "reading": 55,
-    "media": 58,
+    "media": 59,
     "ai": 65,
     "ui": 127,
-    "editing": 95,
+    "editing": 96,
     "canvas": 39,
     "search": 42,
     "chinese": 12,
     "learning": 19,
-    "data": 58,
+    "data": 57,
     "translation": 8,
     "dev": 15,
-    "automation": 27
+    "automation": 28
   },
   "capability_keywords": {
     "sync": {
@@ -843,26 +843,6 @@
       "plugin_id": "homepulse"
     },
     {
-      "name": "Advanced Mindmap",
-      "repo": "junhuihuang/obsidian-advanced-mindmap",
-      "author": "junhuihuang",
-      "category": "编辑与格式化",
-      "tier": "listed",
-      "description": "把 Markdown 笔记渲染成可编辑的思维导图，增删改节点直接写回原笔记",
-      "capabilities": [
-        "editing",
-        "canvas"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "advanced-mindmap"
-    },
-    {
       "name": "Zone Scroll Zoom",
       "repo": "kqint/obsidian-zone-scroll-zoom",
       "author": "kqint",
@@ -901,26 +881,6 @@
       "zh_evidence": "README 中文",
       "in_registry": false,
       "plugin_id": ""
-    },
-    {
-      "name": "MarkMind",
-      "repo": "MarkMindCkm/obsidian-markmind",
-      "author": "MarkMindCkm",
-      "category": "编辑与格式化",
-      "tier": "listed",
-      "description": "在 Obsidian 中创建和编辑思维导图，并支持 PDF 标注。",
-      "capabilities": [
-        "reading",
-        "canvas"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1074,
-      "zh": "listed",
-      "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "obsidian-markmind"
     },
     {
       "name": "Keyword Decorator",
@@ -1060,24 +1020,25 @@
       "plugin_id": "editing-toolbar"
     },
     {
-      "name": "Mind Elixir Mindmap",
-      "repo": "SSShooter/obsidian-mindmap",
-      "author": "SSShooter",
+      "name": "Best Mermaid",
+      "repo": "play2003/best-mermaid",
+      "author": "play2003",
       "category": "编辑与格式化",
       "tier": "listed",
-      "description": "为 Obsidian 提供 Markdown 转思维导图 + 内嵌思维导图功能。",
+      "description": "接管阅读视图的 Mermaid 渲染：跟随主题、风格包、缩放平移与导出 PNG",
       "capabilities": [
-        "editing",
-        "canvas"
+        "publish",
+        "reading",
+        "ui"
       ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
-      "stars": 55,
+      "stars": 0,
       "zh": "docs",
-      "zh_evidence": "README_zh.md",
+      "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "mindelixir-mindmap"
+      "plugin_id": "best-mermaid"
     },
     {
       "name": "Formula Library",
@@ -1102,29 +1063,6 @@
       "plugin_id": "formula-library"
     },
     {
-      "name": "MindMap Studio",
-      "repo": "WinterMosquito/Obsidian-Mindmap-Studio",
-      "author": "WinterMosquito",
-      "category": "编辑与格式化",
-      "tier": "listed",
-      "description": "在 Obsidian 里创建和编辑专业思维导图：六种布局、节点搜索、拖拽排序，支持内部链接、附件导入和图片导出",
-      "capabilities": [
-        "publish",
-        "media",
-        "ui",
-        "canvas",
-        "search"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 7,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "mindmap-studio"
-    },
-    {
       "name": "Easy Typing",
       "repo": "Yaozhuwa/easy-typing-obsidian",
       "author": "Yaozhuwa",
@@ -1143,27 +1081,6 @@
       "zh_evidence": "src/lang/locale/zh-CN.ts",
       "in_registry": false,
       "plugin_id": ""
-    },
-    {
-      "name": "Canvas Mind Map",
-      "repo": "Zenolzx/Canvas-Mind-Map",
-      "author": "Zenolzx",
-      "category": "编辑与格式化",
-      "tier": "listed",
-      "description": "从 Markdown 生成可折叠的 Canvas 思维导图，内置七种布局",
-      "capabilities": [
-        "ui",
-        "editing",
-        "canvas"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "canvas-mind-map"
     },
     {
       "name": "Zhongwen Block",
@@ -1482,6 +1399,26 @@
       "plugin_id": "thought-navigator"
     },
     {
+      "name": "Rich Search",
+      "repo": "SdKay/obsidian-rich-search",
+      "author": "SdKay",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "跨文件搜索：全词与正则，可限定目录与文件类型，也能搜 PDF、Excel 等格式",
+      "capabilities": [
+        "knowledge",
+        "search"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh.ts",
+      "in_registry": true,
+      "plugin_id": "rich-search"
+    },
+    {
       "name": "iJipu",
       "repo": "snailhome/obsidian-ijipu",
       "author": "snailhome",
@@ -1516,25 +1453,6 @@
       "zh_evidence": "README_zh.md",
       "in_registry": true,
       "plugin_id": "update-relative-links"
-    },
-    {
-      "name": "Claudian Plus",
-      "repo": "wuyifan-code/Claudian-plus",
-      "author": "wuyifan-code",
-      "category": "链接与知识管理",
-      "tier": "listed",
-      "description": "以 Codex 为主的多智能体工作台，把编码代理接进库里的笔记与会话",
-      "capabilities": [
-        "ai"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 22,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/locales/zh-CN.json",
-      "in_registry": true,
-      "plugin_id": "claudian-plus"
     },
     {
       "name": "Easy Bookkeeping",
@@ -1817,6 +1735,29 @@
       "plugin_id": "qiaomu-audio"
     },
     {
+      "name": "Cozy Read Aloud",
+      "repo": "laginae/note-reader-cosyvoice",
+      "author": "laginae",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "朗读笔记、文本 PDF、本地 HTML 与网页，支持高亮、大纲导航与音频导出",
+      "capabilities": [
+        "publish",
+        "knowledge",
+        "reading",
+        "media",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "note-reader-cosyvoice"
+    },
+    {
       "name": "Attachmenter",
       "repo": "NatLee/obsidian-attachmenter",
       "author": "NatLee",
@@ -1835,26 +1776,6 @@
       "zh_evidence": "src/i18n/locales/zh-Hans.ts",
       "in_registry": true,
       "plugin_id": "attachmenter"
-    },
-    {
-      "name": "Rich Search",
-      "repo": "SdKay/obsidian-rich-search",
-      "author": "SdKay",
-      "category": "多媒体与附件",
-      "tier": "listed",
-      "description": "跨文件搜索：全词与正则，可限定目录与文件类型，也能搜 PDF、Excel 等格式",
-      "capabilities": [
-        "knowledge",
-        "search"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh.ts",
-      "in_registry": true,
-      "plugin_id": "rich-search"
     },
     {
       "name": "Image Toolkit",
@@ -1896,6 +1817,26 @@
       "plugin_id": "pickme"
     },
     {
+      "name": "Penbook Notes",
+      "repo": "wangcccccct/penbook",
+      "author": "wangcccccct",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "本地手写笔记本、S Pen 压感书写、PDF 批注、页面管理与导入导出。",
+      "capabilities": [
+        "publish",
+        "canvas"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 9,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "penbook"
+    },
+    {
       "name": "Emo Uploader",
       "repo": "yaleiyale/obsidian-emo-uploader",
       "author": "yaleiyale",
@@ -1920,7 +1861,7 @@
       "author": "BCS1037",
       "category": "AI 辅助",
       "tier": "listed",
-      "description": "多provider的 AI 代理工作台：把本地编码代理接进库、会话、技能与工具",
+      "description": "多 Provider 的 AI 代理工作台：把本地编码代理接进库、会话、技能与工具",
       "capabilities": [
         "ai"
       ],
@@ -2139,6 +2080,26 @@
       "plugin_id": "better-canvas"
     },
     {
+      "name": "Cobrain",
+      "repo": "originem0/obsidian-cobrain",
+      "author": "originem0",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "文本副脑：以选中的笔记为对话材料，可讨论指定段落，材料、历史与草稿分别存档",
+      "capabilities": [
+        "writing",
+        "ai"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "cobrain"
+    },
+    {
       "name": "Skill Switchboard",
       "repo": "ouatis/obsidian-skill-switchboard",
       "author": "ouatis",
@@ -2258,6 +2219,25 @@
       "zh_evidence": "README_CN.md",
       "in_registry": true,
       "plugin_id": "vault-coach"
+    },
+    {
+      "name": "Claudian Plus",
+      "repo": "wuyifan-code/Claudian-plus",
+      "author": "wuyifan-code",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "以 Codex 为主的多智能体工作台，把编码代理接进库里的笔记与会话",
+      "capabilities": [
+        "ai"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 22,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/locales/zh-CN.json",
+      "in_registry": true,
+      "plugin_id": "claudian-plus"
     },
     {
       "name": "AI Vault Assistant",
@@ -2487,33 +2467,17 @@
       "plugin_id": "synology-quicksync"
     },
     {
-      "name": "Foxycape PDF",
-      "repo": "foxycape/obsidian-pdf",
-      "author": "foxycape",
-      "category": "数据同步与集成",
-      "tier": "listed",
-      "description": "内嵌 PDF 阅读器，高亮、引文与深链都能回到原文",
-      "capabilities": [
-        "reading"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 5,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/locales/zh-TW.json",
-      "in_registry": true,
-      "plugin_id": "foxycape-pdf"
-    },
-    {
       "name": "Flomo ZIP Import",
       "repo": "iBlinkQ/Flomo2Obsidian",
       "author": "iBlinkQ",
       "category": "数据同步与集成",
       "tier": "listed",
-      "description": "🔒 100% 本地离线解析 · 数据不离开你的设备",
+      "description": "纯本地离线导入 flomo 导出的 ZIP 压缩包，批量转为 Obsidian Markdown 笔记",
       "capabilities": [
-        "data"
+        "publish",
+        "media",
+        "editing",
+        "automation"
       ],
       "updated": "2026-11",
       "archived": false,
@@ -2564,29 +2528,6 @@
       "plugin_id": "citekey-import-bridge"
     },
     {
-      "name": "Cozy Read Aloud",
-      "repo": "laginae/note-reader-cosyvoice",
-      "author": "laginae",
-      "category": "数据同步与集成",
-      "tier": "listed",
-      "description": "朗读笔记、文本 PDF、本地 HTML 与网页，支持高亮、大纲导航与音频导出",
-      "capabilities": [
-        "publish",
-        "knowledge",
-        "reading",
-        "media",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "note-reader-cosyvoice"
-    },
-    {
       "name": "Dedao KB Sync",
       "repo": "leschamy4-del/obsidian-dedao-kb-sync",
       "author": "leschamy4-del",
@@ -2612,7 +2553,7 @@
       "author": "lufei150426",
       "category": "数据同步与集成",
       "tier": "listed",
-      "description": "LUMI 是跨平台知识资产统一入库工具，将微信、飞书、网页等渠道的文章、聊天、音视频和文本等数字资产，经 AI 整理后自动沉淀到vault仓库。",
+      "description": "跨平台知识入库工具：将微信、飞书、网页的文章、聊天与音视频经 AI 整理后沉淀到笔记库",
       "capabilities": [
         "sync",
         "knowledge",
@@ -2770,27 +2711,6 @@
       "plugin_id": "zisuzi-weread-mp"
     },
     {
-      "name": "Best Mermaid",
-      "repo": "play2003/best-mermaid",
-      "author": "play2003",
-      "category": "数据同步与集成",
-      "tier": "listed",
-      "description": "接管阅读视图的 Mermaid 渲染：跟随主题、风格包、缩放平移与导出 PNG",
-      "capabilities": [
-        "publish",
-        "reading",
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "best-mermaid"
-    },
-    {
       "name": "360AI Cloud Sync",
       "repo": "Qihoo360/obsidian-yunpan-sync",
       "author": "Qihoo360",
@@ -2870,26 +2790,6 @@
       "plugin_id": "sun-daoru"
     },
     {
-      "name": "Easy Text Highlighter",
-      "repo": "tiffanyiong/easy-text-highlighter",
-      "author": "tiffanyiong",
-      "category": "数据同步与集成",
-      "tier": "listed",
-      "description": "高亮、下划线并归类选中文字，可按颜色或样式筛选后复制或导出",
-      "capabilities": [
-        "publish",
-        "reading"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-TW.md",
-      "in_registry": true,
-      "plugin_id": "easy-text-highlighter"
-    },
-    {
       "name": "LiveSync",
       "repo": "vrtmrz/obsidian-livesync",
       "author": "vrtmrz",
@@ -2907,26 +2807,6 @@
       "zh_evidence": "README_cn.md",
       "in_registry": true,
       "plugin_id": "obsidian-livesync"
-    },
-    {
-      "name": "Penbook Notes",
-      "repo": "wangcccccct/penbook",
-      "author": "wangcccccct",
-      "category": "数据同步与集成",
-      "tier": "listed",
-      "description": "本地手写笔记本、S Pen 压感书写、PDF 批注、页面管理与导入导出。",
-      "capabilities": [
-        "publish",
-        "canvas"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 9,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "penbook"
     },
     {
       "name": "Douban",
@@ -3113,7 +2993,7 @@
       "author": "notesynchelper",
       "category": "效率与系统",
       "tier": "listed",
-      "description": "粘贴一个插件文件地址即可安装，内置三个示例地址，解决访问Github 慢导致的插件无法安装问题。",
+      "description": "粘贴插件仓库地址即可安装社区插件，面向国内网络环境提供镜像示例地址",
       "capabilities": [
         "editing",
         "dev"
@@ -3165,26 +3045,6 @@
       "zh_evidence": "docs/README_CN.md",
       "in_registry": true,
       "plugin_id": "better-plugins-manager"
-    },
-    {
-      "name": "Cobrain",
-      "repo": "originem0/obsidian-cobrain",
-      "author": "originem0",
-      "category": "效率与系统",
-      "tier": "listed",
-      "description": "文本副脑：以选中的笔记为对话材料，可讨论指定段落，材料、历史与草稿分别存档",
-      "capabilities": [
-        "writing",
-        "ai"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "cobrain"
     },
     {
       "name": "Password Protection",
@@ -3326,12 +3186,31 @@
       "plugin_id": "mindflow"
     },
     {
+      "name": "Foxycape PDF",
+      "repo": "foxycape/obsidian-pdf",
+      "author": "foxycape",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "内嵌 PDF 阅读器，高亮、引文与深链都能回到原文",
+      "capabilities": [
+        "reading"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 5,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/locales/zh-TW.json",
+      "in_registry": true,
+      "plugin_id": "foxycape-pdf"
+    },
+    {
       "name": "MindCanvas",
       "repo": "gengyabc/naotu",
       "author": "gengyabc",
       "category": "思维导图与阅读",
       "tier": "listed",
-      "description": "真正的思维地图，不只是示意图。",
+      "description": "在 Obsidian 中创建和编辑脑图与思维地图，支持节点展开与结构化梳理",
       "capabilities": [
         "canvas"
       ],
@@ -3343,6 +3222,26 @@
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
       "plugin_id": "mindcanvas"
+    },
+    {
+      "name": "Advanced Mindmap",
+      "repo": "junhuihuang/obsidian-advanced-mindmap",
+      "author": "junhuihuang",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "把 Markdown 笔记渲染成可编辑的思维导图，增删改节点直接写回原笔记",
+      "capabilities": [
+        "editing",
+        "canvas"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "advanced-mindmap"
     },
     {
       "name": "Link Mindmap",
@@ -3364,6 +3263,26 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "link-mindmap"
+    },
+    {
+      "name": "MarkMind",
+      "repo": "MarkMindCkm/obsidian-markmind",
+      "author": "MarkMindCkm",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "在 Obsidian 中创建和编辑思维导图，并支持 PDF 标注。",
+      "capabilities": [
+        "reading",
+        "canvas"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1074,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "obsidian-markmind"
     },
     {
       "name": "Canvas Quick Mindmap",
@@ -3408,6 +3327,90 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "obmind"
+    },
+    {
+      "name": "Mind Elixir Mindmap",
+      "repo": "SSShooter/obsidian-mindmap",
+      "author": "SSShooter",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "为 Obsidian 提供 Markdown 转思维导图 + 内嵌思维导图功能。",
+      "capabilities": [
+        "editing",
+        "canvas"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 55,
+      "zh": "docs",
+      "zh_evidence": "README_zh.md",
+      "in_registry": true,
+      "plugin_id": "mindelixir-mindmap"
+    },
+    {
+      "name": "Easy Text Highlighter",
+      "repo": "tiffanyiong/easy-text-highlighter",
+      "author": "tiffanyiong",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "高亮、下划线并归类选中文字，可按颜色或样式筛选后复制或导出",
+      "capabilities": [
+        "publish",
+        "reading"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-TW.md",
+      "in_registry": true,
+      "plugin_id": "easy-text-highlighter"
+    },
+    {
+      "name": "MindMap Studio",
+      "repo": "WinterMosquito/Obsidian-Mindmap-Studio",
+      "author": "WinterMosquito",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "在 Obsidian 里创建和编辑专业思维导图：六种布局、节点搜索、拖拽排序，支持内部链接、附件导入和图片导出",
+      "capabilities": [
+        "publish",
+        "media",
+        "ui",
+        "canvas",
+        "search"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 7,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "mindmap-studio"
+    },
+    {
+      "name": "Canvas Mind Map",
+      "repo": "Zenolzx/Canvas-Mind-Map",
+      "author": "Zenolzx",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "从 Markdown 生成可折叠的 Canvas 思维导图，内置七种布局",
+      "capabilities": [
+        "ui",
+        "editing",
+        "canvas"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "canvas-mind-map"
     },
     {
       "name": "Vault Pet",
