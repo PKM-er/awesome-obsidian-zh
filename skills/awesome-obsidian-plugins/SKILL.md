@@ -112,6 +112,7 @@ is regenerated from README.md + OBSERVE.md by `.github/scripts/check_plugins.py 
 | `category` | one of the 12 README categories (`observe` entries use their own) |
 | `tier` | `listed` (main table) or `observe` (新插件观察区, <30 days or <5 stars) |
 | `description` | original one-line description, may contain `[已归档]`/`[长期未更新]` markers |
+| `capabilities` | ability tags (`sync`, `writing`, `ui`, …) derived from the name + description; Chinese labels live in the top-level `capability_labels` |
 | `updated`, `archived`, `stale` | freshness evidence from GitHub |
 | `stars` | GitHub stars at export time |
 | `zh`, `zh_evidence` | Chinese-support tier and the file/path that proved it |
