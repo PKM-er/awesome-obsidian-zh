@@ -26,7 +26,7 @@ When it matters (user explicitly needs a Chinese UI), check the repo directly:
 2. If a locale file exists, confirm it is wired into the UI: the file name or a
    nearby `i18n.ts` should be imported by settings/components, not only by the
    CLI or docs site. The exporter already excludes `cli/`, `docs/`, `scripts/`,
-   `test/` paths for this reason.
+   `test/`, `node_modules/`, `dist/`, `build/`, and `vendor/` paths for this reason.
 3. Locale file present but the settings tab has a language dropdown defaulting
    to English: report `ui (需手动切换为中文）` — the tier is still honest, the
    experience is not automatic.

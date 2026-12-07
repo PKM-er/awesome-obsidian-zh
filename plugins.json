@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T04:52:39+00:00",
+  "generated_at": "2026-12-07T07:37:14+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
     "plugins": 417,
     "categories": 12,
-    "zh_ui": 85,
+    "zh_ui": 84,
     "zh_docs": 295,
-    "zh_listed": 37,
+    "zh_listed": 38,
     "zh_unknown": 0,
     "in_registry": 402
   },
@@ -5727,7 +5727,7 @@
         "writing",
         "editing"
       ],
-      "updated": "最后更新 2026-12",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -6133,7 +6133,7 @@
         "publish",
         "tasks"
       ],
-      "updated": "最后更新 2026-12",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 4,
@@ -7550,7 +7550,7 @@
         "data",
         "dev"
       ],
-      "updated": "最后更新 2026-12",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -8614,8 +8614,8 @@
       "archived": false,
       "stale": false,
       "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "node_modules/moment/dist/locale/zh-cn.js",
+      "zh": "listed",
+      "zh_evidence": "",
       "in_registry": true,
       "plugin_id": "novel-view"
     },

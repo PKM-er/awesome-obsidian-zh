@@ -93,6 +93,21 @@ SYNONYMS = {
     "数学": ["math", "latex", "formula"],
     "化学": ["chemistry", "chem"],
     "代码": ["code", "snippet", "highlight"],
+    "ai": ["大模型", "llm", "gpt", "claude", "deepseek", "copilot", "智能", "agent"],
+    "大模型": ["ai", "llm", "gpt", "claude", "deepseek"],
+    "pdf": ["批注", "标注", "阅读器", "annotation"],
+    "批注": ["annotate", "annotation", "highlight", "高亮", "标注", "pdf"],
+    "闪卡": ["flashcard", "anki", "fsrs", "spaced repetition", "间隔重复", "记忆卡"],
+    "间隔重复": ["spaced repetition", "fsrs", "anki", "闪卡", "记忆卡"],
+    "微信": ["wechat", "公众号", "微信读书", "weread"],
+    "微信读书": ["weread", "微信"],
+    "飞书": ["feishu", "lark"],
+    "卡片盒": ["zettelkasten", "moc", "双链", "slipbox"],
+    "双链": ["backlink", "wikilink", "link", "链接"],
+    "排版": ["typography", "layout", "format", "格式"],
+    "画布": ["canvas", "白板"],
+    "导图": ["mindmap", "思维导图", "脑图"],
+    "大纲": ["outline", "toc", "目录"],
 }
 SYNONYMS_LOWER = {k.lower(): [v.lower() for v in vals] for k, vals in SYNONYMS.items()}
 BOUNDED_ASCII_TERMS = {"board", "date", "find", "grid", "tags"}
@@ -227,7 +242,7 @@ def score(plugin, groups=()):
             maintained = 0
     stars = math.log2(max(1, int(plugin.get("stars") or 0)) + 1)
     rel = relevance(plugin, groups)
-    return (tier_rank, rel + zh * 30 + maintained * 10 + stars)
+    return (tier_rank, rel + zh * 20 + maintained * 10 + stars)
 
 
 def zh_cell(plugin):
@@ -331,19 +346,21 @@ def main(argv=None):
     results = results[: max(0, args.limit)]
 
     if args.json:
-        print(
-            json.dumps(
-                {
-                    "query": query,
-                    "count": len(results),
-                    "source": data.get("source", ""),
-                    "generated_at": data.get("generated_at", ""),
-                    "plugins": results,
-                },
-                ensure_ascii=False,
-                indent=2,
+        payload = {
+            "query": query,
+            "count": len(results),
+            "source": data.get("source", ""),
+            "generated_at": data.get("generated_at", ""),
+            "plugins": results,
+        }
+        if not results and args.registry:
+            fallback = registry_fallback(
+                groups, [p.get("repo", "") for p in plugins], args.limit
             )
-        )
+            payload["fallback_registry"] = [
+                {**p, "unvetted": True} for p in fallback
+            ]
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
         return 0
 
     if results:

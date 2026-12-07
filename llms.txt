@@ -48,7 +48,7 @@ python skills/awesome-obsidian-plugins/scripts/find.py 看板
 
 ## 排序建议
 
-优先主表（`listed` > `observe`）；档位内按 `relevance + zh(ui=3/docs=2/listed=1/unknown=0) × 30 + maintained × 10 + log2(stars+1)` 排序。
+优先主表（`listed` > `observe`）；档位内按 `relevance + zh(ui=3/docs=2/listed=1/unknown=0) × 20 + maintained × 10 + log2(stars+1)` 排序。
 
 ## 别做什么
 

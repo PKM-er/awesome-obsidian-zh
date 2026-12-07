@@ -43,8 +43,15 @@ class TestDetectZhSupport(unittest.TestCase):
                 self.assertEqual(tier, "ui")
                 self.assertEqual(evidence, locale_path)
 
-    def test_ignores_excluded_cli_and_docs_locale_dirs(self):
-        tree = _tree_payload(["docs/locales/zh-CN.json", "cli/i18n/zh.json", "README.md"])
+    def test_ignores_excluded_cli_docs_and_vendor_locale_dirs(self):
+        tree = _tree_payload([
+            "docs/locales/zh-CN.json",
+            "cli/i18n/zh.json",
+            "node_modules/moment/dist/locale/zh-cn.js",
+            "dist/i18n/zh.json",
+            "vendor/locales/zh-CN.json",
+            "README.md",
+        ])
         with (
             mock.patch.object(cp, "gh_get", return_value=tree),
             mock.patch.object(cp, "_fetch_raw_readme", return_value="English README only."),
@@ -191,6 +198,8 @@ class TestExportPluginsJson(unittest.TestCase):
             self.assertEqual(p1["counts"]["plugins"], 2)
             self.assertTrue(p1["plugins"][0]["in_registry"])
             self.assertEqual(p1["plugins"][0]["plugin_id"], "alpha-id")
+            # Beta has no freshness cache entry; fallback must extract bare YYYY-MM.
+            self.assertEqual(p1["plugins"][1]["updated"], "2026-12")
             with open(plugins_p, "rb") as f:
                 raw = f.read()
             self.assertNotIn(b"\r\n", raw)
@@ -336,6 +345,51 @@ class TestFindScript(unittest.TestCase):
         out = json.loads(buf.getvalue())
         self.assertEqual(out["count"], 1)
         self.assertEqual(out["plugins"][0]["name"], "Kanban Helper")
+
+    def test_json_with_registry_fallback_on_miss(self):
+        buf = io.StringIO()
+        fake_registry = [
+            {"id": "rare-tool", "name": "Rare Tool", "author": "x", "repo": "x/rare-tool", "description": "special xyz widget"}
+        ]
+        with (
+            mock.patch.object(find_mod, "load_index", return_value=self.SAMPLE_INDEX),
+            mock.patch.object(find_mod, "fetch", return_value=fake_registry),
+            redirect_stdout(buf),
+        ):
+            rc = find_mod.main(["xyz", "--registry", "--json"])
+        self.assertEqual(rc, 0)
+        out = json.loads(buf.getvalue())
+        self.assertEqual(out["count"], 0)
+        self.assertEqual(len(out["fallback_registry"]), 1)
+        self.assertEqual(out["fallback_registry"][0]["id"], "rare-tool")
+        self.assertTrue(out["fallback_registry"][0]["unvetted"])
+
+    def test_exact_name_docs_outranks_synonym_desc_ui(self):
+        docs_exact = {
+            "name": "PDF Viewer", "repo": "u/pdf-viewer", "author": "u",
+            "tier": "listed", "description": "阅读器", "updated": "2026-12",
+            "archived": False, "stars": 10, "zh": "docs",
+        }
+        ui_syn_desc = {
+            "name": "Misc Helper", "repo": "u/misc-helper", "author": "u",
+            "tier": "listed", "description": "支持批注功能", "updated": "2026-12",
+            "archived": False, "stars": 10, "zh": "ui",
+        }
+        groups = find_mod.token_groups("pdf")
+        self.assertGreater(find_mod.score(docs_exact, groups), find_mod.score(ui_syn_desc, groups))
+
+    def test_description_problem_catches_truncated_br_but_allows_closed_br(self):
+        self.assertEqual(cp.description_problem("一站式写作套件。<br /"), "html-residue")
+        self.assertIsNone(cp.description_problem("支持首行缩进（含 <br> 自动拆分）"))
+
+    def test_build_pr_body_includes_all_rows(self):
+        rows = [
+            {"name": "A", "repo": "u/a", "author": "u1", "desc": "一", "tier": "auto", "score": 100},
+            {"name": "B", "repo": "u/b", "author": "u2", "desc": "二", "tier": "auto", "score": 110},
+        ]
+        body = cp.build_pr_body(rows)
+        self.assertIn("[A](https://github.com/u/a)", body)
+        self.assertIn("[B](https://github.com/u/b)", body)
 
 
 RECOMMEND_PATH = os.path.join(

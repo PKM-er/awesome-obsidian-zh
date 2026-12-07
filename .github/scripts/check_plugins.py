@@ -982,7 +982,7 @@ def clean_desc_for_readme(desc, readme_text=None, max_len=60, name=None):
 # cleanup / re-file pass. Bracket style matches the existing [描述待补充]
 # placeholder. Archived outranks stale (a repo can be both).
 FRESHNESS_MARKER_RE = re.compile(r"\s*\[(已归档|长期未更新)\]\s*$")
-FRESHNESS_DATE_RE = re.compile(r"\s*·\s*最后更新\s*\d{4}-\d{2}")
+FRESHNESS_DATE_RE = re.compile(r"\s*·\s*最后更新\s*(\d{4}-\d{2})")
 
 
 def strip_freshness_marker(desc):
@@ -1034,7 +1034,7 @@ def description_problem(desc):
         return "too-long"
     if DESC_REMNANT_RE.search(text):
         return "remnant"
-    if re.search(r"<(?:/?(?:p|b|div|span|a|h[1-6]|strong|em|summary|img)\b|[a-z]+<)", text, re.I):
+    if re.search(r"<(?:/?(?:p|b|div|span|a|h[1-6]|strong|em|summary|img)\b|[a-z]+<|br\s*/\s*$)", text, re.I):
         return "html-residue"
     return None
 
@@ -2341,7 +2341,7 @@ def build_pr_body(rows):
         parts.append("| Plugin | Author | Description | Score |\n| --- | --- | --- | --- |\n")
         for r in sorted(title_rows, key=lambda r: r["author"].casefold()):
             desc = r["desc"].replace("|", "\\|")
-        parts.append(f'| [{r["name"]}](https://github.com/{r["repo"]}) | `{r["author"]}` | {desc} | {r["score"]} |\n')
+            parts.append(f'| [{r["name"]}](https://github.com/{r["repo"]}) | `{r["author"]}` | {desc} | {r["score"]} |\n')
         parts.append("\\n")
     if review_rows:
         parts.append("### Review candidates (medium confidence)\n")
@@ -2349,7 +2349,7 @@ def build_pr_body(rows):
         parts.append("| Plugin | Author | Description | Score |\n| --- | --- | --- | --- |\n")
         for r in sorted(review_rows, key=lambda r: r["author"].casefold()):
             desc = r["desc"].replace("|", "\\|")
-        parts.append(f'| [{r["name"]}](https://github.com/{r["repo"]}) | `{r["author"]}` | {desc} | {r["score"]} |\n')
+            parts.append(f'| [{r["name"]}](https://github.com/{r["repo"]}) | `{r["author"]}` | {desc} | {r["score"]} |\n')
         parts.append("\\n")
     if review_rows:
         parts.append("_This PR has review-tier entries, so auto-merge was skipped._\n")
@@ -2499,7 +2499,10 @@ def _scan_repo_tree_for_zh(repo):
         segments = set(parent.split("/")) if parent else set()
         # A CLI/website locale is not the Obsidian UI: only count paths that
         # live in a plugin-side locale dir.
-        if segments & {"cli", "docs", "doc", "website", "site", "scripts", "test", "tests"}:
+        if segments & {
+            "cli", "docs", "doc", "website", "site", "scripts", "test", "tests",
+            "node_modules", "dist", "build", "vendor", ".obsidian",
+        }:
             continue
         if re.search(r"(^|/)(lang|langs|locale|locales|i18n|l10n|translations)(/|$)", parent):
             locale_path = path
@@ -2854,7 +2857,7 @@ def export_plugins_json(refresh_zh=False):
         ym = _format_update_ym(last_update) if last_update else ""
         if not ym:
             m = FRESHNESS_DATE_RE.search(row["line"])
-            ym = m.group(0).strip(" ·") if m else ""
+            ym = m.group(1) if m else ""
         category = row["section"] or "未分类"
         if category != OBSERVE_SECTION_LABEL and category not in categories:
             categories.append(category)

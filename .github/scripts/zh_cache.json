@@ -2779,10 +2779,10 @@
     "zh_cjk": 2726
   },
   "yukisova/obsidian-novel-view": {
-    "zh": "ui",
-    "zh_evidence": "node_modules/moment/dist/locale/zh-cn.js",
+    "zh": "listed",
+    "zh_evidence": "",
     "stars": 0,
-    "checked_at": "2026-12-07T02:44:12.765509+00:00",
+    "checked_at": "2026-01-01T00:00:00+00:00",
     "zh_cjk": 0
   },
   "yunasuka/obsidian-r2-image-uploader": {

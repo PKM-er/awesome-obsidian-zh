@@ -310,7 +310,13 @@
 - **[`llms.txt`](llms.txt)** —— 给 LLM 的场景化使用说明：先问两个问题、再给 3 条、怎么排序、怎么回答。
 - **[`skills/awesome-obsidian-plugins/`](skills/awesome-obsidian-plugins/SKILL.md)** —— 一个 Agent Skill：`SKILL.md` + 分类/中文核验/安装/贡献四份参考 + 纯标准库脚本 `scripts/recommend.py`（先问后推）与 `scripts/find.py`（关键词检索）。
 
-30 秒上手：
+直接把下面这句发给你的 AI Agent 就能帮你挑插件：
+
+```text
+参考 PKM-er/awesome-obsidian-zh 的 llms.txt 和 plugins.json，按其中的中文分级与排序规则，为我推荐最适合「<描述你的需求>」的 Obsidian 插件（附安装 id 与中文支持证据）。
+```
+
+命令行 30 秒上手：
 
 ```bash
 curl -s https://raw.githubusercontent.com/PKM-er/awesome-obsidian-zh/main/plugins.json \
