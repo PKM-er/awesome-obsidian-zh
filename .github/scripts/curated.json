@@ -544,6 +544,98 @@
     "SakenW/trans-hub-obsidian-localizer": {
       "zh": "ui",
       "zh_evidence": "curated: 原生中文界面"
+    },
+    "aidenlx/zotlit": {
+      "zh": "ui",
+      "zh_evidence": "curated: 内置/自动下载 zh-CN.json 中文语言包"
+    },
+    "Cesemess/obsidian-uni-calendar": {
+      "zh": "ui",
+      "zh_evidence": "curated: 内置简体中文界面"
+    },
+    "Circleyan/whiteboat-obsidian-water": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/i18n.ts 支持简繁中文"
+    },
+    "dodo13114arch/i-have-a-rock": {
+      "zh": "ui",
+      "zh_evidence": "curated: packages/obsidian/src/i18n.ts 支持繁體中文"
+    },
+    "Falling-anyway/zhushroom-calendar": {
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面"
+    },
+    "Ivansushkin/obsidian-vault-dock": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/i18n.ts 支持简繁中文"
+    },
+    "jmedzen/ezindex": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/i18n.ts 支持繁體中文"
+    },
+    "lmce72/intelliscroll": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/i18n/ 支持简体中文"
+    },
+    "nkyeah/better-calender": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/main.ts 原生中文界面"
+    },
+    "Paipa03/obsidian-three-d-model-gallery": {
+      "zh": "ui",
+      "zh_evidence": "curated: 界面支持中文"
+    },
+    "RainaJIA716/obsidian-canvas-quick-mindmap": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/main.ts 支持中文界面"
+    },
+    "rimpk901/obsidian-svg-sticker": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/i18n.ts 支持中文"
+    },
+    "silence-lei/code-block-toolkit": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/strings.ts 支持简体中文"
+    },
+    "tiffanyiong/obsidian-animal-island-calendar": {
+      "zh": "ui",
+      "zh_evidence": "curated: 支持简繁中文界面"
+    },
+    "wzhzzmzzy/obsidian-koalablog": {
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面"
+    },
+    "xiaotianhu/obsidian-messager": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/lang.ts 支持中文"
+    },
+    "YuanMouRenYe/obsidian-typora-keymap": {
+      "zh": "ui",
+      "zh_evidence": "curated: 内置中文界面"
+    },
+    "yuBY-Crow/obsidian-cardbox": {
+      "zh": "ui",
+      "zh_evidence": "curated: src/i18n.ts 支持中文"
+    },
+    "Z-Mackintosh/playdown": {
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面"
+    },
+    "LCPYM/readease-obsidian": {
+      "zh": "docs",
+      "zh_evidence": "curated: ZH-README.md 繁體中文文档"
+    },
+    "VaalRL/obsidian-agent-terminal": {
+      "zh": "docs",
+      "zh_evidence": "curated: docs/zh-TW/ 繁體中文文档（界面纯英文）"
+    },
+    "ZHYX91/obsidian-docwen-assistant": {
+      "zh": "docs",
+      "zh_evidence": "curated: docs/i18n/README.zh-CN.md 中文文档"
+    },
+    "zwpaper/obsidian-progressbar": {
+      "zh": "docs",
+      "zh_evidence": "curated: README.zh-CN.md 中文文档"
     }
   }
 }
