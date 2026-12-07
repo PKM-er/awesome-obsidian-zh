@@ -134,6 +134,7 @@
 | [Rich Search](https://github.com/SdKay/obsidian-rich-search) | `SdKay` | 跨文件搜索：全词与正则，可限定目录与文件类型，也能搜 PDF、Excel 等格式 · 最后更新 2026-11 |
 | [iJipu](https://github.com/snailhome/obsidian-ijipu) | `snailhome` | 在笔记里用 jps 代码块写简谱，渲染为 SVG 并可试听，桌面端内置完整编辑器。 · 最后更新 2026-11 |
 | [Update Relative Links](https://github.com/val3344/obsidian-update-relative-links) | `val3344` | 当文件移动时，自动更新指向该文件的相对路径链接。 · 最后更新 2025-10 |
+| [Pensea](https://github.com/y15865708228-pixel/yang) | `y15865708228-pixel` | 基于 PARA 的知识管理插件，整合灵感流与间隔重复复习。 · 最后更新 2026-12 |
 
 ### 任务与日程管理
 
@@ -213,6 +214,7 @@
 | [LUMI Sync](https://github.com/lufei150426/lumi-sync) | `lufei150426` | 跨平台知识入库工具：将微信、飞书、网页的文章、聊天与音视频经 AI 整理后沉淀到笔记库 · 最后更新 2026-08 |
 | [Wucai](https://github.com/makediff/obsidian-wucai) | `makediff` | 同步"五彩"高亮标注服务中的内容。 [BRAT] · 最后更新 2026-12 |
 | [YPP Book Shelf](https://github.com/mazaoshe/ypp-book-shelf) | `mazaoshe` | 把知识库里的书籍笔记显示成封面书架，并从微信读书 / 豆瓣补全封面与书籍属性。 · 最后更新 2026-11 |
+| [WeChat Inbox Sync](https://github.com/mingjuner123-spec/wechat-inbox-sync) | `mingjuner123-spec` | 将微信小程序收集的文字、网页、音频与文件同步进 Obsidian 笔记库。 · 最后更新 2026-12 |
 | [Enhancing Export](https://github.com/mokeyish/obsidian-enhancing-export) | `mokeyish` | 通过 Pandoc 增强导出功能，支持多种格式如 Docx, LaTeX。 [BRAT] · 最后更新 2026-11 |
 | [WeLink](https://github.com/nextcaicai/WXLink) | `nextcaicai` | 微信与库之间的消息桥：收发消息、附件与文章 · 最后更新 2026-11 |
 | [Bi Ji Tong Bu](https://github.com/notesynchelper/obsidian-notehelper-v2) | `notesynchelper` | 同步微信「笔记同步助手」收集的公众号、小红书、得到等内容到 Obsidian · 最后更新 2026-10 |
@@ -250,6 +252,7 @@
 | --- | --- | --- |
 | [AindentPaper](https://github.com/louvlwu/obsidian-aindentpaper) | `louvlwu` | 按东亚排版习惯给段落加首行缩进，可拆分硬换行，并叠加纸质纹理背景；段距与行高可调。 · 最后更新 2026-10 |
 | [Banxin Typography](https://github.com/simoneven/obsidian-banxin) | `simoneven` | 像 Word 一样用图形界面排版中文笔记：字号、中英文字体、行距、首行缩进、标题编号，内置国标公文与学术论文模板 · 最后更新 2026-11 |
+| [NoteToMP](https://github.com/sunbooshi/note-to-mp) | `sunbooshi` | 保留 Obsidian 原生语法与公式图表，30+ 主题一键排版并发送至微信公众号草稿箱。 · 最后更新 2026-12 |
 | [LaTeX Autofill](https://github.com/yikhan519/latex-autofill) | `yikhan519` | 在 $…$ 里输中文关键词就补出 LaTeX 模板，Tab 跳占位符，内置公式搜索，完全离线 · 最后更新 2026-09 |
 
 ### 思维导图与阅读

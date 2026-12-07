@@ -8,14 +8,7 @@
 `"<插件名>": "<一句话中文描述>",`，合入后下一轮扫描会自动把它放进
 「新插件观察区」。
 
-最后更新：2026-12-07 08:21 UTC · 积压 6 条
+最后更新：2026-12-07 10:54 UTC · 积压 0 条
 
-| # | 插件 | 仓库 | 作者 | 自动清洗结果 | 上游描述片段 |
-| --- | --- | --- | --- | --- | --- |
-| 1 | PDF Margin Notes | [lsl00/obsidian-margin-notes](https://github.com/lsl00/obsidian-margin-notes) | lsl00 | not-chinese | Highlight PDF text, draw rectangles, and sync editable margi |
-| 2 | Task Forest | [vince-xingxingxing/tree-tasks](https://github.com/vince-xingxingxing/tree-tasks) | vince-xingxingxing | placeholder | Collect checkbox tasks from your vault into a tree with stat |
-| 3 | Astro GitHub Publisher | [ppixiu/astro-github-publisher](https://github.com/ppixiu/astro-github-publisher) | ppixiu | placeholder | Publish notes and local attachments to an Astro GitHub repos |
-| 4 | PDF Hover Translator | [yian201110/pdf-hover-translator](https://github.com/yian201110/pdf-hover-translator) | yian201110 | placeholder | Translate PDF paragraphs on hover, view the source and trans |
-| 5 | ReadLens | [zhaohongxuan/read-lens](https://github.com/zhaohongxuan/read-lens) | zhaohongxuan | not-chinese | Read English in Obsidian with a selection card: key vocabula |
-| 6 | Five-Year Folio | [dawnow/five-year-folio](https://github.com/dawnow/five-year-folio) | dawnow | not-chinese | Browse and edit Hobonichi-style five-year diary notes in a r |
+当前没有积压。
 
