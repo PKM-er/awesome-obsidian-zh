@@ -2,7 +2,7 @@
 
 ![](https://img.shields.io/badge/language-Chinese-white.svg) ![](https://img.shields.io/github/stars/PKM-er/awesome-obsidian-zh.svg)
 
-快速跳转：[在线检索页](index.html) · [新手入门](#新手入门) · [中文插件列表](#原生中文插件欢迎支持) · [精选主题](#精选中文主题) · [社区汉化指引](#社区汉化指引) · [AI Agent 索引](#给-ai-agent-的插件索引) · [贡献指南](#贡献指南)
+快速跳转：[新手入门](#新手入门) · [中文插件列表](#原生中文插件欢迎支持) · [精选主题](#精选中文主题) · [社区汉化指引](#社区汉化指引) · [AI Agent 索引](#给-ai-agent-的插件索引) · [贡献指南](#贡献指南)
 
 <details>
 <summary>展开完整目录</summary>
@@ -322,7 +322,6 @@
 - **[`plugins.json`](plugins.json)** —— 收录的全部插件（主表 + 观察区）：`name`/`repo`/`author`/`category`/`tier`/`description`/`capabilities`（能力标签，如「同步备份」「写作辅助」）/`desktop_only`（是否仅限桌面端）/`updated`/`archived`/`stars`/`zh`（中文支持分级：`ui` > `docs` > `listed`）/`zh_evidence`/`in_registry`/`plugin_id`。
 - **[`llms.txt`](llms.txt)** —— 给 LLM 的场景化使用说明：记忆优先、信息不足再问、只给 3 条、怎么排序与回答。
 - **[`skills/awesome-obsidian-plugins/`](skills/awesome-obsidian-plugins/SKILL.md)** —— 一个 Agent Skill：`SKILL.md` + 分类/中文核验/安装/贡献四份参考 + 纯标准库脚本 `scripts/recommend.py`（按需推荐，支持 `--mobile` 与 `--installed-file` 跳过已装）、`scripts/audit.py`（读库体检）与 `scripts/find.py`（关键词检索）。
-- **[在线检索页（`index.html`）](index.html)** —— 零后端静态页，直接读取 `plugins.json`，支持按分类、能力标签、中文界面与移动端兼容性筛选，点击一键唤起 Obsidian 安装。
 
 直接安装 Skill（Claude Code / Codex / Cursor 等支持 Agent Skills 的工具）：
 
