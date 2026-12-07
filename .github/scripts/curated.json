@@ -475,7 +475,13 @@
     "Flomo ZIP Import": "纯本地离线导入 flomo 导出的 ZIP 压缩包，批量转为 Obsidian Markdown 笔记",
     "MindCanvas": "在 Obsidian 中创建和编辑脑图与思维地图，支持节点展开与结构化梳理",
     "China BRAT": "粘贴插件仓库地址即可安装社区插件，面向国内网络环境提供镜像示例地址",
-    "LUMI Sync": "跨平台知识入库工具：将微信、飞书、网页的文章、聊天与音视频经 AI 整理后沉淀到笔记库"
+    "LUMI Sync": "跨平台知识入库工具：将微信、飞书、网页的文章、聊天与音视频经 AI 整理后沉淀到笔记库",
+    "PDF Margin Notes": "在 PDF 中高亮文本或框选区域，并在页边同步生成可编辑批注笔记",
+    "Task Forest": "将笔记库中的复选框任务汇总为树形视图，支持状态筛选与进度统计",
+    "Astro GitHub Publisher": "将笔记连同本地附件直接发布到 Astro 博客对应的 GitHub 仓库",
+    "PDF Hover Translator": "悬停 PDF 段落即可实时翻译，支持原文与译文对照阅读",
+    "ReadLens": "在 Obsidian 中辅助精读英文：选中文本弹出词句卡片，提供重点词汇与解析",
+    "Five-Year Folio": "以类似手账五年日记的方式在同页对照浏览和编辑历年同日笔记"
   },
   "sections": {
     "obsidian-i18n": "效率与系统",

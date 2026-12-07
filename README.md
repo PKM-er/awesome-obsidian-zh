@@ -2,7 +2,7 @@
 
 ![](https://img.shields.io/badge/language-Chinese-white.svg) ![](https://img.shields.io/github/stars/PKM-er/awesome-obsidian-zh.svg)
 
-快速跳转：[新手入门](#新手入门) · [中文插件列表](#原生中文插件欢迎支持) · [精选主题](#精选中文主题) · [社区汉化指引](#社区汉化指引) · [AI Agent 索引](#给-ai-agent-的插件索引) · [贡献指南](#贡献指南)
+快速跳转：[在线检索页](index.html) · [新手入门](#新手入门) · [中文插件列表](#原生中文插件欢迎支持) · [精选主题](#精选中文主题) · [社区汉化指引](#社区汉化指引) · [AI Agent 索引](#给-ai-agent-的插件索引) · [贡献指南](#贡献指南)
 
 <details>
 <summary>展开完整目录</summary>
@@ -319,9 +319,10 @@
 
 列表除了给人看，也给 Agent 用。下面三份机器可读入口都由 `.github/scripts/check_plugins.py --export` 从 README / OBSERVE / 新鲜度缓存生成，随每轮扫描自动更新：
 
-- **[`plugins.json`](plugins.json)** —— 收录的全部插件（主表 + 观察区）：`name`/`repo`/`author`/`category`/`tier`/`description`/`capabilities`（能力标签，如「同步备份」「写作辅助」）/`updated`/`archived`/`stars`/`zh`（中文支持分级：`ui` > `docs` > `listed`）/`zh_evidence`/`in_registry`/`plugin_id`。
+- **[`plugins.json`](plugins.json)** —— 收录的全部插件（主表 + 观察区）：`name`/`repo`/`author`/`category`/`tier`/`description`/`capabilities`（能力标签，如「同步备份」「写作辅助」）/`desktop_only`（是否仅限桌面端）/`updated`/`archived`/`stars`/`zh`（中文支持分级：`ui` > `docs` > `listed`）/`zh_evidence`/`in_registry`/`plugin_id`。
 - **[`llms.txt`](llms.txt)** —— 给 LLM 的场景化使用说明：记忆优先、信息不足再问、只给 3 条、怎么排序与回答。
-- **[`skills/awesome-obsidian-plugins/`](skills/awesome-obsidian-plugins/SKILL.md)** —— 一个 Agent Skill：`SKILL.md` + 分类/中文核验/安装/贡献四份参考 + 纯标准库脚本 `scripts/recommend.py`（按需推荐）与 `scripts/find.py`（关键词检索）。
+- **[`skills/awesome-obsidian-plugins/`](skills/awesome-obsidian-plugins/SKILL.md)** —— 一个 Agent Skill：`SKILL.md` + 分类/中文核验/安装/贡献四份参考 + 纯标准库脚本 `scripts/recommend.py`（按需推荐，支持 `--mobile` 与 `--installed-file` 跳过已装）、`scripts/audit.py`（读库体检）与 `scripts/find.py`（关键词检索）。
+- **[在线检索页（`index.html`）](index.html)** —— 零后端静态页，直接读取 `plugins.json`，支持按分类、能力标签、中文界面与移动端兼容性筛选，点击一键唤起 Obsidian 安装。
 
 直接安装 Skill（Claude Code / Codex / Cursor 等支持 Agent Skills 的工具）：
 
@@ -335,9 +336,13 @@ npx skills add PKM-er/awesome-obsidian-zh --skill awesome-obsidian-plugins
 curl -s https://raw.githubusercontent.com/PKM-er/awesome-obsidian-zh/main/plugins.json \
   | jq '[.plugins[] | select(.zh=="ui")] | length'
 
-python skills/awesome-obsidian-plugins/scripts/recommend.py --ask
 python skills/awesome-obsidian-plugins/scripts/recommend.py --need "手机上同步笔记" --prefer zh
+python skills/awesome-obsidian-plugins/scripts/audit.py --installed-file /path/to/vault/.obsidian/community-plugins.json
 ```
+
+> **已有插件库想做一次体检？** 把下面这段发给能读本地文件的 Agent：
+>
+> 「读取我 Obsidian 库里的 `.obsidian/community-plugins.json`，结合 awesome-obsidian-zh 的 `plugins.json`（或运行 `scripts/audit.py`）帮我体检已装插件：标出已归档/长期未更新的风险项、功能重叠可以精简的组合、有中文界面替代的插件，以及适合发起汉化 PR 的英文插件。」
 
 它的推荐逻辑是「记忆优先、冷启动再问、只给 3 条」：如果 Agent 已经了解你的使用场景、偏好或已装插件，会先一句话确认推断并直接给 3 个候选；信息不足时才先问 1～2 个问题（① 具体场景；② 更看重中文界面、上手快、稳定省心还是功能最全），而不是一上来就甩长表。
 

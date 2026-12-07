@@ -716,6 +716,22 @@ class TestRecommendScript(unittest.TestCase):
         self.assertEqual(report["summary"]["overlap_count"], 1)
         self.assertEqual(report["unlisted"], ["templater-obsidian"])
 
+    def test_refresh_zh_cache_backfills_desktop_only_without_rechecking_zh(self):
+        recent = datetime.now(timezone.utc).isoformat()
+        cache = {
+            "a/fresh-missing-platform": {
+                "zh": "ui", "zh_evidence": "src/zh.ts", "stars": 5, "checked_at": recent,
+            },
+        }
+        with (
+            mock.patch.object(cp, "detect_zh_support", side_effect=AssertionError("should not re-detect zh")),
+            mock.patch.object(cp, "repo_meta", side_effect=AssertionError("should not call repo_meta")),
+            mock.patch.object(cp, "_fetch_manifest_desktop_only", return_value=False) as m_manifest,
+        ):
+            updated = cp._refresh_zh_cache(["a/fresh-missing-platform"], cache)
+        m_manifest.assert_called_once_with("a/fresh-missing-platform")
+        self.assertIs(updated["a/fresh-missing-platform"]["desktop_only"], False)
+
 
 if __name__ == "__main__":
     unittest.main()

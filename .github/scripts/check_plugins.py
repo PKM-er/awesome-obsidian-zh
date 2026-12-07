@@ -1347,7 +1347,7 @@ def find_zh_locale(repo):
 def _fetch_raw_file(repo, path):
     try:
         r = requests.get(f"https://raw.githubusercontent.com/{repo}/HEAD/{path}", timeout=HTTP_TIMEOUT)
-    except requests.exceptions.RequestException:
+    except Exception:
         return ""
     if r.status_code == 200 and r.text.strip():
         return r.text
@@ -1404,6 +1404,8 @@ def _zh_worker(repo, cache_entry, force=False):
         and entry.get("zh") in ZH_KNOWN_TIERS
         and _cache_age_days(entry.get("checked_at", "")) < ZH_CACHE_DAYS
     ):
+        if "desktop_only" not in entry:
+            entry["desktop_only"] = _fetch_manifest_desktop_only(repo)
         return repo, entry
     zh, evidence, cjk = detect_zh_support(repo)
     meta = repo_meta(repo) or {}
@@ -1427,6 +1429,7 @@ def _refresh_zh_cache(repos, cache, force=False):
         if force
         or cache.get(r, {}).get("zh") not in ZH_KNOWN_TIERS
         or _cache_age_days(cache.get(r, {}).get("checked_at", "")) >= ZH_CACHE_DAYS
+        or "desktop_only" not in cache.get(r, {})
     ]
     if stale:
         print(f"zh-cache: refreshing {len(stale)}/{len(repos)} repos", file=sys.stderr)
