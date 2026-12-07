@@ -119,11 +119,11 @@ def score(plugin, groups, wanted, neighbor_caps, prefer):
     zh = find.ZH_SCORE.get(plugin.get("zh", "unknown"), 0)
     stars = math.log2(max(1, int(plugin.get("stars") or 0)) + 1)
     rel = find.relevance(plugin, groups)
-    curated_bonus = 12 if plugin.get("tier") != "observe" else 0
+    tier_rank = 1 if plugin.get("tier") != "observe" else 0
     tag_points = 60 * len(caps & set(wanted)) + 25 * len(caps & set(neighbor_caps))
     return (
+        tier_rank,
         rel
-        + curated_bonus
         + tag_points
         + zh * weights["zh"]
         + find.is_maintained(plugin) * weights["maintained"]

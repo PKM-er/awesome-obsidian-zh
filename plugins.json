@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T09:01:15+00:00",
+  "generated_at": "2026-12-07T10:46:35+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
@@ -40,7 +40,7 @@
   "capability_counts": {
     "sync": 57,
     "publish": 46,
-    "writing": 34,
+    "writing": 32,
     "knowledge": 71,
     "tasks": 58,
     "reading": 59,
@@ -110,7 +110,7 @@
         "写作",
         "长篇",
         "小说",
-        "章节",
+        "写书",
         "字数",
         "稿件",
         "正文",
@@ -3840,7 +3840,6 @@
       "tier": "listed",
       "description": "把电影、剧集、书籍、动漫、游戏和音乐整理成封面卡片墙：应用内搜索自动填充元数据，按集和章节记录进度与评分，界面和说明文档均有中文。",
       "capabilities": [
-        "writing",
         "knowledge",
         "ui",
         "search",
@@ -6541,7 +6540,6 @@
       "tier": "observe",
       "description": "阅读拉康研讨班法文原译文的助手，支持法中双语对照、逐段编辑、章节笔记与法语查词。",
       "capabilities": [
-        "writing",
         "reading",
         "translation"
       ],

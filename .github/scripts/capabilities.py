@@ -37,7 +37,7 @@ CAPABILITY_KEYWORDS = {
         ("publish", "deploy", "export", "hugo", "hexo", "jekyll", "blog", "print"),
     ),
     "writing": (
-        ("写作", "长篇", "小说", "章节", "字数", "稿件", "正文", "草稿", "专注写作"),
+        ("写作", "长篇", "小说", "写书", "字数", "稿件", "正文", "草稿", "专注写作"),
         ("writing", "novel", "draft", "prose", "longform", "wordcount"),
     ),
     "knowledge": (

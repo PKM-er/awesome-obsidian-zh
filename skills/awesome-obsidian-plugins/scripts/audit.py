@@ -29,8 +29,8 @@ def _load_find():
 
 find = _load_find()
 
-# Coarse UI/editing tags are too broad to flag as overlap on their own.
-OVERLAP_IGNORE_CAPS = {"ui", "editing", "chinese", "automation"}
+# Only flag overlap for concrete vertical capabilities within the same category.
+OVERLAP_CAPS = {"sync", "canvas", "tasks", "publish", "search", "security", "translation"}
 
 
 def load_installed_ids(installed_file=None, ids_arg=""):
@@ -90,16 +90,18 @@ def audit(installed_ids, data=None):
 
     cap_groups = defaultdict(list)
     for p in matched:
+        cat = p.get("category") or ""
         for cap in p.get("capabilities") or []:
-            if cap not in OVERLAP_IGNORE_CAPS:
-                cap_groups[cap].append(p)
+            if cap in OVERLAP_CAPS:
+                cap_groups[(cat, cap)].append(p)
     overlaps = [
         {
+            "category": cat,
             "capability": cap,
             "label": labels.get(cap, cap),
             "plugins": items,
         }
-        for cap, items in sorted(
+        for (cat, cap), items in sorted(
             cap_groups.items(),
             key=lambda kv: (-len(kv[1]), kv[0]),
         )
@@ -119,11 +121,13 @@ def audit(installed_ids, data=None):
         if p.get("zh") == "ui":
             continue
         p_caps = set(p.get("capabilities") or [])
+        p_cat = p.get("category") or ""
         best_alt = None
-        if p_caps:
+        if p_caps and p_cat:
             candidates = [
                 cand for cand in ui_pool
-                if set(cand.get("capabilities") or []) & p_caps
+                if (cand.get("category") or "") == p_cat
+                and (set(cand.get("capabilities") or []) & p_caps)
             ]
             if candidates:
                 candidates.sort(
@@ -197,6 +201,8 @@ def render(report):
             line = f"- **{p.get('name')}**（当前：{zh_label}）"
             if alt:
                 line += f" → 同类中文界面参考：[{alt.get('name')}](https://github.com/{alt.get('repo')})"
+            else:
+                line += " → 暂无同分类中文界面替代，可按 `I18N_GUIDE.md` 发起汉化 PR"
             print(line)
         print()
 
