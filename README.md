@@ -197,7 +197,7 @@
 | [Foxycape PDF](https://github.com/foxycape/obsidian-pdf) | `foxycape` | 内嵌 PDF 阅读器，高亮、引文与深链都能回到原文 · 最后更新 2026-11 |
 | [Flomo ZIP Import](https://github.com/iBlinkQ/Flomo2Obsidian) | `iBlinkQ` | 🔒 100% 本地离线解析 · 数据不离开你的设备 · 最后更新 2026-11 |
 | [WP Publisher](https://github.com/irisable/wp-publisher-for-obsidian) | `irisable` | 把笔记发布到 WordPress 并做受控双向同步：Gutenberg 区块、媒体去重、预览与多站点发布。 · 最后更新 2026-11 |
-| [Citekey Import Bridge](https://github.com/KeiYuHin/zotero-obsidian-bridge) | `KeiYuHin` | 中文说明见 README.zh-CN.md. · 最后更新 2026-11 |
+| [Citekey Import Bridge](https://github.com/KeiYuHin/zotero-obsidian-bridge) | `KeiYuHin` | 为 Zotero → Obsidian 的 citekey 文献笔记流程提供的两个配套插件，需配合安装。 · 最后更新 2026-11 |
 | [Cozy Read Aloud](https://github.com/laginae/note-reader-cosyvoice) | `laginae` | 朗读笔记、文本 PDF、本地 HTML 与网页，支持高亮、大纲导航与音频导出 · 最后更新 2026-12 |
 | [Dedao KB Sync](https://github.com/leschamy4-del/obsidian-dedao-kb-sync) | `leschamy4-del` | 同步得到大脑知识库与订阅内容到 Obsidian，按库/博主自动建文件夹并打标签 · 最后更新 2026-09 |
 | [LUMI Sync](https://github.com/lufei150426/lumi-sync) | `lufei150426` | LUMI 是跨平台知识资产统一入库工具，将微信、飞书、网页等渠道的文章、聊天、音视频和文本等数字资产，经 AI 整理后自动沉淀到vault仓库。 · 最后更新 2026-08 |
@@ -263,7 +263,7 @@
 | [Vault Pet](https://github.com/elliott-json-park/obsidian-vault-pet) | `elliott-json-park` | 写作养成游戏：每日字数目标、专注计时与完成任务换经验金币，像素猫随写作成长 · 最后更新 2026-12 |
 | [Hans TW TTS](https://github.com/hansai-art/obsidian-tw-tts) | `hansai-art` | 用系统内置繁中语音朗读笔记，逐句反白跟读，界面全为繁体中文。 · 最后更新 2026-09 |
 | [Library](https://github.com/venvk/obsidian-library-plugin) | `venvk` | 把电影、剧集、书籍、动漫、游戏和音乐整理成封面卡片墙：应用内搜索自动填充元数据，按集和章节记录进度与评分，界面和说明文档均有中文。 · 最后更新 2026-11 |
-| [Chess Tree](https://github.com/west-shell/obsidian-chess-tree) | `west-shell` | 国际象棋（含 Chess960）变着树 · 最后更新 2026-11 |
+| [Chess Tree](https://github.com/west-shell/obsidian-chess-tree) | `west-shell` | 国际象棋（含 Chess960）的变着树，在 Obsidian 中展开棋局分支。 · 最后更新 2026-11 |
 | [obsidian-xiangqi](https://github.com/west-shell/obsidian-xiangqi) | `west-shell` | 中国象棋变体树，用于在 Obsidian 中可视化棋局分支。 · 最后更新 2026-11 |
 
 ### 其他工具
