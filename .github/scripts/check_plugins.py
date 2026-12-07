@@ -1015,6 +1015,7 @@ def strip_freshness_decorations(desc):
 
 DESC_MAX_CHARS = int(os.environ.get("DESC_MAX_CHARS", "80"))
 DESC_REMNANT_RE = re.compile(r"安装\s*[:：]|当前版本|第三方插件|设置\s*→|生成后替换")
+BRAT_MARK_RE = re.compile(r"\s*\[BRAT\]\s*$")
 
 
 def description_problem(desc):
@@ -2629,7 +2630,8 @@ def _row_description(line):
     cells = markdown_cells(line)
     if len(cells) < 3:
         return ""
-    return strip_freshness_decorations(cells[2]).strip()
+    desc = strip_freshness_decorations(cells[2]).strip()
+    return BRAT_MARK_RE.sub("", desc).strip()
 
 
 def _observe_rows(observe_text):

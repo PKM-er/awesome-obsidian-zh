@@ -15,6 +15,8 @@ Recommend the official path first; BRAT and manual install are fallbacks.
 Use when `plugin_id` is empty, the entry is `in_registry: false`, or the user
 needs a beta/nightly build.
 
+In the README those rows carry a `[BRAT]` marker.
+
 1. Install **BRAT** (Obsidian42 - BRAT) from the community store.
 2. Command palette → "BRAT: Add a beta plugin for testing".
 3. Paste the `owner/repo` from the index; confirm.
