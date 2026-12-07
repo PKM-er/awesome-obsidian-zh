@@ -1362,6 +1362,19 @@ def _fetch_raw_readme(repo):
     return ""
 
 
+def _fetch_manifest_desktop_only(repo):
+    """Read isDesktopOnly from raw manifest.json without spending API quota."""
+    raw = _fetch_raw_file(repo, "manifest.json")
+    if not raw:
+        return None
+    try:
+        data = json.loads(raw)
+    except Exception:
+        return None
+    val = data.get("isDesktopOnly") if isinstance(data, dict) else None
+    return val if isinstance(val, bool) else None
+
+
 def detect_zh_support(repo):
     try:
         locale_path, zh_readme_path, tree_ok = _scan_repo_tree_for_zh(repo)
@@ -1394,9 +1407,14 @@ def _zh_worker(repo, cache_entry, force=False):
         return repo, entry
     zh, evidence, cjk = detect_zh_support(repo)
     meta = repo_meta(repo) or {}
+    desktop_only = _fetch_manifest_desktop_only(repo)
+    if desktop_only is None and "desktop_only" in entry:
+        desktop_only = entry["desktop_only"]
     entry.update({
         "zh": zh, "zh_evidence": evidence, "zh_cjk": cjk,
-        "stars": meta.get("stars", 0) or 0, "checked_at": utcnow().isoformat(),
+        "stars": meta.get("stars", 0) or 0,
+        "desktop_only": desktop_only,
+        "checked_at": utcnow().isoformat(),
     })
     return repo, entry
 
@@ -1498,6 +1516,11 @@ def export_plugins_json(refresh_zh=False):
         if not ym:
             m = FRESHNESS_DATE_RE.search(row["line"])
             ym = m.group(1) if m else ""
+        desktop_only = zh.get("desktop_only")
+        if desktop_only is None:
+            prev_desktop = old_by_repo.get(row["repo"].lower(), {}).get("desktop_only")
+            if isinstance(prev_desktop, bool):
+                desktop_only = prev_desktop
         category = row["section"] or "未分类"
         if category != OBSERVE_SECTION_LABEL and category not in categories:
             categories.append(category)
@@ -1516,12 +1539,15 @@ def export_plugins_json(refresh_zh=False):
             "zh_evidence": zh_evidence,
             "in_registry": in_registry,
             "plugin_id": plugin_id,
+            "desktop_only": desktop_only,
         })
 
     counts = {"plugins": len(plugins), "categories": len(categories)}
     for tier in ZH_TIERS:
         counts[f"zh_{tier}"] = sum(1 for p in plugins if p["zh"] == tier)
     counts["in_registry"] = sum(1 for p in plugins if p["in_registry"])
+    counts["mobile_ready"] = sum(1 for p in plugins if p["desktop_only"] is False)
+    counts["desktop_only"] = sum(1 for p in plugins if p["desktop_only"] is True)
     capability_counts = {cap: sum(1 for p in plugins if cap in p["capabilities"]) for cap in CAPABILITY_LABELS}
     capability_keywords = {
         cap: {"cjk": list(cjk), "ascii": list(ascii_terms)}

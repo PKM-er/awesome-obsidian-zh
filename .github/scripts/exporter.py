@@ -101,7 +101,7 @@ def validate_plugins_json(path=PLUGINS_JSON):
     required = {
         "name", "repo", "author", "category", "tier", "description",
         "capabilities", "updated", "archived", "stale", "stars",
-        "zh", "zh_evidence", "in_registry", "plugin_id",
+        "zh", "zh_evidence", "in_registry", "plugin_id", "desktop_only",
     }
     bad_dirs = {"node_modules", "dist", "build", "vendor", ".obsidian"}
     for i, p in enumerate(plugins):
@@ -111,6 +111,8 @@ def validate_plugins_json(path=PLUGINS_JSON):
             continue
         if not isinstance(p["capabilities"], list):
             issues.append(f"{path} entry {i} capabilities not list")
+        if p["desktop_only"] is not None and not isinstance(p["desktop_only"], bool):
+            issues.append(f"{path} entry {i} bad desktop_only: {p['desktop_only']!r}")
         upd = p["updated"]
         if upd and not re.fullmatch(r"\d{4}-\d{2}", upd):
             issues.append(f"{path} entry {i} bad updated: {upd!r}")

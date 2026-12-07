@@ -663,6 +663,59 @@ class TestRecommendScript(unittest.TestCase):
             self.assertEqual(payload["plugins"][0]["zh"], "ui")
             self.assertEqual(payload["plugins"][0]["zh_evidence"], "curated: 原生中文界面")
 
+    def test_mobile_filters_and_audit_report(self):
+        audit_path = os.path.join(
+            REPO_ROOT, "skills", "awesome-obsidian-plugins", "scripts", "audit.py"
+        )
+        audit_spec = importlib.util.spec_from_file_location("awesome_audit", audit_path)
+        audit_mod = importlib.util.module_from_spec(audit_spec)
+        assert audit_spec and audit_spec.loader
+        audit_spec.loader.exec_module(audit_mod)
+
+        index_with_platform = {
+            "capability_labels": {"sync": "同步备份", "writing": "写作辅助"},
+            "capability_keywords": RECOMMEND_INDEX["capability_keywords"],
+            "plugins": [
+                {**RECOMMEND_INDEX["plugins"][0], "desktop_only": False},
+                {**RECOMMEND_INDEX["plugins"][1], "desktop_only": True},
+                {**RECOMMEND_INDEX["plugins"][2], "desktop_only": False},
+                {**RECOMMEND_INDEX["plugins"][3], "desktop_only": False},
+                {**RECOMMEND_INDEX["plugins"][4], "desktop_only": False},
+            ],
+        }
+
+        buf = io.StringIO()
+        with (
+            mock.patch.object(find_mod, "load_index", return_value=index_with_platform),
+            redirect_stdout(buf),
+        ):
+            rc = find_mod.main(["同步", "--mobile", "--json"])
+        self.assertEqual(rc, 0)
+        find_names = [p["name"] for p in json.loads(buf.getvalue())["plugins"]]
+        self.assertNotIn("Nutstore Sync", find_names)
+        self.assertIn("LiveSync", find_names)
+
+        buf2 = io.StringIO()
+        with (
+            mock.patch.object(rec.find, "load_index", return_value=index_with_platform),
+            redirect_stdout(buf2),
+        ):
+            rc2 = rec.main(["--need", "手机上同步笔记", "--json"])
+        self.assertEqual(rc2, 0)
+        rec_names = [p["name"] for p in json.loads(buf2.getvalue())["results"]]
+        self.assertNotIn("Nutstore Sync", rec_names)
+
+        report = audit_mod.audit(
+            ["obsidian-livesync", "lan-sync", "old-sync", "templater-obsidian"],
+            data=index_with_platform,
+        )
+        self.assertEqual(report["summary"]["total_installed"], 4)
+        self.assertEqual(report["summary"]["matched_curated"], 3)
+        self.assertEqual(report["summary"]["unlisted_count"], 1)
+        self.assertEqual(report["summary"]["risk_count"], 1)
+        self.assertEqual(report["summary"]["overlap_count"], 1)
+        self.assertEqual(report["unlisted"], ["templater-obsidian"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -166,6 +166,11 @@
           <option value="ui">自带中文界面</option>
           <option value="ui_docs">中文界面或文档</option>
         </select>
+        <select id="platform">
+          <option value="all">全部平台</option>
+          <option value="mobile">支持移动端（排除仅桌面端）</option>
+          <option value="mobile_verified">已核验支持移动端</option>
+        </select>
         <select id="category">
           <option value="all">全部分类</option>
         </select>
@@ -190,7 +195,7 @@
     const ZH_SCORE = { ui: 3, docs: 2, listed: 1, unknown: 0 };
     const ZH_TEXT = { ui: "自带中文界面", docs: "中文文档", listed: "仅收录", unknown: "未核验" };
 
-    const state = { data: null, q: "", tier: "all", zh: "all", category: "all", sort: "rank", cap: "" };
+    const state = { data: null, q: "", tier: "all", zh: "all", platform: "all", category: "all", sort: "rank", cap: "" };
     const $ = (id) => document.getElementById(id);
 
     function esc(s) {
@@ -232,6 +237,8 @@
         if (state.tier !== "all" && p.tier !== state.tier) return false;
         if (state.zh === "ui" && p.zh !== "ui") return false;
         if (state.zh === "ui_docs" && p.zh !== "ui" && p.zh !== "docs") return false;
+        if (state.platform === "mobile" && p.desktop_only === true) return false;
+        if (state.platform === "mobile_verified" && p.desktop_only !== false) return false;
         if (state.category !== "all" && p.category !== state.category) return false;
         if (state.cap && !(p.capabilities || []).includes(state.cap)) return false;
         if (terms.length) {
@@ -248,7 +255,7 @@
         return rankScore(b) - rankScore(a);
       });
 
-      const hasFilter = state.q || state.tier !== "all" || state.zh !== "all" || state.category !== "all" || state.cap;
+      const hasFilter = state.q || state.tier !== "all" || state.zh !== "all" || state.platform !== "all" || state.category !== "all" || state.cap;
       $("resetBtn").style.display = hasFilter ? "inline-block" : "none";
       $("resultCount").textContent = `共匹配 ${list.length} / ${state.data.plugins.length} 个插件`;
 
@@ -263,6 +270,7 @@
         const zhTitle = p.zh_evidence ? ` title="${esc(p.zh_evidence)}"` : "";
         const caps = (p.capabilities || []).slice(0, 3).map((c) => `<span class="badge badge-cap">${esc(labels[c] || c)}</span>`).join("");
         const observeBadge = p.tier === "observe" ? `<span class="badge badge-observe">观察区</span>` : "";
+        const platformBadge = p.desktop_only === true ? `<span class="badge badge-cap">仅桌面端</span>` : (p.desktop_only === false ? `<span class="badge badge-cap">支持移动端</span>` : "");
         const installHtml = p.in_registry && p.plugin_id
           ? `<a class="install-btn" href="obsidian://show-plugin?id=${encodeURIComponent(p.plugin_id)}">在 Obsidian 中安装</a>`
           : `<button class="install-btn secondary" type="button" data-copy="${esc(p.repo)}">复制 BRAT 地址</button>`;
@@ -276,7 +284,7 @@
               <span class="badge ${zhClass}"${zhTitle}>${ZH_TEXT[p.zh] || esc(p.zh)}</span>
             </div>
             <p class="desc">${esc(p.description)}</p>
-            <div class="badges">${observeBadge}${caps}</div>
+            <div class="badges">${observeBadge}${platformBadge}${caps}</div>
             <div class="card-foot">
               <span>★ ${p.stars || 0} · ${esc(p.updated || "未知")} 更新</span>
               ${installHtml}
@@ -327,11 +335,12 @@
     $("q").addEventListener("input", (e) => { state.q = e.target.value; renderList(); });
     $("tier").addEventListener("change", (e) => { state.tier = e.target.value; renderList(); });
     $("zh").addEventListener("change", (e) => { state.zh = e.target.value; renderList(); });
+    $("platform").addEventListener("change", (e) => { state.platform = e.target.value; renderList(); });
     $("category").addEventListener("change", (e) => { state.category = e.target.value; renderList(); });
     $("sort").addEventListener("change", (e) => { state.sort = e.target.value; renderList(); });
     $("resetBtn").addEventListener("click", () => {
-      state.q = ""; state.tier = "all"; state.zh = "all"; state.category = "all"; state.cap = "";
-      $("q").value = ""; $("tier").value = "all"; $("zh").value = "all"; $("category").value = "all";
+      state.q = ""; state.tier = "all"; state.zh = "all"; state.platform = "all"; state.category = "all"; state.cap = "";
+      $("q").value = ""; $("tier").value = "all"; $("zh").value = "all"; $("platform").value = "all"; $("category").value = "all";
       renderChips();
       renderList();
     });

@@ -19,8 +19,9 @@ fallback, not the default.
 python scripts/recommend.py --ask                     # the two questions to ask on cold start
 python scripts/recommend.py --need "手机上同步笔记" --prefer zh
 python scripts/recommend.py --need "手机上同步笔记" --installed-file /path/to/vault/.obsidian/community-plugins.json
-python scripts/recommend.py --need "看板" --exclude "obsidian-kanban,Thino"
-python scripts/find.py 看板                            # keyword/category browsing
+python scripts/recommend.py --need "看板" --mobile --exclude "obsidian-kanban,Thino"
+python scripts/audit.py --installed-file /path/to/vault/.obsidian/community-plugins.json
+python scripts/find.py 看板 --mobile                   # keyword/category browsing (exclude desktop-only)
 python scripts/find.py 同步 --zh ui,docs --limit 3
 python scripts/find.py --category 任务与日程管理
 python scripts/find.py 搜索 --json

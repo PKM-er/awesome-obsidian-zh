@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:45:15+00:00",
+  "generated_at": "2026-12-07T09:01:15+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
@@ -11,7 +11,9 @@
     "zh_docs": 311,
     "zh_listed": 33,
     "zh_unknown": 0,
-    "in_registry": 423
+    "in_registry": 423,
+    "mobile_ready": 0,
+    "desktop_only": 0
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -556,7 +558,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "bucket-sidebar"
+      "plugin_id": "bucket-sidebar",
+      "desktop_only": null
     },
     {
       "name": "Vault Workbench",
@@ -575,7 +578,8 @@
       "zh": "docs",
       "zh_evidence": "README_ZH.md",
       "in_registry": true,
-      "plugin_id": "vault-workbench"
+      "plugin_id": "vault-workbench",
+      "desktop_only": null
     },
     {
       "name": "SmoothCursor",
@@ -594,7 +598,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "smooth-cursor"
+      "plugin_id": "smooth-cursor",
+      "desktop_only": null
     },
     {
       "name": "Note Toolbar",
@@ -614,7 +619,8 @@
       "zh": "ui",
       "zh_evidence": "src/I18n/gallery/zh-CN.json",
       "in_registry": true,
-      "plugin_id": "note-toolbar"
+      "plugin_id": "note-toolbar",
+      "desktop_only": null
     },
     {
       "name": "Grid Explorer",
@@ -633,7 +639,8 @@
       "zh": "ui",
       "zh_evidence": "src/translations/zh-TW.ts",
       "in_registry": true,
-      "plugin_id": "gridexplorer"
+      "plugin_id": "gridexplorer",
+      "desktop_only": null
     },
     {
       "name": "ParaFlow",
@@ -652,7 +659,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "paraflow"
+      "plugin_id": "paraflow",
+      "desktop_only": null
     },
     {
       "name": "Quiet Outline",
@@ -672,7 +680,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/locale/zh-TW.ts",
       "in_registry": true,
-      "plugin_id": "obsidian-quiet-outline"
+      "plugin_id": "obsidian-quiet-outline",
+      "desktop_only": null
     },
     {
       "name": "Nav Dock",
@@ -691,7 +700,8 @@
       "zh": "docs",
       "zh_evidence": "README_ZH.md",
       "in_registry": true,
-      "plugin_id": "nav-dock"
+      "plugin_id": "nav-dock",
+      "desktop_only": null
     },
     {
       "name": "EzIndex",
@@ -710,7 +720,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "ezindex"
+      "plugin_id": "ezindex",
+      "desktop_only": null
     },
     {
       "name": "Aio Explorer",
@@ -729,7 +740,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "aio-explorer"
+      "plugin_id": "aio-explorer",
+      "desktop_only": null
     },
     {
       "name": "Super Table",
@@ -749,7 +761,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "super-table"
+      "plugin_id": "super-table",
+      "desktop_only": null
     },
     {
       "name": "ReadEase",
@@ -769,7 +782,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "readease"
+      "plugin_id": "readease",
+      "desktop_only": null
     },
     {
       "name": "Drawio Preview",
@@ -788,7 +802,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "drawio-preview"
+      "plugin_id": "drawio-preview",
+      "desktop_only": null
     },
     {
       "name": "Floating TOC",
@@ -807,7 +822,8 @@
       "zh": "ui",
       "zh_evidence": "src/translations/locale/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "floating-toc"
+      "plugin_id": "floating-toc",
+      "desktop_only": null
     },
     {
       "name": "Desktop Stickies",
@@ -827,7 +843,8 @@
       "zh": "docs",
       "zh_evidence": "README_cn.md",
       "in_registry": true,
-      "plugin_id": "desktop-stickies"
+      "plugin_id": "desktop-stickies",
+      "desktop_only": null
     },
     {
       "name": "Any Viewer",
@@ -846,7 +863,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "any-viewer"
+      "plugin_id": "any-viewer",
+      "desktop_only": null
     },
     {
       "name": "cm-chs-patch",
@@ -865,7 +883,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "cm-chs-patch"
+      "plugin_id": "cm-chs-patch",
+      "desktop_only": null
     },
     {
       "name": "gogoga Table",
@@ -886,7 +905,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "gogoga-table"
+      "plugin_id": "gogoga-table",
+      "desktop_only": null
     },
     {
       "name": "HomePulse",
@@ -906,7 +926,8 @@
       "zh": "docs",
       "zh_evidence": "README_ZH.md",
       "in_registry": true,
-      "plugin_id": "homepulse"
+      "plugin_id": "homepulse",
+      "desktop_only": null
     },
     {
       "name": "Zone Scroll Zoom",
@@ -926,7 +947,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-CN.json",
       "in_registry": true,
-      "plugin_id": "zone-scroll-zoom"
+      "plugin_id": "zone-scroll-zoom",
+      "desktop_only": null
     },
     {
       "name": "Fuzzy Chinese Pinyin",
@@ -946,7 +968,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "Mapdown",
@@ -968,7 +991,8 @@
       "zh": "docs",
       "zh_evidence": "Readme-zh.md",
       "in_registry": true,
-      "plugin_id": "mapdown"
+      "plugin_id": "mapdown",
+      "desktop_only": null
     },
     {
       "name": "Keyword Decorator",
@@ -988,7 +1012,8 @@
       "zh": "docs",
       "zh_evidence": "README-zh.md",
       "in_registry": true,
-      "plugin_id": "keyword-decorator"
+      "plugin_id": "keyword-decorator",
+      "desktop_only": null
     },
     {
       "name": "Text Finder",
@@ -1008,7 +1033,8 @@
       "zh": "docs",
       "zh_evidence": "README-zh_CN.md",
       "in_registry": true,
-      "plugin_id": "text-finder"
+      "plugin_id": "text-finder",
+      "desktop_only": null
     },
     {
       "name": "Visual Math",
@@ -1027,7 +1053,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "visual-math-editor"
+      "plugin_id": "visual-math-editor",
+      "desktop_only": null
     },
     {
       "name": "Collate",
@@ -1046,7 +1073,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "bigao"
+      "plugin_id": "bigao",
+      "desktop_only": null
     },
     {
       "name": "Desk Lamp",
@@ -1066,7 +1094,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "desklamp"
+      "plugin_id": "desklamp",
+      "desktop_only": null
     },
     {
       "name": "HandNote",
@@ -1086,7 +1115,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "handnote"
+      "plugin_id": "handnote",
+      "desktop_only": null
     },
     {
       "name": "Editing Toolbar",
@@ -1105,7 +1135,8 @@
       "zh": "ui",
       "zh_evidence": "src/translations/locale/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "editing-toolbar"
+      "plugin_id": "editing-toolbar",
+      "desktop_only": null
     },
     {
       "name": "Best Mermaid",
@@ -1126,7 +1157,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "best-mermaid"
+      "plugin_id": "best-mermaid",
+      "desktop_only": null
     },
     {
       "name": "Formula Library",
@@ -1148,7 +1180,8 @@
       "zh": "docs",
       "zh_evidence": "README-cn.md",
       "in_registry": true,
-      "plugin_id": "formula-library"
+      "plugin_id": "formula-library",
+      "desktop_only": null
     },
     {
       "name": "Easy Typing",
@@ -1168,7 +1201,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/locale/zh-CN.ts",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "Zhongwen Block",
@@ -1188,7 +1222,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "zhongwen-block"
+      "plugin_id": "zhongwen-block",
+      "desktop_only": null
     },
     {
       "name": "Better Search Result Views",
@@ -1209,7 +1244,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "better-search-result-views"
+      "plugin_id": "better-search-result-views",
+      "desktop_only": null
     },
     {
       "name": "Any Block",
@@ -1228,7 +1264,8 @@
       "zh": "ui",
       "zh_evidence": "src/ABConverter/locales/zh-cn.ts",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "With Keyline",
@@ -1248,7 +1285,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "with-keyline"
+      "plugin_id": "with-keyline",
+      "desktop_only": null
     },
     {
       "name": "Syntax Palette",
@@ -1268,7 +1306,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "syntax-palette"
+      "plugin_id": "syntax-palette",
+      "desktop_only": null
     },
     {
       "name": "Hierarchy Navigator",
@@ -1287,7 +1326,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "hierarchy-navigator"
+      "plugin_id": "hierarchy-navigator",
+      "desktop_only": null
     },
     {
       "name": "Text Reference",
@@ -1307,7 +1347,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "text-reference"
+      "plugin_id": "text-reference",
+      "desktop_only": null
     },
     {
       "name": "Tag Graph",
@@ -1327,7 +1368,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "tag-graph"
+      "plugin_id": "tag-graph",
+      "desktop_only": null
     },
     {
       "name": "Vault Orrery",
@@ -1347,7 +1389,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "vault-orrery"
+      "plugin_id": "vault-orrery",
+      "desktop_only": null
     },
     {
       "name": "Close and Switch to Recent Tab",
@@ -1366,7 +1409,8 @@
       "zh": "docs",
       "zh_evidence": "README-ZH.md",
       "in_registry": true,
-      "plugin_id": "close-and-switch-to-recent-tab"
+      "plugin_id": "close-and-switch-to-recent-tab",
+      "desktop_only": null
     },
     {
       "name": "WebNovel Assistant",
@@ -1389,7 +1433,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-CN.json",
       "in_registry": true,
-      "plugin_id": "web-novel-assistant"
+      "plugin_id": "web-novel-assistant",
+      "desktop_only": null
     },
     {
       "name": "AntV Infographic",
@@ -1408,7 +1453,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/locale/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "antv-infographic-plus"
+      "plugin_id": "antv-infographic-plus",
+      "desktop_only": null
     },
     {
       "name": "Link Peek",
@@ -1430,7 +1476,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "link-peek"
+      "plugin_id": "link-peek",
+      "desktop_only": null
     },
     {
       "name": "Tab Tray",
@@ -1449,7 +1496,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "tab-tray"
+      "plugin_id": "tab-tray",
+      "desktop_only": null
     },
     {
       "name": "Tab Groups",
@@ -1468,7 +1516,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-tw.json",
       "in_registry": true,
-      "plugin_id": "tab-groups"
+      "plugin_id": "tab-groups",
+      "desktop_only": null
     },
     {
       "name": "Awesome Brain Manager",
@@ -1487,7 +1536,8 @@
       "zh": "ui",
       "zh_evidence": "apps/obsidian-plugin/src/locale/zh-cn.ts",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "Harbor Tab",
@@ -1507,7 +1557,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "harbor-tab"
+      "plugin_id": "harbor-tab",
+      "desktop_only": null
     },
     {
       "name": "Vault Curate",
@@ -1527,7 +1578,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-TW.md",
       "in_registry": true,
-      "plugin_id": "vault-curate"
+      "plugin_id": "vault-curate",
+      "desktop_only": null
     },
     {
       "name": "Thought Navigator",
@@ -1548,7 +1600,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/locale/zh.ts",
       "in_registry": true,
-      "plugin_id": "thought-navigator"
+      "plugin_id": "thought-navigator",
+      "desktop_only": null
     },
     {
       "name": "Rich Search",
@@ -1568,7 +1621,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "rich-search"
+      "plugin_id": "rich-search",
+      "desktop_only": null
     },
     {
       "name": "iJipu",
@@ -1587,7 +1641,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "ijipu"
+      "plugin_id": "ijipu",
+      "desktop_only": null
     },
     {
       "name": "Update Relative Links",
@@ -1606,7 +1661,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "update-relative-links"
+      "plugin_id": "update-relative-links",
+      "desktop_only": null
     },
     {
       "name": "Easy Bookkeeping",
@@ -1627,7 +1683,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh-CN.md",
       "in_registry": true,
-      "plugin_id": "easy-bookkeeping"
+      "plugin_id": "easy-bookkeeping",
+      "desktop_only": null
     },
     {
       "name": "Today Sidebar",
@@ -1647,7 +1704,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "ctz-today-sidebar"
+      "plugin_id": "ctz-today-sidebar",
+      "desktop_only": null
     },
     {
       "name": "Lunar Calendar",
@@ -1666,7 +1724,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "chinese-calendar"
+      "plugin_id": "chinese-calendar",
+      "desktop_only": null
     },
     {
       "name": "Class Timetable",
@@ -1686,7 +1745,8 @@
       "zh": "ui",
       "zh_evidence": "curated: 界面支持中文",
       "in_registry": true,
-      "plugin_id": "class-timetable"
+      "plugin_id": "class-timetable",
+      "desktop_only": null
     },
     {
       "name": "Hans Kanban",
@@ -1708,7 +1768,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-TW.ts",
       "in_registry": true,
-      "plugin_id": "hans-kanban"
+      "plugin_id": "hans-kanban",
+      "desktop_only": null
     },
     {
       "name": "Calendar Panel",
@@ -1728,7 +1789,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "calendar-panel"
+      "plugin_id": "calendar-panel",
+      "desktop_only": null
     },
     {
       "name": "Tideline",
@@ -1748,7 +1810,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "tideline"
+      "plugin_id": "tideline",
+      "desktop_only": null
     },
     {
       "name": "Thino (Formerly Memos)",
@@ -1767,7 +1830,8 @@
       "zh": "ui",
       "zh_evidence": "curated: 原生中文界面",
       "in_registry": true,
-      "plugin_id": "obsidian-memos"
+      "plugin_id": "obsidian-memos",
+      "desktop_only": null
     },
     {
       "name": "Planfold",
@@ -1786,7 +1850,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "planfold"
+      "plugin_id": "planfold",
+      "desktop_only": null
     },
     {
       "name": "Task Genius",
@@ -1805,7 +1870,8 @@
       "zh": "ui",
       "zh_evidence": "i18n/zh-cn.json",
       "in_registry": true,
-      "plugin_id": "obsidian-task-progress-bar"
+      "plugin_id": "obsidian-task-progress-bar",
+      "desktop_only": null
     },
     {
       "name": "A-Home",
@@ -1824,7 +1890,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "a-home"
+      "plugin_id": "a-home",
+      "desktop_only": null
     },
     {
       "name": "Journal Partner",
@@ -1846,7 +1913,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "journal-partner"
+      "plugin_id": "journal-partner",
+      "desktop_only": null
     },
     {
       "name": "Progressbar",
@@ -1865,7 +1933,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "progressbar"
+      "plugin_id": "progressbar",
+      "desktop_only": null
     },
     {
       "name": "Media Marker",
@@ -1884,7 +1953,8 @@
       "zh": "docs",
       "zh_evidence": "README_CN.md",
       "in_registry": true,
-      "plugin_id": "media-marker"
+      "plugin_id": "media-marker",
+      "desktop_only": null
     },
     {
       "name": "Qiaomu Audio",
@@ -1906,7 +1976,8 @@
       "zh": "docs",
       "zh_evidence": "README_ZH.md",
       "in_registry": true,
-      "plugin_id": "qiaomu-audio"
+      "plugin_id": "qiaomu-audio",
+      "desktop_only": null
     },
     {
       "name": "Cozy Read Aloud",
@@ -1929,7 +2000,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "note-reader-cosyvoice"
+      "plugin_id": "note-reader-cosyvoice",
+      "desktop_only": null
     },
     {
       "name": "Attachmenter",
@@ -1949,7 +2021,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-Hans.ts",
       "in_registry": true,
-      "plugin_id": "attachmenter"
+      "plugin_id": "attachmenter",
+      "desktop_only": null
     },
     {
       "name": "Image Toolkit",
@@ -1969,7 +2042,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/locale/zh-cn.ts",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "Pick Me",
@@ -1988,7 +2062,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "pickme"
+      "plugin_id": "pickme",
+      "desktop_only": null
     },
     {
       "name": "Penbook Notes",
@@ -2008,7 +2083,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "penbook"
+      "plugin_id": "penbook",
+      "desktop_only": null
     },
     {
       "name": "Emo Uploader",
@@ -2027,7 +2103,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/locale/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "emo-uploader"
+      "plugin_id": "emo-uploader",
+      "desktop_only": null
     },
     {
       "name": "Codian",
@@ -2046,7 +2123,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-CN.json",
       "in_registry": true,
-      "plugin_id": "codianz"
+      "plugin_id": "codianz",
+      "desktop_only": null
     },
     {
       "name": "LingXi1949",
@@ -2065,7 +2143,8 @@
       "zh": "ui",
       "zh_evidence": "packages/obsidian-plugin/src/i18n/locales/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "lingxi-bridge"
+      "plugin_id": "lingxi-bridge",
+      "desktop_only": null
     },
     {
       "name": "ICAP Learning Agent",
@@ -2086,7 +2165,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "icap-agent"
+      "plugin_id": "icap-agent",
+      "desktop_only": null
     },
     {
       "name": "EVC Team Relay MCP",
@@ -2105,7 +2185,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "Harness Like",
@@ -2124,7 +2205,8 @@
       "zh": "ui",
       "zh_evidence": "apps/plugin/src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "harness-like"
+      "plugin_id": "harness-like",
+      "desktop_only": null
     },
     {
       "name": "Pimate",
@@ -2144,7 +2226,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "pimate"
+      "plugin_id": "pimate",
+      "desktop_only": null
     },
     {
       "name": "Agent Review",
@@ -2164,7 +2247,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "agent-review"
+      "plugin_id": "agent-review",
+      "desktop_only": null
     },
     {
       "name": "YOLO",
@@ -2185,7 +2269,8 @@
       "zh": "ui",
       "zh_evidence": "modules/learning/src/i18n/zh.ts",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "DSH Math Notes Assistant",
@@ -2205,7 +2290,8 @@
       "zh": "ui",
       "zh_evidence": "locale/zh.json",
       "in_registry": true,
-      "plugin_id": "dsh-math-assistant"
+      "plugin_id": "dsh-math-assistant",
+      "desktop_only": null
     },
     {
       "name": "Chinese Market",
@@ -2228,7 +2314,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "chinese-plugin-market"
+      "plugin_id": "chinese-plugin-market",
+      "desktop_only": null
     },
     {
       "name": "Better Canvas",
@@ -2251,7 +2338,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "better-canvas"
+      "plugin_id": "better-canvas",
+      "desktop_only": null
     },
     {
       "name": "Cobrain",
@@ -2271,7 +2359,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "cobrain"
+      "plugin_id": "cobrain",
+      "desktop_only": null
     },
     {
       "name": "Skill Switchboard",
@@ -2290,7 +2379,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "skill-switchboard"
+      "plugin_id": "skill-switchboard",
+      "desktop_only": null
     },
     {
       "name": "HiLighter",
@@ -2313,7 +2403,8 @@
       "zh": "docs",
       "zh_evidence": "docs/README_ZH.md",
       "in_registry": true,
-      "plugin_id": "hilighter"
+      "plugin_id": "hilighter",
+      "desktop_only": null
     },
     {
       "name": "Claude Studio",
@@ -2333,7 +2424,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh.ts",
       "in_registry": true,
-      "plugin_id": "claude-studio"
+      "plugin_id": "claude-studio",
+      "desktop_only": null
     },
     {
       "name": "Trans-Hub Localizer",
@@ -2354,7 +2446,8 @@
       "zh": "ui",
       "zh_evidence": "curated: 原生中文界面",
       "in_registry": true,
-      "plugin_id": "trans-hub-plugin-localizer"
+      "plugin_id": "trans-hub-plugin-localizer",
+      "desktop_only": null
     },
     {
       "name": "Tars",
@@ -2373,7 +2466,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/locale/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "tars"
+      "plugin_id": "tars",
+      "desktop_only": null
     },
     {
       "name": "Vault Coach",
@@ -2394,7 +2488,8 @@
       "zh": "docs",
       "zh_evidence": "README_CN.md",
       "in_registry": true,
-      "plugin_id": "vault-coach"
+      "plugin_id": "vault-coach",
+      "desktop_only": null
     },
     {
       "name": "Claudian Plus",
@@ -2413,7 +2508,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-CN.json",
       "in_registry": true,
-      "plugin_id": "claudian-plus"
+      "plugin_id": "claudian-plus",
+      "desktop_only": null
     },
     {
       "name": "AI Vault Assistant",
@@ -2433,7 +2529,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "ai-vault-assistant"
+      "plugin_id": "ai-vault-assistant",
+      "desktop_only": null
     },
     {
       "name": "Vault Agent",
@@ -2453,7 +2550,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "vault-agent"
+      "plugin_id": "vault-agent",
+      "desktop_only": null
     },
     {
       "name": "bz Reader",
@@ -2474,7 +2572,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-tw.ts",
       "in_registry": true,
-      "plugin_id": "bz-reader"
+      "plugin_id": "bz-reader",
+      "desktop_only": null
     },
     {
       "name": "bz Review",
@@ -2496,7 +2595,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "bz-review"
+      "plugin_id": "bz-review",
+      "desktop_only": null
     },
     {
       "name": "claudian",
@@ -2516,7 +2616,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-CN.json",
       "in_registry": true,
-      "plugin_id": "realclaudian"
+      "plugin_id": "realclaudian",
+      "desktop_only": null
     },
     {
       "name": "Canvas Smart Paste",
@@ -2536,7 +2637,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "canvas-smart-paste"
+      "plugin_id": "canvas-smart-paste",
+      "desktop_only": null
     },
     {
       "name": "Notes to HTML Pages",
@@ -2558,7 +2660,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "notes-to-html-pages"
+      "plugin_id": "notes-to-html-pages",
+      "desktop_only": null
     },
     {
       "name": "Wechat Public Platform",
@@ -2579,7 +2682,8 @@
       "zh": "docs",
       "zh_evidence": "README-zh.md",
       "in_registry": true,
-      "plugin_id": "wechat-public-platform"
+      "plugin_id": "wechat-public-platform",
+      "desktop_only": null
     },
     {
       "name": "ZotLit",
@@ -2600,7 +2704,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "zotlit"
+      "plugin_id": "zotlit",
+      "desktop_only": null
     },
     {
       "name": "AI Linzi",
@@ -2623,7 +2728,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "ai-linzi"
+      "plugin_id": "ai-linzi",
+      "desktop_only": null
     },
     {
       "name": "MeshSync",
@@ -2643,7 +2749,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "mesh-sync"
+      "plugin_id": "mesh-sync",
+      "desktop_only": null
     },
     {
       "name": "Synology QuickSync",
@@ -2662,7 +2769,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "synology-quicksync"
+      "plugin_id": "synology-quicksync",
+      "desktop_only": null
     },
     {
       "name": "Flomo ZIP Import",
@@ -2684,7 +2792,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "flomo-zip-import"
+      "plugin_id": "flomo-zip-import",
+      "desktop_only": null
     },
     {
       "name": "WP Publisher",
@@ -2704,7 +2813,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-cn.json",
       "in_registry": true,
-      "plugin_id": "wp-publisher"
+      "plugin_id": "wp-publisher",
+      "desktop_only": null
     },
     {
       "name": "Citekey Import Bridge",
@@ -2723,7 +2833,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "citekey-import-bridge"
+      "plugin_id": "citekey-import-bridge",
+      "desktop_only": null
     },
     {
       "name": "Dedao KB Sync",
@@ -2743,7 +2854,8 @@
       "zh": "docs",
       "zh_evidence": "README_ZH.md",
       "in_registry": true,
-      "plugin_id": "dedao-kb-sync"
+      "plugin_id": "dedao-kb-sync",
+      "desktop_only": null
     },
     {
       "name": "LUMI Sync",
@@ -2765,7 +2877,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "lumi-sync"
+      "plugin_id": "lumi-sync",
+      "desktop_only": null
     },
     {
       "name": "Wucai",
@@ -2785,7 +2898,8 @@
       "zh": "ui",
       "zh_evidence": "curated: 原生中文界面",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "YPP Book Shelf",
@@ -2806,7 +2920,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "ypp-book-shelf"
+      "plugin_id": "ypp-book-shelf",
+      "desktop_only": null
     },
     {
       "name": "Enhancing Export",
@@ -2826,7 +2941,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/zh-CN.ts",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "WeLink",
@@ -2845,7 +2961,8 @@
       "zh": "docs",
       "zh_evidence": "README_CN.md",
       "in_registry": true,
-      "plugin_id": "welink"
+      "plugin_id": "welink",
+      "desktop_only": null
     },
     {
       "name": "Bi Ji Tong Bu",
@@ -2865,7 +2982,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "wechat-note-helper"
+      "plugin_id": "wechat-note-helper",
+      "desktop_only": null
     },
     {
       "name": "Nutstore Sync",
@@ -2884,7 +3002,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh.json",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "Zisuzi-Weread-MP",
@@ -2906,7 +3025,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "zisuzi-weread-mp"
+      "plugin_id": "zisuzi-weread-mp",
+      "desktop_only": null
     },
     {
       "name": "360AI Cloud Sync",
@@ -2925,7 +3045,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "yunpan-sync"
+      "plugin_id": "yunpan-sync",
+      "desktop_only": null
     },
     {
       "name": "Dinox Sync",
@@ -2944,7 +3065,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "dinox-sync"
+      "plugin_id": "dinox-sync",
+      "desktop_only": null
     },
     {
       "name": "LAN Vault Sync",
@@ -2964,7 +3086,8 @@
       "zh": "docs",
       "zh_evidence": "README-zh.md",
       "in_registry": true,
-      "plugin_id": "lan-vault-sync"
+      "plugin_id": "lan-vault-sync",
+      "desktop_only": null
     },
     {
       "name": "Daoru",
@@ -2985,7 +3108,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "sun-daoru"
+      "plugin_id": "sun-daoru",
+      "desktop_only": null
     },
     {
       "name": "LiveSync",
@@ -3004,7 +3128,8 @@
       "zh": "docs",
       "zh_evidence": "README_cn.md",
       "in_registry": true,
-      "plugin_id": "obsidian-livesync"
+      "plugin_id": "obsidian-livesync",
+      "desktop_only": null
     },
     {
       "name": "Douban",
@@ -3024,7 +3149,8 @@
       "zh": "ui",
       "zh_evidence": "src/org/wanxp/lang/locale/zh-cn.ts",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "Messager",
@@ -3043,7 +3169,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "messager"
+      "plugin_id": "messager",
+      "desktop_only": null
     },
     {
       "name": "WeRead Plugin",
@@ -3063,7 +3190,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "obsidian-weread-plugin"
+      "plugin_id": "obsidian-weread-plugin",
+      "desktop_only": null
     },
     {
       "name": "Zhihu on Obsidian",
@@ -3084,7 +3212,8 @@
       "zh": "ui",
       "zh_evidence": "locales/zh-TW.ts",
       "in_registry": true,
-      "plugin_id": "zhihu"
+      "plugin_id": "zhihu",
+      "desktop_only": null
     },
     {
       "name": "MySecret",
@@ -3106,7 +3235,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh.ts",
       "in_registry": true,
-      "plugin_id": "mysecret"
+      "plugin_id": "mysecret",
+      "desktop_only": null
     },
     {
       "name": "Personal Assistant",
@@ -3125,7 +3255,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/pagelet/zh.json",
       "in_registry": true,
-      "plugin_id": "personal-assistant"
+      "plugin_id": "personal-assistant",
+      "desktop_only": null
     },
     {
       "name": "Download Pulse",
@@ -3146,7 +3277,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "plugin-pulse"
+      "plugin_id": "plugin-pulse",
+      "desktop_only": null
     },
     {
       "name": "Files Cooker",
@@ -3165,7 +3297,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "obsidian-file-cooker"
+      "plugin_id": "obsidian-file-cooker",
+      "desktop_only": null
     },
     {
       "name": "Bamboo Immortals",
@@ -3184,7 +3317,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "bamboo-immortals"
+      "plugin_id": "bamboo-immortals",
+      "desktop_only": null
     },
     {
       "name": "China BRAT",
@@ -3204,7 +3338,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "chinabrat"
+      "plugin_id": "chinabrat",
+      "desktop_only": null
     },
     {
       "name": "obsidian-i18n",
@@ -3224,7 +3359,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "obsidian-manager",
@@ -3243,7 +3379,8 @@
       "zh": "docs",
       "zh_evidence": "docs/README_CN.md",
       "in_registry": true,
-      "plugin_id": "better-plugins-manager"
+      "plugin_id": "better-plugins-manager",
+      "desktop_only": null
     },
     {
       "name": "Password Protection",
@@ -3262,7 +3399,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "password-protection"
+      "plugin_id": "password-protection",
+      "desktop_only": null
     },
     {
       "name": "Bring to Front",
@@ -3281,7 +3419,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "bring-to-front"
+      "plugin_id": "bring-to-front",
+      "desktop_only": null
     },
     {
       "name": "Content Library Dashboard",
@@ -3302,7 +3441,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "content-library-dashboard"
+      "plugin_id": "content-library-dashboard",
+      "desktop_only": null
     },
     {
       "name": "AindentPaper",
@@ -3322,7 +3462,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "aindentpaper"
+      "plugin_id": "aindentpaper",
+      "desktop_only": null
     },
     {
       "name": "Banxin Typography",
@@ -3343,7 +3484,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "banxin"
+      "plugin_id": "banxin",
+      "desktop_only": null
     },
     {
       "name": "LaTeX Autofill",
@@ -3365,7 +3507,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "MindFlow",
@@ -3384,7 +3527,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "mindflow"
+      "plugin_id": "mindflow",
+      "desktop_only": null
     },
     {
       "name": "MindTree",
@@ -3404,7 +3548,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "mindtree"
+      "plugin_id": "mindtree",
+      "desktop_only": null
     },
     {
       "name": "Foxycape PDF",
@@ -3423,7 +3568,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-TW.json",
       "in_registry": true,
-      "plugin_id": "foxycape-pdf"
+      "plugin_id": "foxycape-pdf",
+      "desktop_only": null
     },
     {
       "name": "MindCanvas",
@@ -3442,7 +3588,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "mindcanvas"
+      "plugin_id": "mindcanvas",
+      "desktop_only": null
     },
     {
       "name": "Advanced Mindmap",
@@ -3462,7 +3609,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "advanced-mindmap"
+      "plugin_id": "advanced-mindmap",
+      "desktop_only": null
     },
     {
       "name": "Link Mindmap",
@@ -3483,7 +3631,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "link-mindmap"
+      "plugin_id": "link-mindmap",
+      "desktop_only": null
     },
     {
       "name": "MarkMind",
@@ -3503,7 +3652,8 @@
       "zh": "ui",
       "zh_evidence": "curated: 内置中文界面",
       "in_registry": true,
-      "plugin_id": "obsidian-markmind"
+      "plugin_id": "obsidian-markmind",
+      "desktop_only": null
     },
     {
       "name": "Canvas Quick Mindmap",
@@ -3524,7 +3674,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "canvas-quick-mindmap"
+      "plugin_id": "canvas-quick-mindmap",
+      "desktop_only": null
     },
     {
       "name": "MindBraid",
@@ -3547,7 +3698,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "obmind"
+      "plugin_id": "obmind",
+      "desktop_only": null
     },
     {
       "name": "Mind Elixir Mindmap",
@@ -3567,7 +3719,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "mindelixir-mindmap"
+      "plugin_id": "mindelixir-mindmap",
+      "desktop_only": null
     },
     {
       "name": "Easy Text Highlighter",
@@ -3587,7 +3740,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-TW.md",
       "in_registry": true,
-      "plugin_id": "easy-text-highlighter"
+      "plugin_id": "easy-text-highlighter",
+      "desktop_only": null
     },
     {
       "name": "MindMap Studio",
@@ -3610,7 +3764,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "mindmap-studio"
+      "plugin_id": "mindmap-studio",
+      "desktop_only": null
     },
     {
       "name": "Canvas Mind Map",
@@ -3631,7 +3786,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "canvas-mind-map"
+      "plugin_id": "canvas-mind-map",
+      "desktop_only": null
     },
     {
       "name": "Vault Pet",
@@ -3652,7 +3808,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "vault-pet"
+      "plugin_id": "vault-pet",
+      "desktop_only": null
     },
     {
       "name": "Hans TW TTS",
@@ -3672,7 +3829,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-tw.ts",
       "in_registry": true,
-      "plugin_id": "tw-read-aloud"
+      "plugin_id": "tw-read-aloud",
+      "desktop_only": null
     },
     {
       "name": "Library",
@@ -3696,7 +3854,8 @@
       "zh": "ui",
       "zh_evidence": "curated: 界面和说明文档均有中文",
       "in_registry": true,
-      "plugin_id": "library"
+      "plugin_id": "library",
+      "desktop_only": null
     },
     {
       "name": "Chess Tree",
@@ -3715,7 +3874,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.json",
       "in_registry": true,
-      "plugin_id": "chess-tree"
+      "plugin_id": "chess-tree",
+      "desktop_only": null
     },
     {
       "name": "obsidian-xiangqi",
@@ -3734,7 +3894,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.json",
       "in_registry": true,
-      "plugin_id": "xiangqi"
+      "plugin_id": "xiangqi",
+      "desktop_only": null
     },
     {
       "name": "File Ignore",
@@ -3753,7 +3914,8 @@
       "zh": "docs",
       "zh_evidence": "README-zh.md",
       "in_registry": true,
-      "plugin_id": "file-ignore"
+      "plugin_id": "file-ignore",
+      "desktop_only": null
     },
     {
       "name": "Chinese Notes",
@@ -3773,7 +3935,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "plugin-zh-notes"
+      "plugin_id": "plugin-zh-notes",
+      "desktop_only": null
     },
     {
       "name": "Screenshot Selection",
@@ -3792,7 +3955,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "screenshot-selection"
+      "plugin_id": "screenshot-selection",
+      "desktop_only": null
     },
     {
       "name": "gogoga icons",
@@ -3811,7 +3975,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "gogoga-icons"
+      "plugin_id": "gogoga-icons",
+      "desktop_only": null
     },
     {
       "name": "Better Quiz Box",
@@ -3830,7 +3995,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "better-quizbox"
+      "plugin_id": "better-quizbox",
+      "desktop_only": null
     },
     {
       "name": "Natural Language Dates - Chinese",
@@ -3849,7 +4015,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "nldates-chinese"
+      "plugin_id": "nldates-chinese",
+      "desktop_only": null
     },
     {
       "name": "VitePress Theme",
@@ -3870,7 +4037,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh.ts",
       "in_registry": true,
-      "plugin_id": "vitepress-theme"
+      "plugin_id": "vitepress-theme",
+      "desktop_only": null
     },
     {
       "name": "Mobile Home",
@@ -3889,7 +4057,8 @@
       "zh": "ui",
       "zh_evidence": "locales/zh-TW.json",
       "in_registry": true,
-      "plugin_id": "navigator-cards"
+      "plugin_id": "navigator-cards",
+      "desktop_only": null
     },
     {
       "name": "RecordNote",
@@ -3911,7 +4080,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "recordnote"
+      "plugin_id": "recordnote",
+      "desktop_only": null
     },
     {
       "name": "OmniBooks",
@@ -3935,7 +4105,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "omnibooks"
+      "plugin_id": "omnibooks",
+      "desktop_only": null
     },
     {
       "name": "Under the Sun",
@@ -3955,7 +4126,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "under-the-sun"
+      "plugin_id": "under-the-sun",
+      "desktop_only": null
     },
     {
       "name": "HTML Export Preview",
@@ -3976,7 +4148,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "html-export-preview"
+      "plugin_id": "html-export-preview",
+      "desktop_only": null
     },
     {
       "name": "Quark Note Sync",
@@ -3995,7 +4168,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "quark-note-sync"
+      "plugin_id": "quark-note-sync",
+      "desktop_only": null
     },
     {
       "name": "Inline Predict",
@@ -4015,7 +4189,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "inline-predict"
+      "plugin_id": "inline-predict",
+      "desktop_only": null
     },
     {
       "name": "Wujie Hub",
@@ -4035,7 +4210,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "wujie-hub"
+      "plugin_id": "wujie-hub",
+      "desktop_only": null
     },
     {
       "name": "MD Annotator",
@@ -4055,7 +4231,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "md-annotator"
+      "plugin_id": "md-annotator",
+      "desktop_only": null
     },
     {
       "name": "LaC.CostSet",
@@ -4074,7 +4251,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "lac-costset"
+      "plugin_id": "lac-costset",
+      "desktop_only": null
     },
     {
       "name": "WeChat Workbench",
@@ -4096,7 +4274,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "wechat-workbench"
+      "plugin_id": "wechat-workbench",
+      "desktop_only": null
     },
     {
       "name": "Nebula Focus",
@@ -4117,7 +4296,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "nebula-focus"
+      "plugin_id": "nebula-focus",
+      "desktop_only": null
     },
     {
       "name": "AI Connected",
@@ -4136,7 +4316,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "ai-connected"
+      "plugin_id": "ai-connected",
+      "desktop_only": null
     },
     {
       "name": "Ulysses Feel",
@@ -4155,7 +4336,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "ulysses-feel"
+      "plugin_id": "ulysses-feel",
+      "desktop_only": null
     },
     {
       "name": "HTML Frame",
@@ -4174,7 +4356,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "html-frame"
+      "plugin_id": "html-frame",
+      "desktop_only": null
     },
     {
       "name": "Sub Page",
@@ -4195,7 +4378,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "sub-page"
+      "plugin_id": "sub-page",
+      "desktop_only": null
     },
     {
       "name": "Homebound WebDAV",
@@ -4216,7 +4400,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "homebound-webdav"
+      "plugin_id": "homebound-webdav",
+      "desktop_only": null
     },
     {
       "name": "AniLink",
@@ -4236,7 +4421,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "anilink"
+      "plugin_id": "anilink",
+      "desktop_only": null
     },
     {
       "name": "TradeNote",
@@ -4257,7 +4443,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "tradenote"
+      "plugin_id": "tradenote",
+      "desktop_only": null
     },
     {
       "name": "Co Notes",
@@ -4277,7 +4464,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "co-notes"
+      "plugin_id": "co-notes",
+      "desktop_only": null
     },
     {
       "name": "Berry Radio",
@@ -4296,7 +4484,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "berry-radio"
+      "plugin_id": "berry-radio",
+      "desktop_only": null
     },
     {
       "name": "Deck homepage",
@@ -4316,7 +4505,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "deck-home"
+      "plugin_id": "deck-home",
+      "desktop_only": null
     },
     {
       "name": "BigCaseManager3",
@@ -4336,7 +4526,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "bigcase-manager-three"
+      "plugin_id": "bigcase-manager-three",
+      "desktop_only": null
     },
     {
       "name": "Linker",
@@ -4355,7 +4546,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "linker"
+      "plugin_id": "linker",
+      "desktop_only": null
     },
     {
       "name": "Tag Relation",
@@ -4374,7 +4566,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "tag-relation"
+      "plugin_id": "tag-relation",
+      "desktop_only": null
     },
     {
       "name": "VaultPilot Workbench",
@@ -4394,7 +4587,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "vaultpilot-workbench"
+      "plugin_id": "vaultpilot-workbench",
+      "desktop_only": null
     },
     {
       "name": "University Schedule and Calendar",
@@ -4415,7 +4609,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "university-calendar"
+      "plugin_id": "university-calendar",
+      "desktop_only": null
     },
     {
       "name": "Excali Canvas Optimizer",
@@ -4435,7 +4630,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "excalidraw-canvas-optimizer"
+      "plugin_id": "excalidraw-canvas-optimizer",
+      "desktop_only": null
     },
     {
       "name": "Bear Cursor",
@@ -4454,7 +4650,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "bear-cursor"
+      "plugin_id": "bear-cursor",
+      "desktop_only": null
     },
     {
       "name": "Resume Atelier",
@@ -4475,7 +4672,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "resume-atelier"
+      "plugin_id": "resume-atelier",
+      "desktop_only": null
     },
     {
       "name": "Pen Canvas",
@@ -4494,7 +4692,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "xiaoji",
@@ -4513,7 +4712,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "xiaoji"
+      "plugin_id": "xiaoji",
+      "desktop_only": null
     },
     {
       "name": "Whiteboat",
@@ -4532,7 +4732,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "whiteboat"
+      "plugin_id": "whiteboat",
+      "desktop_only": null
     },
     {
       "name": "Cursor Smooth Jump",
@@ -4551,7 +4752,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "cursor-smooth-jump"
+      "plugin_id": "cursor-smooth-jump",
+      "desktop_only": null
     },
     {
       "name": "Clip2MD Desktop Tools",
@@ -4571,7 +4773,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "clipmd-desktop-tools"
+      "plugin_id": "clipmd-desktop-tools",
+      "desktop_only": null
     },
     {
       "name": "Transfer LaTeX from AI",
@@ -4591,7 +4794,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "transfer-latex-from-ai"
+      "plugin_id": "transfer-latex-from-ai",
+      "desktop_only": null
     },
     {
       "name": "Native File Drag",
@@ -4611,7 +4815,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "native-file-drag"
+      "plugin_id": "native-file-drag",
+      "desktop_only": null
     },
     {
       "name": "VaultBranch",
@@ -4631,7 +4836,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "vaultbranch"
+      "plugin_id": "vaultbranch",
+      "desktop_only": null
     },
     {
       "name": "Layer Base",
@@ -4653,7 +4859,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "layer-base"
+      "plugin_id": "layer-base",
+      "desktop_only": null
     },
     {
       "name": "Language Leaf",
@@ -4674,7 +4881,8 @@
       "zh": "ui",
       "zh_evidence": "src/lang/locale/zh-TW.ts",
       "in_registry": true,
-      "plugin_id": "language-leaf"
+      "plugin_id": "language-leaf",
+      "desktop_only": null
     },
     {
       "name": "WeChat Reader",
@@ -4695,7 +4903,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "wechat-reader"
+      "plugin_id": "wechat-reader",
+      "desktop_only": null
     },
     {
       "name": "Office Flow",
@@ -4716,7 +4925,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "office-flow"
+      "plugin_id": "office-flow",
+      "desktop_only": null
     },
     {
       "name": "RelateTime",
@@ -4736,7 +4946,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "relatetime"
+      "plugin_id": "relatetime",
+      "desktop_only": null
     },
     {
       "name": "xSync",
@@ -4756,7 +4967,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "xsync"
+      "plugin_id": "xsync",
+      "desktop_only": null
     },
     {
       "name": "AiDiTing",
@@ -4776,7 +4988,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "aiditing"
+      "plugin_id": "aiditing",
+      "desktop_only": null
     },
     {
       "name": "LAN Sync",
@@ -4795,7 +5008,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": false,
-      "plugin_id": ""
+      "plugin_id": "",
+      "desktop_only": null
     },
     {
       "name": "Mermaid Standard",
@@ -4814,7 +5028,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "mermaid-standard"
+      "plugin_id": "mermaid-standard",
+      "desktop_only": null
     },
     {
       "name": "I Have a Rock",
@@ -4833,7 +5048,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "i-have-a-rock"
+      "plugin_id": "i-have-a-rock",
+      "desktop_only": null
     },
     {
       "name": "Bingo Garden",
@@ -4852,7 +5068,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "bingo-garden"
+      "plugin_id": "bingo-garden",
+      "desktop_only": null
     },
     {
       "name": "Important Days",
@@ -4871,7 +5088,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "important-days"
+      "plugin_id": "important-days",
+      "desktop_only": null
     },
     {
       "name": "Monthly Tasks",
@@ -4893,7 +5111,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "monthly-tasks"
+      "plugin_id": "monthly-tasks",
+      "desktop_only": null
     },
     {
       "name": "EduAIoT AI Notes",
@@ -4913,7 +5132,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "eduaiot-ai-notes"
+      "plugin_id": "eduaiot-ai-notes",
+      "desktop_only": null
     },
     {
       "name": "Lean4",
@@ -4932,7 +5152,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "lean"
+      "plugin_id": "lean",
+      "desktop_only": null
     },
     {
       "name": "Zhushroom Calendar",
@@ -4952,7 +5173,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "zhushroom-calendar"
+      "plugin_id": "zhushroom-calendar",
+      "desktop_only": null
     },
     {
       "name": "Cloud Vault Sync",
@@ -4972,7 +5194,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "cloud-vault-sync"
+      "plugin_id": "cloud-vault-sync",
+      "desktop_only": null
     },
     {
       "name": "SmartTask",
@@ -4993,7 +5216,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "smarttask"
+      "plugin_id": "smarttask",
+      "desktop_only": null
     },
     {
       "name": "Annex Gallery",
@@ -5013,7 +5237,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "annex-gallery"
+      "plugin_id": "annex-gallery",
+      "desktop_only": null
     },
     {
       "name": "Hypomnema",
@@ -5032,7 +5257,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "hypomnema"
+      "plugin_id": "hypomnema",
+      "desktop_only": null
     },
     {
       "name": "Video Note Studio",
@@ -5058,7 +5284,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "video-note-studio"
+      "plugin_id": "video-note-studio",
+      "desktop_only": null
     },
     {
       "name": "LaTeX Super Converter",
@@ -5079,7 +5306,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "latex-super-converter"
+      "plugin_id": "latex-super-converter",
+      "desktop_only": null
     },
     {
       "name": "Merged Table",
@@ -5099,7 +5327,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "merged-table"
+      "plugin_id": "merged-table",
+      "desktop_only": null
     },
     {
       "name": "Feishu Document Layout",
@@ -5122,7 +5351,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "feishu-document-layout"
+      "plugin_id": "feishu-document-layout",
+      "desktop_only": null
     },
     {
       "name": "ArticleWriter",
@@ -5143,7 +5373,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "articlewriter"
+      "plugin_id": "articlewriter",
+      "desktop_only": null
     },
     {
       "name": "Knowledge Workbench",
@@ -5165,7 +5396,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "knowledge-workbench"
+      "plugin_id": "knowledge-workbench",
+      "desktop_only": null
     },
     {
       "name": "Remember Settings Window",
@@ -5184,7 +5416,8 @@
       "zh": "ui",
       "zh_evidence": "src/locale/defaults/zh-cn.json",
       "in_registry": true,
-      "plugin_id": "remember-settings-window"
+      "plugin_id": "remember-settings-window",
+      "desktop_only": null
     },
     {
       "name": "fakecard",
@@ -5204,7 +5437,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "fakecard"
+      "plugin_id": "fakecard",
+      "desktop_only": null
     },
     {
       "name": "Daylight",
@@ -5225,7 +5459,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-CN.json",
       "in_registry": true,
-      "plugin_id": "daylight"
+      "plugin_id": "daylight",
+      "desktop_only": null
     },
     {
       "name": "ARC Hover Sidebar",
@@ -5244,7 +5479,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "arc-hover-sidebar"
+      "plugin_id": "arc-hover-sidebar",
+      "desktop_only": null
     },
     {
       "name": "Folder Forge",
@@ -5264,7 +5500,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "folder-forge"
+      "plugin_id": "folder-forge",
+      "desktop_only": null
     },
     {
       "name": "Canvas Authoring",
@@ -5284,7 +5521,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "canvas-authoring"
+      "plugin_id": "canvas-authoring",
+      "desktop_only": null
     },
     {
       "name": "Callout Style Manager",
@@ -5304,7 +5542,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "callout-style-manager"
+      "plugin_id": "callout-style-manager",
+      "desktop_only": null
     },
     {
       "name": "Checkbox Reminder",
@@ -5323,7 +5562,8 @@
       "zh": "docs",
       "zh_evidence": "docs/README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "checkbox-reminder"
+      "plugin_id": "checkbox-reminder",
+      "desktop_only": null
     },
     {
       "name": "Editor-like Reading View",
@@ -5344,7 +5584,8 @@
       "zh": "docs",
       "zh_evidence": "docs/README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "editor-like-reading-view"
+      "plugin_id": "editor-like-reading-view",
+      "desktop_only": null
     },
     {
       "name": "Open Mode Control",
@@ -5364,7 +5605,8 @@
       "zh": "docs",
       "zh_evidence": "docs/README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "open-mode-control"
+      "plugin_id": "open-mode-control",
+      "desktop_only": null
     },
     {
       "name": "PDF Preview Print",
@@ -5383,7 +5625,8 @@
       "zh": "docs",
       "zh_evidence": "docs/README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "pdf-preview-print"
+      "plugin_id": "pdf-preview-print",
+      "desktop_only": null
     },
     {
       "name": "Sidebar Tab Picker",
@@ -5402,7 +5645,8 @@
       "zh": "docs",
       "zh_evidence": "docs/README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "sidebar-tab-picker"
+      "plugin_id": "sidebar-tab-picker",
+      "desktop_only": null
     },
     {
       "name": "Hadesr AI",
@@ -5422,7 +5666,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "hadesr-obai"
+      "plugin_id": "hadesr-obai",
+      "desktop_only": null
     },
     {
       "name": "MD Base64",
@@ -5443,7 +5688,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "mdbase"
+      "plugin_id": "mdbase",
+      "desktop_only": null
     },
     {
       "name": "Ask Your Notes",
@@ -5464,7 +5710,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "ask-your-notes"
+      "plugin_id": "ask-your-notes",
+      "desktop_only": null
     },
     {
       "name": "OSS Sync and Share",
@@ -5485,7 +5732,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "oss-sync"
+      "plugin_id": "oss-sync",
+      "desktop_only": null
     },
     {
       "name": "Vault Codex",
@@ -5504,7 +5752,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-CN.json",
       "in_registry": true,
-      "plugin_id": "vault-codex"
+      "plugin_id": "vault-codex",
+      "desktop_only": null
     },
     {
       "name": "Multi Backup",
@@ -5524,7 +5773,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "multi-backup"
+      "plugin_id": "multi-backup",
+      "desktop_only": null
     },
     {
       "name": "Video Library",
@@ -5543,7 +5793,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "video-library"
+      "plugin_id": "video-library",
+      "desktop_only": null
     },
     {
       "name": "Gameeer",
@@ -5560,7 +5811,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-TW.ts",
       "in_registry": true,
-      "plugin_id": "gameeer"
+      "plugin_id": "gameeer",
+      "desktop_only": null
     },
     {
       "name": "Smart Chinese Numbering",
@@ -5581,7 +5833,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "chinese-smart-numbering"
+      "plugin_id": "chinese-smart-numbering",
+      "desktop_only": null
     },
     {
       "name": "Tukatuka",
@@ -5602,7 +5855,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "tukatuka"
+      "plugin_id": "tukatuka",
+      "desktop_only": null
     },
     {
       "name": "Nihong AI explaination",
@@ -5624,7 +5878,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "nihong-ai-explain"
+      "plugin_id": "nihong-ai-explain",
+      "desktop_only": null
     },
     {
       "name": "Tuopan",
@@ -5643,7 +5898,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "tuopan"
+      "plugin_id": "tuopan",
+      "desktop_only": null
     },
     {
       "name": "AgentLens Social Importer",
@@ -5662,7 +5918,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "agentlens-social-importer"
+      "plugin_id": "agentlens-social-importer",
+      "desktop_only": null
     },
     {
       "name": "Wolai Migration",
@@ -5683,7 +5940,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "wolai-migration"
+      "plugin_id": "wolai-migration",
+      "desktop_only": null
     },
     {
       "name": "Vault Dock",
@@ -5702,7 +5960,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "vault-dock"
+      "plugin_id": "vault-dock",
+      "desktop_only": null
     },
     {
       "name": "WeChat Layout",
@@ -5723,7 +5982,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "wechat-layout"
+      "plugin_id": "wechat-layout",
+      "desktop_only": null
     },
     {
       "name": "XHS Cards",
@@ -5744,7 +6004,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "xhs-card-studio"
+      "plugin_id": "xhs-card-studio",
+      "desktop_only": null
     },
     {
       "name": "gogoga Image",
@@ -5765,7 +6026,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "gogoga-image"
+      "plugin_id": "gogoga-image",
+      "desktop_only": null
     },
     {
       "name": "Voice Diary Recorder",
@@ -5784,7 +6046,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "voice-diary-recorder"
+      "plugin_id": "voice-diary-recorder",
+      "desktop_only": null
     },
     {
       "name": "AutoGallery",
@@ -5804,7 +6067,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh.js",
       "in_registry": true,
-      "plugin_id": "autogallery"
+      "plugin_id": "autogallery",
+      "desktop_only": null
     },
     {
       "name": "MathBox",
@@ -5824,7 +6088,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "math-box"
+      "plugin_id": "math-box",
+      "desktop_only": null
     },
     {
       "name": "Beautify",
@@ -5845,7 +6110,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "beautify"
+      "plugin_id": "beautify",
+      "desktop_only": null
     },
     {
       "name": "Storage Cleanup",
@@ -5864,7 +6130,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "storage-cleanup"
+      "plugin_id": "storage-cleanup",
+      "desktop_only": null
     },
     {
       "name": "CJK Emphasis Fix",
@@ -5884,7 +6151,8 @@
       "zh": "docs",
       "zh_evidence": "README_CN.md",
       "in_registry": true,
-      "plugin_id": "cjk-emphasis-fix"
+      "plugin_id": "cjk-emphasis-fix",
+      "desktop_only": null
     },
     {
       "name": "Octavo Toolbar",
@@ -5904,7 +6172,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "octavo-toolbar"
+      "plugin_id": "octavo-toolbar",
+      "desktop_only": null
     },
     {
       "name": "Quiet Kanban",
@@ -5925,7 +6194,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "quiet-kanban"
+      "plugin_id": "quiet-kanban",
+      "desktop_only": null
     },
     {
       "name": "PDFmark",
@@ -5947,7 +6217,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "pdfmark"
+      "plugin_id": "pdfmark",
+      "desktop_only": null
     },
     {
       "name": "Canvas Joy",
@@ -5967,7 +6238,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "canvas-joy"
+      "plugin_id": "canvas-joy",
+      "desktop_only": null
     },
     {
       "name": "Equation Ordinal",
@@ -5986,7 +6258,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "equation-ordinal"
+      "plugin_id": "equation-ordinal",
+      "desktop_only": null
     },
     {
       "name": "Pin Ask",
@@ -6007,7 +6280,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "pin-ask"
+      "plugin_id": "pin-ask",
+      "desktop_only": null
     },
     {
       "name": "Rich Treetable",
@@ -6027,7 +6301,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "markdown-treetable"
+      "plugin_id": "markdown-treetable",
+      "desktop_only": null
     },
     {
       "name": "Short Notes",
@@ -6047,7 +6322,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "short-notes"
+      "plugin_id": "short-notes",
+      "desktop_only": null
     },
     {
       "name": "Pinyin Companion",
@@ -6066,7 +6342,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "pinyin-companion"
+      "plugin_id": "pinyin-companion",
+      "desktop_only": null
     },
     {
       "name": "Visual Agent Map",
@@ -6085,7 +6362,8 @@
       "zh": "ui",
       "zh_evidence": "i18n/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "visual-agent-map"
+      "plugin_id": "visual-agent-map",
+      "desktop_only": null
     },
     {
       "name": "Hover Image",
@@ -6105,7 +6383,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "hover-image"
+      "plugin_id": "hover-image",
+      "desktop_only": null
     },
     {
       "name": "Locally Save",
@@ -6124,7 +6403,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "locally-save"
+      "plugin_id": "locally-save",
+      "desktop_only": null
     },
     {
       "name": "Note Tidy",
@@ -6144,7 +6424,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "note-tidy"
+      "plugin_id": "note-tidy",
+      "desktop_only": null
     },
     {
       "name": "Merchart",
@@ -6164,7 +6445,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "merchart"
+      "plugin_id": "merchart",
+      "desktop_only": null
     },
     {
       "name": "DeepSeek Chat",
@@ -6185,7 +6467,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "deepseek-chat"
+      "plugin_id": "deepseek-chat",
+      "desktop_only": null
     },
     {
       "name": "Rakkan",
@@ -6205,7 +6488,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "rakkan"
+      "plugin_id": "rakkan",
+      "desktop_only": null
     },
     {
       "name": "Virtual Mount",
@@ -6225,7 +6509,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "virtual-mount"
+      "plugin_id": "virtual-mount",
+      "desktop_only": null
     },
     {
       "name": "OneNote Like Navigator",
@@ -6245,7 +6530,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "onenote-like-navigator"
+      "plugin_id": "onenote-like-navigator",
+      "desktop_only": null
     },
     {
       "name": "Lacan Translation Helper",
@@ -6266,7 +6552,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "lacan-translation-helper"
+      "plugin_id": "lacan-translation-helper",
+      "desktop_only": null
     },
     {
       "name": "Blueee Notes",
@@ -6288,7 +6575,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "simple-note-sync"
+      "plugin_id": "simple-note-sync",
+      "desktop_only": null
     },
     {
       "name": "Mind Map Canvas",
@@ -6308,7 +6596,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "mindmap-canvas"
+      "plugin_id": "mindmap-canvas",
+      "desktop_only": null
     },
     {
       "name": "Refactor Lens",
@@ -6327,7 +6616,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "refactor-lens"
+      "plugin_id": "refactor-lens",
+      "desktop_only": null
     },
     {
       "name": "PaperMark",
@@ -6348,7 +6638,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "papermark"
+      "plugin_id": "papermark",
+      "desktop_only": null
     },
     {
       "name": "Bases Calendar",
@@ -6369,7 +6660,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "bases-calendar"
+      "plugin_id": "bases-calendar",
+      "desktop_only": null
     },
     {
       "name": "Fluid Sidebar",
@@ -6389,7 +6681,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "fluid-sidebar"
+      "plugin_id": "fluid-sidebar",
+      "desktop_only": null
     },
     {
       "name": "Notebook Navigator Folder Tools",
@@ -6410,7 +6703,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "notebook-navigator-folder-tools"
+      "plugin_id": "notebook-navigator-folder-tools",
+      "desktop_only": null
     },
     {
       "name": "Journal Sync",
@@ -6431,7 +6725,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "journal-sync-bridge"
+      "plugin_id": "journal-sync-bridge",
+      "desktop_only": null
     },
     {
       "name": "Media Speed Enhancer",
@@ -6450,7 +6745,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "media-speed-enhancer"
+      "plugin_id": "media-speed-enhancer",
+      "desktop_only": null
     },
     {
       "name": "Vault Doctor",
@@ -6469,7 +6765,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "vault-doctor"
+      "plugin_id": "vault-doctor",
+      "desktop_only": null
     },
     {
       "name": "Vault Content Sync",
@@ -6490,7 +6787,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "vault-content-sync"
+      "plugin_id": "vault-content-sync",
+      "desktop_only": null
     },
     {
       "name": "Grove Reader",
@@ -6509,7 +6807,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "grove-reader"
+      "plugin_id": "grove-reader",
+      "desktop_only": null
     },
     {
       "name": "IntelliScroll",
@@ -6528,7 +6827,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "intelliscroll"
+      "plugin_id": "intelliscroll",
+      "desktop_only": null
     },
     {
       "name": "Zh Search",
@@ -6547,7 +6847,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "zh-search"
+      "plugin_id": "zh-search",
+      "desktop_only": null
     },
     {
       "name": "Pineapple English Listening",
@@ -6566,7 +6867,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "pineapple-english"
+      "plugin_id": "pineapple-english",
+      "desktop_only": null
     },
     {
       "name": "Inkwright",
@@ -6587,7 +6889,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "inkwright"
+      "plugin_id": "inkwright",
+      "desktop_only": null
     },
     {
       "name": "LexDays",
@@ -6607,7 +6910,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "lexdays"
+      "plugin_id": "lexdays",
+      "desktop_only": null
     },
     {
       "name": "Getnote Brain",
@@ -6631,7 +6935,8 @@
       "zh": "ui",
       "zh_evidence": "locale/zh.json",
       "in_registry": true,
-      "plugin_id": "getnote-brain"
+      "plugin_id": "getnote-brain",
+      "desktop_only": null
     },
     {
       "name": "Card Walk",
@@ -6651,7 +6956,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "card-walk"
+      "plugin_id": "card-walk",
+      "desktop_only": null
     },
     {
       "name": "Emacs Logseq Inspired Outline",
@@ -6670,7 +6976,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "emacs-logseq-inspired-outline"
+      "plugin_id": "emacs-logseq-inspired-outline",
+      "desktop_only": null
     },
     {
       "name": "Hover Outline",
@@ -6689,7 +6996,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "hover-outline"
+      "plugin_id": "hover-outline",
+      "desktop_only": null
     },
     {
       "name": "Logseq Style Fold",
@@ -6708,7 +7016,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "logseq-style-fold"
+      "plugin_id": "logseq-style-fold",
+      "desktop_only": null
     },
     {
       "name": "Logseq Style Tasks",
@@ -6728,7 +7037,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "logseq-style-tasks"
+      "plugin_id": "logseq-style-tasks",
+      "desktop_only": null
     },
     {
       "name": "Quick Drop",
@@ -6748,7 +7058,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-TW.ts",
       "in_registry": true,
-      "plugin_id": "quick-drop"
+      "plugin_id": "quick-drop",
+      "desktop_only": null
     },
     {
       "name": "SyncMedic",
@@ -6767,7 +7078,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "syncmedic"
+      "plugin_id": "syncmedic",
+      "desktop_only": null
     },
     {
       "name": "Better Folder Notes",
@@ -6786,7 +7098,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "better-folder-notes"
+      "plugin_id": "better-folder-notes",
+      "desktop_only": null
     },
     {
       "name": "Pangu CN",
@@ -6807,7 +7120,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "pangu-cn"
+      "plugin_id": "pangu-cn",
+      "desktop_only": null
     },
     {
       "name": "WeChat Inbox Sync",
@@ -6827,7 +7141,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "wechat-inbox-sync"
+      "plugin_id": "wechat-inbox-sync",
+      "desktop_only": null
     },
     {
       "name": "Novel Writer AI",
@@ -6848,7 +7163,8 @@
       "zh": "ui",
       "zh_evidence": "i18n/messages/zh-CN.ts",
       "in_registry": true,
-      "plugin_id": "novel-writer-ai"
+      "plugin_id": "novel-writer-ai",
+      "desktop_only": null
     },
     {
       "name": "Life Map",
@@ -6868,7 +7184,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "life-map"
+      "plugin_id": "life-map",
+      "desktop_only": null
     },
     {
       "name": "HTML Widget Embed",
@@ -6887,7 +7204,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "html-widget-embed"
+      "plugin_id": "html-widget-embed",
+      "desktop_only": null
     },
     {
       "name": "Chat Log Render",
@@ -6910,7 +7228,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "chat-log-render"
+      "plugin_id": "chat-log-render",
+      "desktop_only": null
     },
     {
       "name": "Meeting Live",
@@ -6930,7 +7249,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "meeting-live"
+      "plugin_id": "meeting-live",
+      "desktop_only": null
     },
     {
       "name": "Bear Blog Publisher",
@@ -6950,7 +7270,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-Hans.ts",
       "in_registry": true,
-      "plugin_id": "bear-blog-publisher"
+      "plugin_id": "bear-blog-publisher",
+      "desktop_only": null
     },
     {
       "name": "Word Mode",
@@ -6971,7 +7292,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "natlee-word-mode"
+      "plugin_id": "natlee-word-mode",
+      "desktop_only": null
     },
     {
       "name": "PrismGlass",
@@ -6991,7 +7313,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "prism-glass"
+      "plugin_id": "prism-glass",
+      "desktop_only": null
     },
     {
       "name": "Pin Indicator",
@@ -7010,7 +7333,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "pin-indicator"
+      "plugin_id": "pin-indicator",
+      "desktop_only": null
     },
     {
       "name": "Astra",
@@ -7033,7 +7357,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "astral-trek"
+      "plugin_id": "astral-trek",
+      "desktop_only": null
     },
     {
       "name": "better-calender",
@@ -7053,7 +7378,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "better-calender"
+      "plugin_id": "better-calender",
+      "desktop_only": null
     },
     {
       "name": "Heading Guard",
@@ -7072,7 +7398,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "heading-guard"
+      "plugin_id": "heading-guard",
+      "desktop_only": null
     },
     {
       "name": "Taskbar Vaults",
@@ -7092,7 +7419,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-Hans.md",
       "in_registry": true,
-      "plugin_id": "taskbar-vaults"
+      "plugin_id": "taskbar-vaults",
+      "desktop_only": null
     },
     {
       "name": "Notes Activity Calendar",
@@ -7112,7 +7440,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "notes-activity-calendar"
+      "plugin_id": "notes-activity-calendar",
+      "desktop_only": null
     },
     {
       "name": "Moye Notes",
@@ -7134,7 +7463,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "yinyue-moye"
+      "plugin_id": "yinyue-moye",
+      "desktop_only": null
     },
     {
       "name": "IMA Share Sync",
@@ -7154,7 +7484,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "ima-speed-sync"
+      "plugin_id": "ima-speed-sync",
+      "desktop_only": null
     },
     {
       "name": "AI Note Agent",
@@ -7175,7 +7506,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "ai-note-agent"
+      "plugin_id": "ai-note-agent",
+      "desktop_only": null
     },
     {
       "name": "Semlink",
@@ -7195,7 +7527,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh-Hant.ts",
       "in_registry": true,
-      "plugin_id": "semlink"
+      "plugin_id": "semlink",
+      "desktop_only": null
     },
     {
       "name": "3D Model Gallery",
@@ -7216,7 +7549,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "three-d-model-gallery"
+      "plugin_id": "three-d-model-gallery",
+      "desktop_only": null
     },
     {
       "name": "OneLine",
@@ -7235,7 +7569,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "oneline"
+      "plugin_id": "oneline",
+      "desktop_only": null
     },
     {
       "name": "Knowledge Base Manager",
@@ -7256,7 +7591,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "knowledge-base-manager"
+      "plugin_id": "knowledge-base-manager",
+      "desktop_only": null
     },
     {
       "name": "Lilium",
@@ -7276,7 +7612,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "lilium"
+      "plugin_id": "lilium",
+      "desktop_only": null
     },
     {
       "name": "Pluscan",
@@ -7295,7 +7632,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-tw.ts",
       "in_registry": true,
-      "plugin_id": "pluscan"
+      "plugin_id": "pluscan",
+      "desktop_only": null
     },
     {
       "name": "QYY Baidu Sync",
@@ -7315,7 +7653,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "qyy-baidu-sync"
+      "plugin_id": "qyy-baidu-sync",
+      "desktop_only": null
     },
     {
       "name": "DeepSeek Vault Agent",
@@ -7335,7 +7674,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "deepseek-vault-agent"
+      "plugin_id": "deepseek-vault-agent",
+      "desktop_only": null
     },
     {
       "name": "S3 Bridge",
@@ -7355,7 +7695,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "s-three-bridge"
+      "plugin_id": "s-three-bridge",
+      "desktop_only": null
     },
     {
       "name": "Note Galaxy",
@@ -7375,7 +7716,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "note-galaxy"
+      "plugin_id": "note-galaxy",
+      "desktop_only": null
     },
     {
       "name": "AI Assistant Suite",
@@ -7395,7 +7737,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "ai-assistant-suite"
+      "plugin_id": "ai-assistant-suite",
+      "desktop_only": null
     },
     {
       "name": "Git Note History",
@@ -7415,7 +7758,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "git-note-history"
+      "plugin_id": "git-note-history",
+      "desktop_only": null
     },
     {
       "name": "Polyglot Helper",
@@ -7434,7 +7778,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "polyglot-helper"
+      "plugin_id": "polyglot-helper",
+      "desktop_only": null
     },
     {
       "name": "TaskNotes Countdown",
@@ -7453,7 +7798,8 @@
       "zh": "docs",
       "zh_evidence": "README_zh.md",
       "in_registry": true,
-      "plugin_id": "tasknotes-countdown"
+      "plugin_id": "tasknotes-countdown",
+      "desktop_only": null
     },
     {
       "name": "Video Summary",
@@ -7475,7 +7821,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "video-summary"
+      "plugin_id": "video-summary",
+      "desktop_only": null
     },
     {
       "name": "SVG Sticker",
@@ -7495,7 +7842,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "svg-sticker-makemd-rimpk"
+      "plugin_id": "svg-sticker-makemd-rimpk",
+      "desktop_only": null
     },
     {
       "name": "Attachment Atlas",
@@ -7514,7 +7862,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "attachment-atlas"
+      "plugin_id": "attachment-atlas",
+      "desktop_only": null
     },
     {
       "name": "Hover Bar",
@@ -7534,7 +7883,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "hover-bar"
+      "plugin_id": "hover-bar",
+      "desktop_only": null
     },
     {
       "name": "Murmline",
@@ -7553,7 +7903,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "murmline"
+      "plugin_id": "murmline",
+      "desktop_only": null
     },
     {
       "name": "PropCraft",
@@ -7573,7 +7924,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "propcraft"
+      "plugin_id": "propcraft",
+      "desktop_only": null
     },
     {
       "name": "SixDots",
@@ -7592,7 +7944,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "six-dots"
+      "plugin_id": "six-dots",
+      "desktop_only": null
     },
     {
       "name": "SlipStream",
@@ -7611,7 +7964,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "slipstream"
+      "plugin_id": "slipstream",
+      "desktop_only": null
     },
     {
       "name": "Noctilucent",
@@ -7633,7 +7987,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-TW.js",
       "in_registry": true,
-      "plugin_id": "noctilucent"
+      "plugin_id": "noctilucent",
+      "desktop_only": null
     },
     {
       "name": "MarkToGo",
@@ -7654,7 +8009,8 @@
       "zh": "ui",
       "zh_evidence": "src/locales/zh.ts",
       "in_registry": true,
-      "plugin_id": "mark-to-go"
+      "plugin_id": "mark-to-go",
+      "desktop_only": null
     },
     {
       "name": "Rich Property",
@@ -7673,7 +8029,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "rich-property"
+      "plugin_id": "rich-property",
+      "desktop_only": null
     },
     {
       "name": "EpXsC Syntax",
@@ -7693,7 +8050,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "epxsc-syntax"
+      "plugin_id": "epxsc-syntax",
+      "desktop_only": null
     },
     {
       "name": "sun-kb-home",
@@ -7712,7 +8070,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "sun-home"
+      "plugin_id": "sun-home",
+      "desktop_only": null
     },
     {
       "name": "Note Agent",
@@ -7733,7 +8092,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "note-agent"
+      "plugin_id": "note-agent",
+      "desktop_only": null
     },
     {
       "name": "Code Block Toolkit",
@@ -7752,7 +8112,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "code-block-toolkit"
+      "plugin_id": "code-block-toolkit",
+      "desktop_only": null
     },
     {
       "name": "ConfigSync Hub",
@@ -7773,7 +8134,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "configsync-hub"
+      "plugin_id": "configsync-hub",
+      "desktop_only": null
     },
     {
       "name": "Plan to Day",
@@ -7792,7 +8154,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "plan-to-day"
+      "plugin_id": "plan-to-day",
+      "desktop_only": null
     },
     {
       "name": "Excerpt Collector",
@@ -7812,7 +8175,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "excerpt-collector"
+      "plugin_id": "excerpt-collector",
+      "desktop_only": null
     },
     {
       "name": "WordPress Publisher",
@@ -7833,7 +8197,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "wordpress-publisher-pro"
+      "plugin_id": "wordpress-publisher-pro",
+      "desktop_only": null
     },
     {
       "name": "NyaHome",
@@ -7852,7 +8217,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "nyahome"
+      "plugin_id": "nyahome",
+      "desktop_only": null
     },
     {
       "name": "GitHub Vault Sync (Desktop)",
@@ -7873,7 +8239,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "github-vault-sync-desktop"
+      "plugin_id": "github-vault-sync-desktop",
+      "desktop_only": null
     },
     {
       "name": "NoteToMP",
@@ -7896,7 +8263,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "note-to-mp"
+      "plugin_id": "note-to-mp",
+      "desktop_only": null
     },
     {
       "name": "Clear Unused Attachment",
@@ -7916,7 +8284,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "clear-unused-attachment"
+      "plugin_id": "clear-unused-attachment",
+      "desktop_only": null
     },
     {
       "name": "TLT - Timeline Things",
@@ -7935,7 +8304,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "tlt-timeline-things"
+      "plugin_id": "tlt-timeline-things",
+      "desktop_only": null
     },
     {
       "name": "DuoAI Assistant",
@@ -7956,7 +8326,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "duoai-assistant"
+      "plugin_id": "duoai-assistant",
+      "desktop_only": null
     },
     {
       "name": "DuoAI-Agent-hub",
@@ -7976,7 +8347,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "agent-hub"
+      "plugin_id": "agent-hub",
+      "desktop_only": null
     },
     {
       "name": "Diff Sync (WebDAV)",
@@ -7996,7 +8368,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "diff-sync-webdav"
+      "plugin_id": "diff-sync-webdav",
+      "desktop_only": null
     },
     {
       "name": "Diary Weather with China AQI",
@@ -8017,7 +8390,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "diary-weather-china-aqi"
+      "plugin_id": "diary-weather-china-aqi",
+      "desktop_only": null
     },
     {
       "name": "PDF++ Region Editor",
@@ -8039,7 +8413,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "pdf-rect-editor"
+      "plugin_id": "pdf-rect-editor",
+      "desktop_only": null
     },
     {
       "name": "Chinese UI Translator",
@@ -8061,7 +8436,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "chinese-ui-translator"
+      "plugin_id": "chinese-ui-translator",
+      "desktop_only": null
     },
     {
       "name": "Zhaohua Xishi",
@@ -8080,7 +8456,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "zhaohua-xishi"
+      "plugin_id": "zhaohua-xishi",
+      "desktop_only": null
     },
     {
       "name": "Target Copy",
@@ -8099,7 +8476,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "target-copy"
+      "plugin_id": "target-copy",
+      "desktop_only": null
     },
     {
       "name": "Study Time Statistics",
@@ -8118,7 +8496,8 @@
       "zh": "ui",
       "zh_evidence": "src/language/locale/zh.json",
       "in_registry": true,
-      "plugin_id": "study-time-statistics"
+      "plugin_id": "study-time-statistics",
+      "desktop_only": null
     },
     {
       "name": "Symbol Stripper",
@@ -8137,7 +8516,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh-cn.ts",
       "in_registry": true,
-      "plugin_id": "symbol-stripper"
+      "plugin_id": "symbol-stripper",
+      "desktop_only": null
     },
     {
       "name": "Animal Island Calendar",
@@ -8157,7 +8537,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "animal-island-calendar"
+      "plugin_id": "animal-island-calendar",
+      "desktop_only": null
     },
     {
       "name": "External Vault",
@@ -8178,7 +8559,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "external-vault"
+      "plugin_id": "external-vault",
+      "desktop_only": null
     },
     {
       "name": "Analog Canvas",
@@ -8197,7 +8579,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "analog-canvas"
+      "plugin_id": "analog-canvas",
+      "desktop_only": null
     },
     {
       "name": "Feishu Docs Publisher",
@@ -8217,7 +8600,8 @@
       "zh": "docs",
       "zh_evidence": "README_ZH.md",
       "in_registry": true,
-      "plugin_id": "feishu-docs-publisher"
+      "plugin_id": "feishu-docs-publisher",
+      "desktop_only": null
     },
     {
       "name": "Postly",
@@ -8237,7 +8621,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "postly-publisher"
+      "plugin_id": "postly-publisher",
+      "desktop_only": null
     },
     {
       "name": "Markdown Memos",
@@ -8259,7 +8644,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "markdown-memos"
+      "plugin_id": "markdown-memos",
+      "desktop_only": null
     },
     {
       "name": "49 Notion GPT Style",
@@ -8284,7 +8670,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "fortynine-notion-gpt"
+      "plugin_id": "fortynine-notion-gpt",
+      "desktop_only": null
     },
     {
       "name": "Agent Terminal",
@@ -8303,7 +8690,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "agent-terminal"
+      "plugin_id": "agent-terminal",
+      "desktop_only": null
     },
     {
       "name": "Quarto Adapter",
@@ -8323,7 +8711,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "quarto-adapter"
+      "plugin_id": "quarto-adapter",
+      "desktop_only": null
     },
     {
       "name": "Bible Search and Reader",
@@ -8343,7 +8732,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "bible-search-reader"
+      "plugin_id": "bible-search-reader",
+      "desktop_only": null
     },
     {
       "name": "Hymns",
@@ -8365,7 +8755,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "hymns"
+      "plugin_id": "hymns",
+      "desktop_only": null
     },
     {
       "name": "Living Stone",
@@ -8386,7 +8777,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "living-stone"
+      "plugin_id": "living-stone",
+      "desktop_only": null
     },
     {
       "name": "Tabularium",
@@ -8406,7 +8798,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "tabularium"
+      "plugin_id": "tabularium",
+      "desktop_only": null
     },
     {
       "name": "Inkstone PDF",
@@ -8425,7 +8818,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "inkstone-pdf"
+      "plugin_id": "inkstone-pdf",
+      "desktop_only": null
     },
     {
       "name": "Beyond-CodeTab",
@@ -8444,7 +8838,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "beyond-code-tab"
+      "plugin_id": "beyond-code-tab",
+      "desktop_only": null
     },
     {
       "name": "Four Layer Todo",
@@ -8466,7 +8861,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "four-layer-todo"
+      "plugin_id": "four-layer-todo",
+      "desktop_only": null
     },
     {
       "name": "Trade Journal",
@@ -8486,7 +8882,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "trade-journal"
+      "plugin_id": "trade-journal",
+      "desktop_only": null
     },
     {
       "name": "File Master",
@@ -8507,7 +8904,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "file-master"
+      "plugin_id": "file-master",
+      "desktop_only": null
     },
     {
       "name": "Univer Sheet",
@@ -8526,7 +8924,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "univer-sheet"
+      "plugin_id": "univer-sheet",
+      "desktop_only": null
     },
     {
       "name": "Attachment Cards",
@@ -8546,7 +8945,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "attachment-cards"
+      "plugin_id": "attachment-cards",
+      "desktop_only": null
     },
     {
       "name": "MdAssetSync",
@@ -8567,7 +8967,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "md-asset-sync"
+      "plugin_id": "md-asset-sync",
+      "desktop_only": null
     },
     {
       "name": "Tab Settings Enhanced",
@@ -8587,7 +8988,8 @@
       "zh": "docs",
       "zh_evidence": "README.cn.md",
       "in_registry": true,
-      "plugin_id": "tab-settings-enhanced"
+      "plugin_id": "tab-settings-enhanced",
+      "desktop_only": null
     },
     {
       "name": "Feishu Wiki Sync Double",
@@ -8607,7 +9009,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "feishu-sync-double"
+      "plugin_id": "feishu-sync-double",
+      "desktop_only": null
     },
     {
       "name": "Mind Tree",
@@ -8627,7 +9030,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "mind-tree"
+      "plugin_id": "mind-tree",
+      "desktop_only": null
     },
     {
       "name": "Koalablog",
@@ -8647,7 +9051,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "koalablog"
+      "plugin_id": "koalablog",
+      "desktop_only": null
     },
     {
       "name": "Diagram Ink",
@@ -8668,7 +9073,8 @@
       "zh": "docs",
       "zh_evidence": "docs/README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "diagram-ink"
+      "plugin_id": "diagram-ink",
+      "desktop_only": null
     },
     {
       "name": "Knowledge Map",
@@ -8688,7 +9094,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "knowledge-graph-smoke"
+      "plugin_id": "knowledge-graph-smoke",
+      "desktop_only": null
     },
     {
       "name": "EndNote Cite",
@@ -8708,7 +9115,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "endnote-cite"
+      "plugin_id": "endnote-cite",
+      "desktop_only": null
     },
     {
       "name": "Claudian Scheduler",
@@ -8731,7 +9139,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "claudian-scheduler"
+      "plugin_id": "claudian-scheduler",
+      "desktop_only": null
     },
     {
       "name": "agentNote",
@@ -8751,7 +9160,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "agentnote"
+      "plugin_id": "agentnote",
+      "desktop_only": null
     },
     {
       "name": "Mubu Mindmap",
@@ -8774,7 +9184,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "mubu-mindmap"
+      "plugin_id": "mubu-mindmap",
+      "desktop_only": null
     },
     {
       "name": "Private QR Sync",
@@ -8794,7 +9205,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "private-qr-sync"
+      "plugin_id": "private-qr-sync",
+      "desktop_only": null
     },
     {
       "name": "ChatGPT DIL Local",
@@ -8815,7 +9227,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "chatgpt-dil-local"
+      "plugin_id": "chatgpt-dil-local",
+      "desktop_only": null
     },
     {
       "name": "Claude Style Enhance",
@@ -8835,7 +9248,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "claude-style-enhance"
+      "plugin_id": "claude-style-enhance",
+      "desktop_only": null
     },
     {
       "name": "Pensea",
@@ -8855,7 +9269,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "pensea"
+      "plugin_id": "pensea",
+      "desktop_only": null
     },
     {
       "name": "Cpp-Input-Guard",
@@ -8874,7 +9289,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "cpp-input-guard"
+      "plugin_id": "cpp-input-guard",
+      "desktop_only": null
     },
     {
       "name": "IStart-Note-AI",
@@ -8896,7 +9312,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "istart-note-ai"
+      "plugin_id": "istart-note-ai",
+      "desktop_only": null
     },
     {
       "name": "Vault Force Sync",
@@ -8916,7 +9333,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "vault-force-sync"
+      "plugin_id": "vault-force-sync",
+      "desktop_only": null
     },
     {
       "name": "bz bill",
@@ -8935,7 +9353,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "bz-bill"
+      "plugin_id": "bz-bill",
+      "desktop_only": null
     },
     {
       "name": "Pulsewright",
@@ -8955,7 +9374,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "pulsewright"
+      "plugin_id": "pulsewright",
+      "desktop_only": null
     },
     {
       "name": "One Week",
@@ -8974,7 +9394,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "baiyi-weekly-planner"
+      "plugin_id": "baiyi-weekly-planner",
+      "desktop_only": null
     },
     {
       "name": "Baizer",
@@ -8995,7 +9416,8 @@
       "zh": "ui",
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
-      "plugin_id": "baizer"
+      "plugin_id": "baizer",
+      "desktop_only": null
     },
     {
       "name": "YoungLook Japanese",
@@ -9015,7 +9437,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "young-look"
+      "plugin_id": "young-look",
+      "desktop_only": null
     },
     {
       "name": "Typora Keymap",
@@ -9035,7 +9458,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "typora-keymap"
+      "plugin_id": "typora-keymap",
+      "desktop_only": null
     },
     {
       "name": "Slipbox",
@@ -9055,7 +9479,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "cardbox-mobile"
+      "plugin_id": "cardbox-mobile",
+      "desktop_only": null
     },
     {
       "name": "yuhanbo-opencode",
@@ -9078,7 +9503,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "yuhanbo-opencode"
+      "plugin_id": "yuhanbo-opencode",
+      "desktop_only": null
     },
     {
       "name": "Clowder Atlas",
@@ -9097,7 +9523,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "clowder-atlas"
+      "plugin_id": "clowder-atlas",
+      "desktop_only": null
     },
     {
       "name": "Novel View",
@@ -9121,7 +9548,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "novel-view"
+      "plugin_id": "novel-view",
+      "desktop_only": null
     },
     {
       "name": "Cloudflare Image Uploader",
@@ -9140,7 +9568,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh.md",
       "in_registry": true,
-      "plugin_id": "cloudflare-image-uploader"
+      "plugin_id": "cloudflare-image-uploader",
+      "desktop_only": null
     },
     {
       "name": "Diary Cards",
@@ -9159,7 +9588,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-TW.md",
       "in_registry": true,
-      "plugin_id": "diary-cards"
+      "plugin_id": "diary-cards",
+      "desktop_only": null
     },
     {
       "name": "Playdown",
@@ -9179,7 +9609,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "playdown"
+      "plugin_id": "playdown",
+      "desktop_only": null
     },
     {
       "name": "Vellum",
@@ -9201,7 +9632,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-TW.md",
       "in_registry": true,
-      "plugin_id": "vellum"
+      "plugin_id": "vellum",
+      "desktop_only": null
     },
     {
       "name": "Countdown Day",
@@ -9220,7 +9652,8 @@
       "zh": "ui",
       "zh_evidence": "src/settings-i18n/locales/zh.ts",
       "in_registry": true,
-      "plugin_id": "countdown-day"
+      "plugin_id": "countdown-day",
+      "desktop_only": null
     },
     {
       "name": "NoteHarbor Sync",
@@ -9239,7 +9672,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-cn.md",
       "in_registry": true,
-      "plugin_id": "remotely-sync"
+      "plugin_id": "remotely-sync",
+      "desktop_only": null
     },
     {
       "name": "Bilingual Reader",
@@ -9258,7 +9692,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "bilingual-reader"
+      "plugin_id": "bilingual-reader",
+      "desktop_only": null
     },
     {
       "name": "DocWen Assistant",
@@ -9278,7 +9713,8 @@
       "zh": "listed",
       "zh_evidence": "",
       "in_registry": true,
-      "plugin_id": "docwen-assistant"
+      "plugin_id": "docwen-assistant",
+      "desktop_only": null
     },
     {
       "name": "Dora Dashboard",
@@ -9298,7 +9734,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "dora-dashboard"
+      "plugin_id": "dora-dashboard",
+      "desktop_only": null
     },
     {
       "name": "Family Tree Canvas",
@@ -9317,7 +9754,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "family-tree-canvas"
+      "plugin_id": "family-tree-canvas",
+      "desktop_only": null
     },
     {
       "name": "Org Live",
@@ -9337,7 +9775,8 @@
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
-      "plugin_id": "org-live"
+      "plugin_id": "org-live",
+      "desktop_only": null
     },
     {
       "name": "PageInk",
@@ -9358,7 +9797,8 @@
       "zh": "docs",
       "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "pageink"
+      "plugin_id": "pageink",
+      "desktop_only": null
     }
   ]
 }

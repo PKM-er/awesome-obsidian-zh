@@ -95,12 +95,19 @@ def explain(plugin):
     return label
 
 
+MOBILE_INTENT_RE = re.compile(r"手机|移动端|ios|android|ipad|平板", re.IGNORECASE)
+
+
 def caveats(plugin):
     flags = []
     if plugin.get("archived"):
         flags.append("仓库已归档，安装前确认还能用")
     elif plugin.get("stale"):
         flags.append("长期未更新")
+    if plugin.get("desktop_only") is True:
+        flags.append("仅限桌面端（不支持手机/平板）")
+    elif plugin.get("desktop_only") is False:
+        flags.append("支持桌面与移动端")
     if plugin.get("tier") == "observe":
         flags.append("观察区新插件，尚未列入主表")
     return flags
@@ -155,11 +162,16 @@ def _is_excluded(plugin, excluded):
     return bool(keys & excluded)
 
 
-def recommend(need, prefer=None, limit=3, exclude=None):
+def recommend(need, prefer=None, limit=3, exclude=None, mobile=False):
     data = find.load_index()
     all_plugins = data.get("plugins", [])
     excluded_set = {x.strip().lower() for x in (exclude or ()) if isinstance(x, str) and x.strip()}
-    plugins = [p for p in all_plugins if not _is_excluded(p, excluded_set)]
+    require_mobile = bool(mobile or MOBILE_INTENT_RE.search(need or ""))
+    plugins = [
+        p for p in all_plugins
+        if not _is_excluded(p, excluded_set)
+        and not (require_mobile and p.get("desktop_only") is True)
+    ]
     excluded_count = len(all_plugins) - len(plugins)
     labels = data.get("capability_labels", {})
     keywords = data.get("capability_keywords", {})
@@ -274,6 +286,7 @@ def main(argv=None):
         help="偏好：zh 中文界面 / easy 上手 / stable 稳定 / rich 功能全",
     )
     parser.add_argument("--limit", type=int, default=3)
+    parser.add_argument("--mobile", action="store_true", help="排除仅限桌面端（desktop_only=true）的插件")
     parser.add_argument("--exclude", default="", help="逗号分隔要跳过的插件 id、名称或 repo")
     parser.add_argument("--installed-file", default="", help="读取 .obsidian/community-plugins.json 自动跳过已装插件")
     parser.add_argument("--ask", action="store_true", help="只打印要问用户的两个问题")
@@ -285,7 +298,7 @@ def main(argv=None):
         return 0
 
     excluded = load_excluded(args.exclude, args.installed_file or None)
-    result = recommend(args.need.strip(), args.prefer, args.limit, exclude=excluded)
+    result = recommend(args.need.strip(), args.prefer, args.limit, exclude=excluded, mobile=args.mobile)
     if args.json:
         payload = {k: v for k, v in result.items() if k != "groups"}
         print(json.dumps(payload, ensure_ascii=False, indent=2))

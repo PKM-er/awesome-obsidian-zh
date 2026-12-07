@@ -274,6 +274,10 @@ def fmt_plugin(plugin, mark_unvetted=False):
         flags.append("已归档")
     elif plugin.get("stale"):
         flags.append("长期未更新")
+    if plugin.get("desktop_only") is True:
+        flags.append("仅桌面端")
+    elif plugin.get("desktop_only") is False:
+        flags.append("支持移动端")
     if plugin.get("tier") == "observe":
         flags.append("观察区")
     if mark_unvetted:
@@ -322,6 +326,7 @@ def main(argv=None):
     parser.add_argument("--category", help="按分类过滤（见 references/categories.md）")
     parser.add_argument("--zh", default="", help="只保留中文支持层级：ui,docs,listed")
     parser.add_argument("--tier", choices=["listed", "observe"], help="只保留主表或观察区")
+    parser.add_argument("--mobile", action="store_true", help="排除明确仅限桌面端（desktop_only=true）的插件")
     parser.add_argument("--limit", type=int, default=5)
     parser.add_argument("--json", action="store_true", help="输出 JSON")
     parser.add_argument(
@@ -344,6 +349,8 @@ def main(argv=None):
         if args.tier and plugin.get("tier") != args.tier:
             continue
         if zh_filter and plugin.get("zh") not in zh_filter:
+            continue
+        if args.mobile and plugin.get("desktop_only") is True:
             continue
         if groups and not matches(plugin, groups):
             continue
