@@ -124,9 +124,43 @@ def score(plugin, groups, wanted, neighbor_caps, prefer):
     )
 
 
-def recommend(need, prefer=None, limit=3):
+def load_excluded(exclude_arg="", installed_file=None):
+    """Collect plugin ids, names or repos to skip (case-insensitive)."""
+    excluded = set()
+    if exclude_arg:
+        for item in exclude_arg.split(","):
+            cleaned = item.strip().lower()
+            if cleaned:
+                excluded.add(cleaned)
+    if installed_file:
+        try:
+            raw = json.loads(Path(installed_file).read_text(encoding="utf-8"))
+            if isinstance(raw, list):
+                for item in raw:
+                    if isinstance(item, str) and item.strip():
+                        excluded.add(item.strip().lower())
+        except (OSError, ValueError) as exc:
+            print(f"warning: could not read installed file {installed_file}: {exc}", file=sys.stderr)
+    return excluded
+
+
+def _is_excluded(plugin, excluded):
+    if not excluded:
+        return False
+    keys = {
+        (plugin.get("plugin_id") or "").strip().lower(),
+        (plugin.get("name") or "").strip().lower(),
+        (plugin.get("repo") or "").strip().lower(),
+    }
+    return bool(keys & excluded)
+
+
+def recommend(need, prefer=None, limit=3, exclude=None):
     data = find.load_index()
-    plugins = data.get("plugins", [])
+    all_plugins = data.get("plugins", [])
+    excluded_set = {x.strip().lower() for x in (exclude or ()) if isinstance(x, str) and x.strip()}
+    plugins = [p for p in all_plugins if not _is_excluded(p, excluded_set)]
+    excluded_count = len(all_plugins) - len(plugins)
     labels = data.get("capability_labels", {})
     keywords = data.get("capability_keywords", {})
     groups = find.token_groups(need)
@@ -176,6 +210,7 @@ def recommend(need, prefer=None, limit=3):
         "labels": labels,
         "wanted": wanted,
         "confidence": confidence,
+        "excluded_count": excluded_count,
         "results": top,
         "alternatives": alternatives,
     }
@@ -186,7 +221,8 @@ def render(result):
     labels = result["labels"]
     caps = "、".join(labels.get(c, c) for c in result["wanted"])
     print(f"## 需求：{need}")
-    print(f"识别到的能力：{caps or '（未识别，按关键词匹配）'}\n")
+    extra = f" · 已跳过 {result['excluded_count']} 个已装/排除插件" if result.get("excluded_count") else ""
+    print(f"识别到的能力：{caps or '（未识别，按关键词匹配）'}{extra}\n")
     if not result["wanted"] and result["confidence"] < 10:
         print("（这段需求更像场景，补一句具体痛点或「是否必须中文界面」，排序会更准）\n")
 
@@ -238,6 +274,8 @@ def main(argv=None):
         help="偏好：zh 中文界面 / easy 上手 / stable 稳定 / rich 功能全",
     )
     parser.add_argument("--limit", type=int, default=3)
+    parser.add_argument("--exclude", default="", help="逗号分隔要跳过的插件 id、名称或 repo")
+    parser.add_argument("--installed-file", default="", help="读取 .obsidian/community-plugins.json 自动跳过已装插件")
     parser.add_argument("--ask", action="store_true", help="只打印要问用户的两个问题")
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args(argv)
@@ -246,7 +284,8 @@ def main(argv=None):
         print(QUESTIONS)
         return 0
 
-    result = recommend(args.need.strip(), args.prefer, args.limit)
+    excluded = load_excluded(args.exclude, args.installed_file or None)
+    result = recommend(args.need.strip(), args.prefer, args.limit, exclude=excluded)
     if args.json:
         payload = {k: v for k, v in result.items() if k != "groups"}
         print(json.dumps(payload, ensure_ascii=False, indent=2))

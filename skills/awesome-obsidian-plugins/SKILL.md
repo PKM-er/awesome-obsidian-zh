@@ -16,8 +16,10 @@ fallback, not the default.
 
 ```bash
 # inside this skill directory
-python scripts/recommend.py --ask                     # the two questions to ask
+python scripts/recommend.py --ask                     # the two questions to ask on cold start
 python scripts/recommend.py --need "手机上同步笔记" --prefer zh
+python scripts/recommend.py --need "手机上同步笔记" --installed-file /path/to/vault/.obsidian/community-plugins.json
+python scripts/recommend.py --need "看板" --exclude "obsidian-kanban,Thino"
 python scripts/find.py 看板                            # keyword/category browsing
 python scripts/find.py 同步 --zh ui,docs --limit 3
 python scripts/find.py --category 任务与日程管理

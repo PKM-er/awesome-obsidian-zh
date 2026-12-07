@@ -33,9 +33,11 @@
 
 ```bash
 python skills/awesome-obsidian-plugins/scripts/recommend.py --need "手机上同步笔记" --prefer zh
+python skills/awesome-obsidian-plugins/scripts/recommend.py --need "手机上同步笔记" --installed-file /path/to/.obsidian/community-plugins.json
 ```
 
 - `--prefer`：`zh`=中文界面、`easy`=上手快、`stable`=稳定省心、`rich`=功能最全；没有偏好可省略。
+- `--exclude` / `--installed-file`：跳过用户已装插件（支持逗号分隔 id/名称，或直接读取 `.obsidian/community-plugins.json`）。
 - 每条给出：名字 + 仓库 + `plugin_id`（或 BRAT 仓库）+ 中文分级与证据 + 最后更新 + 一句「为什么适合你」。
 - 3 条要有分工（一条主推、两条替代），说清差异；不要罗列长表。
 - 没有合适的就直说「清单里没有」，再考虑 `find.py --registry` 回退官方市场并标注未核验。

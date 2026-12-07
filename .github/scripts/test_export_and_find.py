@@ -617,6 +617,52 @@ class TestRecommendScript(unittest.TestCase):
             issues = cp.validate_plugins_json(bad_p)
             self.assertEqual(len(issues), 2)
 
+    def test_recommend_excludes_installed_by_flag_and_file(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            installed_p = os.path.join(tmpdir, "community-plugins.json")
+            with open(installed_p, "w", encoding="utf-8") as f:
+                json.dump(["obsidian-livesync"], f)
+            rc, out = self._run([
+                "--need", "手机上同步笔记",
+                "--exclude", "Nutstore Sync",
+                "--installed-file", installed_p,
+                "--json",
+            ])
+        self.assertEqual(rc, 0)
+        data = json.loads(out)
+        names = [p["name"] for p in data["results"] + data["alternatives"]]
+        self.assertNotIn("LiveSync", names)
+        self.assertNotIn("Nutstore Sync", names)
+        self.assertEqual(data["excluded_count"], 2)
+
+    def test_curated_zh_overrides_applied_in_export(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            ok_resp = mock.Mock()
+            ok_resp.json.return_value = [{"repo": "u/alpha", "id": "alpha-id"}]
+            ok_resp.raise_for_status.return_value = None
+            readme_p = os.path.join(tmpdir, "README.md")
+            with open(readme_p, "w", encoding="utf-8") as f:
+                f.write(TestExportPluginsJson.README_SAMPLE)
+            recent = datetime.now(timezone.utc).isoformat()
+            fresh_p = os.path.join(tmpdir, "freshness_cache.json")
+            zh_p = os.path.join(tmpdir, "zh_cache.json")
+            with open(fresh_p, "w", encoding="utf-8") as f:
+                json.dump({}, f)
+            with open(zh_p, "w", encoding="utf-8") as f:
+                json.dump({"u/alpha": {"zh": "listed", "zh_evidence": "", "stars": 5, "checked_at": recent}}, f)
+            with (
+                mock.patch.object(cp, "README_PATH", readme_p),
+                mock.patch.object(cp, "PLUGINS_JSON", os.path.join(tmpdir, "plugins.json")),
+                mock.patch.object(cp, "FRESHNESS_CACHE_FILE", fresh_p),
+                mock.patch.object(cp, "ZH_CACHE_FILE", zh_p),
+                mock.patch.object(cp, "read_observe_text", return_value=""),
+                mock.patch.object(cp, "CURATED_ZH", {"u/alpha": {"zh": "ui", "zh_evidence": "curated: 原生中文界面"}}),
+                mock.patch.object(cp.requests, "get", return_value=ok_resp),
+            ):
+                payload = cp.export_plugins_json()
+            self.assertEqual(payload["plugins"][0]["zh"], "ui")
+            self.assertEqual(payload["plugins"][0]["zh_evidence"], "curated: 原生中文界面")
+
 
 if __name__ == "__main__":
     unittest.main()

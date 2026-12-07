@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awesome Obsidian 中文插件检索</title>
+  <style>
+    :root {
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --surface-2: #f1f3f7;
+      --border: #e3e6ee;
+      --text: #1c1e26;
+      --muted: #606776;
+      --accent: #7c3aed;
+      --accent-soft: #ede9fe;
+      --green: #0f766e;
+      --green-soft: #ccfbf1;
+      --blue: #1d4ed8;
+      --blue-soft: #dbeafe;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --radius: 12px;
+      --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 4px 12px rgba(16, 24, 40, 0.03);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111318;
+        --surface: #191c24;
+        --surface-2: #222631;
+        --border: #2c3140;
+        --text: #eceff4;
+        --muted: #98a2b3;
+        --accent: #a78bfa;
+        --accent-soft: #2e1f4d;
+        --green: #5eead4;
+        --green-soft: #133936;
+        --blue: #93c5fd;
+        --blue-soft: #172a4a;
+        --amber: #fcd34d;
+        --amber-soft: #3d2c12;
+        --shadow: none;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 18px 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 20px; }
+    h1 { margin: 0; font-size: 1.6rem; letter-spacing: -0.02em; }
+    .subtitle { margin: 4px 0 0; color: var(--muted); font-size: 0.94rem; }
+    .links { display: flex; gap: 10px; flex-wrap: wrap; font-size: 0.88rem; }
+    .links a { color: var(--accent); text-decoration: none; padding: 5px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+    .links a:hover { border-color: var(--accent); }
+
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .search-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    input[type="search"], select {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 13px;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    input[type="search"] { flex: 1 1 280px; }
+    input[type="search"]:focus, select:focus { border-color: var(--accent); }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .chip:hover { border-color: var(--accent); color: var(--text); }
+    .chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+    .meta-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 0.88rem; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card-title { font-weight: 650; font-size: 1.02rem; color: var(--text); text-decoration: none; }
+    .card-title:hover { color: var(--accent); }
+    .author { font-size: 0.8rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .desc { margin: 0; font-size: 0.9rem; color: var(--text); flex: 1; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+    .badge { font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; font-weight: 500; }
+    .badge-ui { background: var(--green-soft); color: var(--green); }
+    .badge-docs { background: var(--blue-soft); color: var(--blue); }
+    .badge-listed { background: var(--surface-2); color: var(--muted); }
+    .badge-observe { background: var(--amber-soft); color: var(--amber); }
+    .badge-cap { background: var(--surface-2); color: var(--muted); }
+    .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--muted); }
+    .install-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .install-btn.secondary { border-color: var(--border); background: var(--surface-2); color: var(--text); font-weight: 500; }
+    .install-btn:hover { opacity: 0.9; }
+    .empty { text-align: center; padding: 48px 16px; color: var(--muted); background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Awesome Obsidian 中文插件检索</h1>
+        <p class="subtitle" id="statsLine">正在加载 plugins.json…</p>
+      </div>
+      <div class="links">
+        <a id="repoLink" href="./README.md" target="_blank" rel="noopener">仓库主页</a>
+        <a id="i18nLink" href="./I18N_GUIDE.md" target="_blank" rel="noopener">社区汉化指引</a>
+        <a href="./plugins.json" target="_blank" rel="noopener">plugins.json</a>
+      </div>
+    </header>
+
+    <section class="controls">
+      <div class="search-row">
+        <input id="q" type="search" placeholder="搜索插件名、功能、作者或场景（如：同步、公众号、思维导图、PDF、AI）…" autocomplete="off" />
+        <select id="tier">
+          <option value="all">全部档位</option>
+          <option value="listed">仅精选主表</option>
+          <option value="observe">仅新插件观察区</option>
+        </select>
+        <select id="zh">
+          <option value="all">全部中文支持</option>
+          <option value="ui">自带中文界面</option>
+          <option value="ui_docs">中文界面或文档</option>
+        </select>
+        <select id="category">
+          <option value="all">全部分类</option>
+        </select>
+        <select id="sort">
+          <option value="rank">综合推荐</option>
+          <option value="stars">Star 最多</option>
+          <option value="updated">最近更新</option>
+        </select>
+      </div>
+      <div class="chips" id="capChips"></div>
+    </section>
+
+    <div class="meta-bar">
+      <span id="resultCount"></span>
+      <button class="chip" id="resetBtn" type="button" style="display:none">重置筛选</button>
+    </div>
+
+    <main id="grid" class="grid"></main>
+  </div>
+
+  <script>
+    const ZH_SCORE = { ui: 3, docs: 2, listed: 1, unknown: 0 };
+    const ZH_TEXT = { ui: "自带中文界面", docs: "中文文档", listed: "仅收录", unknown: "未核验" };
+
+    const state = { data: null, q: "", tier: "all", zh: "all", category: "all", sort: "rank", cap: "" };
+    const $ = (id) => document.getElementById(id);
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function rankScore(p) {
+      const tierBonus = p.tier === "listed" ? 1000 : 0;
+      const zhBonus = (ZH_SCORE[p.zh] || 0) * 20;
+      const liveBonus = (p.archived || p.stale) ? 0 : 10;
+      return tierBonus + zhBonus + liveBonus + Math.log2((p.stars || 0) + 1);
+    }
+
+    function renderChips() {
+      const labels = state.data.capability_labels || {};
+      const counts = state.data.capability_counts || {};
+      const container = $("capChips");
+      container.innerHTML = "";
+      Object.entries(labels).forEach(([key, label]) => {
+        if (!counts[key]) return;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip" + (state.cap === key ? " active" : "");
+        btn.textContent = `${label} (${counts[key]})`;
+        btn.onclick = () => {
+          state.cap = state.cap === key ? "" : key;
+          renderChips();
+          renderList();
+        };
+        container.appendChild(btn);
+      });
+    }
+
+    function renderList() {
+      if (!state.data) return;
+      const labels = state.data.capability_labels || {};
+      const terms = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let list = state.data.plugins.filter((p) => {
+        if (state.tier !== "all" && p.tier !== state.tier) return false;
+        if (state.zh === "ui" && p.zh !== "ui") return false;
+        if (state.zh === "ui_docs" && p.zh !== "ui" && p.zh !== "docs") return false;
+        if (state.category !== "all" && p.category !== state.category) return false;
+        if (state.cap && !(p.capabilities || []).includes(state.cap)) return false;
+        if (terms.length) {
+          const capText = (p.capabilities || []).map((c) => labels[c] || c).join(" ");
+          const hay = `${p.name} ${p.description} ${p.author} ${p.repo} ${p.category} ${capText}`.toLowerCase();
+          if (!terms.every((t) => hay.includes(t))) return false;
+        }
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (state.sort === "stars") return (b.stars || 0) - (a.stars || 0);
+        if (state.sort === "updated") return (b.updated || "").localeCompare(a.updated || "");
+        return rankScore(b) - rankScore(a);
+      });
+
+      const hasFilter = state.q || state.tier !== "all" || state.zh !== "all" || state.category !== "all" || state.cap;
+      $("resetBtn").style.display = hasFilter ? "inline-block" : "none";
+      $("resultCount").textContent = `共匹配 ${list.length} / ${state.data.plugins.length} 个插件`;
+
+      const grid = $("grid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty" style="grid-column:1/-1">没有匹配的插件，试试放宽关键词或切换筛选条件。</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map((p) => {
+        const zhClass = p.zh === "ui" ? "badge-ui" : p.zh === "docs" ? "badge-docs" : "badge-listed";
+        const zhTitle = p.zh_evidence ? ` title="${esc(p.zh_evidence)}"` : "";
+        const caps = (p.capabilities || []).slice(0, 3).map((c) => `<span class="badge badge-cap">${esc(labels[c] || c)}</span>`).join("");
+        const observeBadge = p.tier === "observe" ? `<span class="badge badge-observe">观察区</span>` : "";
+        const installHtml = p.in_registry && p.plugin_id
+          ? `<a class="install-btn" href="obsidian://show-plugin?id=${encodeURIComponent(p.plugin_id)}">在 Obsidian 中安装</a>`
+          : `<button class="install-btn secondary" type="button" data-copy="${esc(p.repo)}">复制 BRAT 地址</button>`;
+        return `
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <a class="card-title" href="https://github.com/${esc(p.repo)}" target="_blank" rel="noopener">${esc(p.name)}</a>
+                <div class="author">${esc(p.author)} · ${esc(p.category)}</div>
+              </div>
+              <span class="badge ${zhClass}"${zhTitle}>${ZH_TEXT[p.zh] || esc(p.zh)}</span>
+            </div>
+            <p class="desc">${esc(p.description)}</p>
+            <div class="badges">${observeBadge}${caps}</div>
+            <div class="card-foot">
+              <span>★ ${p.stars || 0} · ${esc(p.updated || "未知")} 更新</span>
+              ${installHtml}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-copy]").forEach((btn) => {
+        btn.onclick = async () => {
+          const repo = btn.getAttribute("data-copy");
+          try {
+            await navigator.clipboard.writeText(repo);
+            btn.textContent = "已复制 " + repo;
+            setTimeout(() => { btn.textContent = "复制 BRAT 地址"; }, 1600);
+          } catch (_) {
+            prompt("复制 BRAT 仓库地址：", repo);
+          }
+        };
+      });
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("./plugins.json", { cache: "no-cache" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        state.data = await res.json();
+        if (state.data.source) {
+          $("repoLink").href = state.data.source;
+          $("i18nLink").href = state.data.source + "/blob/main/I18N_GUIDE.md";
+        }
+        const c = state.data.counts || {};
+        $("statsLine").textContent = `共收录 ${c.plugins || 0} 个精选插件 · 自带中文界面 ${c.zh_ui || 0} · 中文文档 ${c.zh_docs || 0} · 官方市场可直装 ${c.in_registry || 0}`;
+        const catSel = $("category");
+        (state.data.categories || []).forEach((cat) => {
+          const opt = document.createElement("option");
+          opt.value = cat;
+          opt.textContent = cat;
+          catSel.appendChild(opt);
+        });
+        renderChips();
+        renderList();
+      } catch (err) {
+        $("statsLine").textContent = "加载 plugins.json 失败：" + err.message;
+      }
+    }
+
+    $("q").addEventListener("input", (e) => { state.q = e.target.value; renderList(); });
+    $("tier").addEventListener("change", (e) => { state.tier = e.target.value; renderList(); });
+    $("zh").addEventListener("change", (e) => { state.zh = e.target.value; renderList(); });
+    $("category").addEventListener("change", (e) => { state.category = e.target.value; renderList(); });
+    $("sort").addEventListener("change", (e) => { state.sort = e.target.value; renderList(); });
+    $("resetBtn").addEventListener("click", () => {
+      state.q = ""; state.tier = "all"; state.zh = "all"; state.category = "all"; state.cap = "";
+      $("q").value = ""; $("tier").value = "all"; $("zh").value = "all"; $("category").value = "all";
+      renderChips();
+      renderList();
+    });
+
+    init();
+  </script>
+</body>
+</html>

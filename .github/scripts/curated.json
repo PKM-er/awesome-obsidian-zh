@@ -513,5 +513,31 @@
     "Penbook Notes": "多媒体与附件",
     "Best Mermaid": "编辑与格式化",
     "Rich Search": "链接与知识管理"
+  },
+  "zh_overrides": {
+    "elliott-json-park/obsidian-class-timetable": {
+      "zh": "ui",
+      "zh_evidence": "curated: 界面支持中文"
+    },
+    "venvk/obsidian-library-plugin": {
+      "zh": "ui",
+      "zh_evidence": "curated: 界面和说明文档均有中文"
+    },
+    "Quorafind/Obsidian-Thino": {
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面"
+    },
+    "makediff/obsidian-wucai": {
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面"
+    },
+    "MarkMindCkm/obsidian-markmind": {
+      "zh": "ui",
+      "zh_evidence": "curated: 内置中文界面"
+    },
+    "SakenW/trans-hub-obsidian-localizer": {
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面"
+    }
   }
 }

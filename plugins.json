@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:21:54+00:00",
+  "generated_at": "2026-12-07T08:45:15+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
     "plugins": 438,
     "categories": 12,
-    "zh_ui": 88,
+    "zh_ui": 94,
     "zh_docs": 311,
-    "zh_listed": 39,
+    "zh_listed": 33,
     "zh_unknown": 0,
     "in_registry": 423
   },
@@ -30,28 +30,32 @@
     "learning": "学习记忆",
     "data": "数据处理",
     "translation": "翻译本地化",
+    "security": "安全加密",
     "dev": "开发调试",
-    "automation": "自动化流程"
+    "automation": "自动化流程",
+    "fun": "趣味娱乐"
   },
   "capability_counts": {
     "sync": 57,
     "publish": 46,
     "writing": 34,
-    "knowledge": 70,
-    "tasks": 55,
-    "reading": 58,
+    "knowledge": 71,
+    "tasks": 58,
+    "reading": 59,
     "media": 63,
-    "ai": 69,
-    "ui": 133,
-    "editing": 99,
+    "ai": 70,
+    "ui": 135,
+    "editing": 101,
     "canvas": 40,
     "search": 45,
     "chinese": 12,
     "learning": 20,
     "data": 59,
     "translation": 8,
+    "security": 9,
     "dev": 16,
-    "automation": 29
+    "automation": 30,
+    "fun": 5
   },
   "capability_keywords": {
     "sync": {
@@ -133,7 +137,8 @@
         "别名",
         "译名",
         "笔记历史",
-        "目录"
+        "目录",
+        "相对路径"
       ],
       "ascii": [
         "graph",
@@ -157,7 +162,9 @@
         "习惯",
         "倒数日",
         "纪念日",
-        "日记"
+        "日记",
+        "时间线",
+        "短想法"
       ],
       "ascii": [
         "task",
@@ -191,7 +198,8 @@
         "epub",
         "kindle",
         "weread",
-        "book"
+        "book",
+        "excerpt"
       ]
     },
     "media": {
@@ -226,7 +234,8 @@
         "向量",
         "AI 助手",
         "智能体",
-        "代理"
+        "代理",
+        "文本生成"
       ],
       "ascii": [
         "ai",
@@ -262,7 +271,8 @@
         "窗口",
         "导航",
         "浮窗",
-        "文件列表"
+        "文件列表",
+        "组件"
       ],
       "ascii": [
         "theme",
@@ -279,7 +289,8 @@
         "cursor",
         "tray",
         "window",
-        "navigator"
+        "navigator",
+        "widget"
       ]
     },
     "editing": {
@@ -298,7 +309,9 @@
         "剪贴板",
         "加粗",
         "斜体",
-        "标点"
+        "标点",
+        "复制笔记",
+        "复制并追加"
       ],
       "ascii": [
         "markdown",
@@ -435,6 +448,21 @@
         "locale"
       ]
     },
+    "security": {
+      "cjk": [
+        "加密",
+        "密码",
+        "密文",
+        "锁屏",
+        "隐私"
+      ],
+      "ascii": [
+        "encrypt",
+        "password",
+        "aes",
+        "lock"
+      ]
+    },
     "dev": {
       "cjk": [
         "开发",
@@ -467,7 +495,9 @@
         "命令",
         "工作流",
         "批量",
-        "批处理"
+        "批处理",
+        "实用功能",
+        "工具箱"
       ],
       "ascii": [
         "template",
@@ -476,6 +506,21 @@
         "workflow",
         "macro",
         "command"
+      ]
+    },
+    "fun": {
+      "cjk": [
+        "象棋",
+        "棋局",
+        "棋盘",
+        "游戏",
+        "养成"
+      ],
+      "ascii": [
+        "chess",
+        "xiangqi",
+        "bingo",
+        "game"
       ]
     }
   },
@@ -772,7 +817,8 @@
       "tier": "listed",
       "description": "拟物风格的桌面便笺与小组件，实时预览，贴壁纸，与库同步",
       "capabilities": [
-        "sync"
+        "sync",
+        "ui"
       ],
       "updated": "2026-10",
       "archived": false,
@@ -1333,6 +1379,7 @@
         "sync",
         "writing",
         "knowledge",
+        "tasks",
         "data"
       ],
       "updated": "2026-12",
@@ -1430,7 +1477,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "集成多种实用功能，解决日常使用中的琐碎问题。",
-      "capabilities": [],
+      "capabilities": [
+        "automation"
+      ],
       "updated": "2026-02",
       "archived": false,
       "stale": false,
@@ -1547,7 +1596,9 @@
       "category": "链接与知识管理",
       "tier": "listed",
       "description": "当文件移动时，自动更新指向该文件的相对路径链接。",
-      "capabilities": [],
+      "capabilities": [
+        "knowledge"
+      ],
       "updated": "2025-10",
       "archived": false,
       "stale": false,
@@ -1632,8 +1683,8 @@
       "archived": false,
       "stale": false,
       "stars": 6,
-      "zh": "listed",
-      "zh_evidence": "",
+      "zh": "ui",
+      "zh_evidence": "curated: 界面支持中文",
       "in_registry": true,
       "plugin_id": "class-timetable"
     },
@@ -1713,8 +1764,8 @@
       "archived": false,
       "stale": false,
       "stars": 1375,
-      "zh": "listed",
-      "zh_evidence": "",
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面",
       "in_registry": true,
       "plugin_id": "obsidian-memos"
     },
@@ -2300,8 +2351,8 @@
       "archived": false,
       "stale": false,
       "stars": 4,
-      "zh": "listed",
-      "zh_evidence": "",
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面",
       "in_registry": true,
       "plugin_id": "trans-hub-plugin-localizer"
     },
@@ -2312,7 +2363,9 @@
       "category": "AI 辅助",
       "tier": "listed",
       "description": "基于笔记标签和上下文，提供智能文本生成建议。",
-      "capabilities": [],
+      "capabilities": [
+        "ai"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -2580,7 +2633,8 @@
       "tier": "listed",
       "description": "无服务器局域网同步：自动发现设备、加密传输、亚秒级更新",
       "capabilities": [
-        "sync"
+        "sync",
+        "security"
       ],
       "updated": "2026-08",
       "archived": false,
@@ -2728,8 +2782,8 @@
       "archived": false,
       "stale": false,
       "stars": 13,
-      "zh": "listed",
-      "zh_evidence": "",
+      "zh": "ui",
+      "zh_evidence": "curated: 原生中文界面",
       "in_registry": false,
       "plugin_id": ""
     },
@@ -3042,7 +3096,8 @@
       "capabilities": [
         "knowledge",
         "media",
-        "search"
+        "search",
+        "security"
       ],
       "updated": "2026-11",
       "archived": false,
@@ -3197,7 +3252,9 @@
       "category": "效率与系统",
       "tier": "listed",
       "description": "为指定的笔记或文件夹设置访问密码。",
-      "capabilities": [],
+      "capabilities": [
+        "security"
+      ],
       "updated": "2026-08",
       "archived": false,
       "stale": false,
@@ -3443,8 +3500,8 @@
       "archived": false,
       "stale": false,
       "stars": 1074,
-      "zh": "listed",
-      "zh_evidence": "",
+      "zh": "ui",
+      "zh_evidence": "curated: 内置中文界面",
       "in_registry": true,
       "plugin_id": "obsidian-markmind"
     },
@@ -3585,7 +3642,8 @@
       "description": "写作养成游戏：每日字数目标、专注计时与完成任务换经验金币，像素猫随写作成长",
       "capabilities": [
         "writing",
-        "tasks"
+        "tasks",
+        "fun"
       ],
       "updated": "2026-12",
       "archived": false,
@@ -3628,14 +3686,15 @@
         "knowledge",
         "ui",
         "search",
-        "data"
+        "data",
+        "fun"
       ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
       "stars": 31,
-      "zh": "listed",
-      "zh_evidence": "",
+      "zh": "ui",
+      "zh_evidence": "curated: 界面和说明文档均有中文",
       "in_registry": true,
       "plugin_id": "library"
     },
@@ -3646,7 +3705,9 @@
       "category": "娱乐与多媒体",
       "tier": "listed",
       "description": "国际象棋（含 Chess960）的变着树，在 Obsidian 中展开棋局分支。",
-      "capabilities": [],
+      "capabilities": [
+        "fun"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3663,7 +3724,9 @@
       "category": "娱乐与多媒体",
       "tier": "listed",
       "description": "中国象棋变体树，用于在 Obsidian 中可视化棋局分支。",
-      "capabilities": [],
+      "capabilities": [
+        "fun"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -3859,6 +3922,7 @@
       "description": "把书籍笔记变成书架、阅读视图、时间线和阅读统计。微信读书与苹果图书可同时同步，AI 还会给出阅读分析、推荐与反向推荐。",
       "capabilities": [
         "sync",
+        "tasks",
         "reading",
         "ai",
         "ui",
@@ -4142,7 +4206,8 @@
       "description": "把加密后的笔记与附件同步到自建 WebDAV 服务器，多个库各用一把独立密钥。",
       "capabilities": [
         "sync",
-        "media"
+        "media",
+        "security"
       ],
       "updated": "2026-11",
       "archived": false,
@@ -4681,7 +4746,8 @@
       "tier": "observe",
       "description": "端到端加密的跨设备同步，可自建服务器并分享给朋友",
       "capabilities": [
-        "sync"
+        "sync",
+        "security"
       ],
       "updated": "2026-10",
       "archived": false,
@@ -4776,7 +4842,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把想做的事情放进一张棋盘：完成一项，点亮一格；横、竖、对角线连成一线，就收获一次 Bingo。",
-      "capabilities": [],
+      "capabilities": [
+        "fun"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -4894,7 +4962,8 @@
       "tier": "observe",
       "description": "用 Google Drive 与百度网盘在电脑和手机间双向同步仓库，支持端到端加密与三路合并。",
       "capabilities": [
-        "sync"
+        "sync",
+        "security"
       ],
       "updated": "2026-12",
       "archived": false,
@@ -6209,7 +6278,8 @@
       "capabilities": [
         "sync",
         "media",
-        "data"
+        "data",
+        "security"
       ],
       "updated": "2026-11",
       "archived": false,
@@ -6807,7 +6877,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把库里的 .html 文件渲染成笔记中的可交互组件。",
-      "capabilities": [],
+      "capabilities": [
+        "ui"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -7471,7 +7543,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "在笔记库里写微博式短想法，每条最多 140 字并按时间线排列。",
-      "capabilities": [],
+      "capabilities": [
+        "tasks"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -7727,7 +7801,10 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "选中任意笔记中的文字，一次操作即可复制并追加到预设的目标笔记，原笔记不变。",
-      "capabilities": [],
+      "capabilities": [
+        "reading",
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -8012,7 +8089,9 @@
       "category": "新插件观察区",
       "tier": "observe",
       "description": "按目标应用生成合适格式复制笔记：文档、Notion、Slack 等，本地转换不改原文。",
-      "capabilities": [],
+      "capabilities": [
+        "editing"
+      ],
       "updated": "2026-11",
       "archived": false,
       "stale": false,
@@ -8317,7 +8396,8 @@
       "tier": "observe",
       "description": "与自建 Tabularium 服务器端到端加密同步，路径混淆，口令只存本机",
       "capabilities": [
-        "sync"
+        "sync",
+        "security"
       ],
       "updated": "2026-11",
       "archived": false,
@@ -8704,7 +8784,8 @@
       "tier": "observe",
       "description": "在可信局域网内加密同步多台设备的笔记库，无需云服务器或账号。",
       "capabilities": [
-        "sync"
+        "sync",
+        "security"
       ],
       "updated": "2026-11",
       "archived": false,
