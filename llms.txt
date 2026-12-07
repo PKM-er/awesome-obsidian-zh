@@ -1,0 +1,51 @@
+# Awesome Obsidian 中文插件
+
+> 面向 AI agent 的 Obsidian 插件索引。约 400 条人工精选插件（中文优先），附中文支持证据、更新状态与安装 id。不是插件市场镜像；完整市场另有 1.1 万条，查询不到时会回退并标注「未收录、未核验」。
+
+## 这是什么
+
+- 人读主页：README.md（12 个分类 + 新插件观察区 + 精选中文主题）
+- 机器读索引：plugins.json
+- Agent 技能：skills/awesome-obsidian-plugins/SKILL.md（含 references/ 与 scripts/find.py）
+
+## 数据
+
+`plugins.json`：`{schema_version, generated_at, source, counts, categories, plugins[]}`。每条插件字段：
+
+- `name` / `repo`（owner/name）/ `author`
+- `category`：12 个分类之一；观察区条目的 `category` 为「新插件观察区」，用 `tier` 区分
+- `tier`：`listed`（主表）或 `observe`（新插件观察区，<30 天或 <5 star）
+- `description`：一行中文描述，可能带 `[已归档]`/`[长期未更新]` 标记
+- `updated`：`YYYY-MM`；`archived`/`stale`：新鲜度
+- `stars`
+- `zh`：中文支持分级 —— `ui`（仓库内有 zh 语言文件，证据见 `zh_evidence`）> `docs`（中文 README / `README.zh-CN.md` 等正文 ≥200 字，界面未核验）> `listed`（仅收录）> `unknown`
+- `in_registry` / `plugin_id`：是否在官方市场、可直接 `obsidian://show-plugin?id=` 安装
+
+## 怎么用（给 agent 的最短路径）
+
+1. 把用户需求映射到分类与关键词（分类见 README 或 skill 的 references/categories.md）。
+2. 查 `plugins.json`：主表（`listed`）永远排在观察区（`observe`）之前；同档内优先匹配度高且支持中文（`zh=ui`，其次 `docs`）的插件。
+3. 回答时给：插件名 + 仓库 + `plugin_id` + 中文分级与证据 + 最后更新 + 一句适配理由。
+4. 查不到：直说清单未收录（不等于不存在），可选回退官方 `community-plugins.json` 全量检索并标注未核验。
+
+也可以直接运行：`python skills/awesome-obsidian-plugins/scripts/find.py 看板`
+
+## 排序建议
+
+优先主表（`listed` > `observe`）；档位内按 `relevance + zh(ui=3/docs=2/listed=1/unknown=0) × 30 + maintained × 10 + log2(stars+1)` 排序。
+
+## 别做什么
+
+- 不要把 `docs` 说成「界面支持中文」。
+- 不要虚构 `plugin_id`；没有 id 就用 BRAT 或仓库地址。
+- 不要替用户安装或改仓库；只给建议与安装方式。
+- 不要声称覆盖全量市场：精选 ~400，市场 11k+。
+
+## 相关
+
+- 官方技能集：obsidianmd/obsidian-skills（obsidian-markdown / obsidian-cli / obsidian-bases / json-canvas / knap / defuddle / obsidian-headless）。插件问题归本索引，其余问题交给官方技能。
+- 汉化指引：I18N_GUIDE.md（给无代码用户的 AI Agent 提示词 + 4 步规程）。
+
+## 许可
+
+列表内容 CC/MIT 见 LICENSE.md；上游插件各自遵循其许可证。

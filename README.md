@@ -23,6 +23,7 @@
   - [其他工具](#其他工具)
 - [精选中文主题](#精选中文主题)
 - [社区汉化指引](#社区汉化指引)
+- [给 AI Agent 的插件索引](#给-ai-agent-的插件索引)
 - [贡献指南](#贡献指南)
 - [Star History](#star-history)
 <!-- TOC:END -->
@@ -293,6 +294,30 @@
 ```
 
 完整的 AI Agent 执行规程、手动参与步骤与欢迎汉化的热门插件列表，请查看 **[社区汉化指引（I18N_GUIDE.md）](I18N_GUIDE.md)**。
+
+## 给 AI Agent 的插件索引
+
+列表除了给人看，也给 Agent 用。下面三份机器可读入口都由 `.github/scripts/check_plugins.py --export` 从 README / OBSERVE / 新鲜度缓存生成，随每轮扫描自动更新：
+
+- **[`plugins.json`](plugins.json)** —— 收录的全部插件（主表 + 观察区）：`name`/`repo`/`author`/`category`/`tier`/`description`/`updated`/`archived`/`stars`/`zh`（中文支持分级：`ui` > `docs` > `listed`）/`zh_evidence`/`in_registry`/`plugin_id`。
+- **[`llms.txt`](llms.txt)** —— 给 LLM 的场景化使用说明：什么任务查哪里、怎么排序、怎么回答。
+- **[`skills/awesome-obsidian-plugins/`](skills/awesome-obsidian-plugins/SKILL.md)** —— 一个 Agent Skill：`SKILL.md` + 分类/中文核验/安装/贡献四份参考 + 纯标准库检索脚本 `scripts/find.py`。
+
+30 秒上手：
+
+```bash
+curl -s https://raw.githubusercontent.com/PKM-er/awesome-obsidian-zh/main/plugins.json \
+  | jq '[.plugins[] | select(.zh=="ui")] | length'
+
+python skills/awesome-obsidian-plugins/scripts/find.py 看板
+```
+
+它有两点明确的边界：
+
+- **中文优先，但不是纯中文清单。** 命中时优先推荐自带中文界面（`zh=ui`）或中文文档（`zh=docs`）的插件；没有中文方案时会直说，而不是硬凑。
+- **覆盖的是精选，不是全量。** 约 400 条不等于市场里的 1.1 万条；查不到不代表不存在，此时会回退到官方市场全量并标注「未收录、未核验」。
+
+如果你在用 Obsidian 官方技能集（`obsidianmd/obsidian-skills`），两者是互补关系：官方技能负责写笔记、仓库 CLI、Bases/Canvas、模板与同步，本 skill 只负责「该装哪个插件、它是否支持中文、怎么装」。
 
 ## 贡献指南
 
