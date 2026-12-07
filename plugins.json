@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:01:43+00:00",
+  "generated_at": "2026-12-07T08:21:54+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 417,
+    "plugins": 438,
     "categories": 12,
-    "zh_ui": 84,
-    "zh_docs": 295,
-    "zh_listed": 38,
+    "zh_ui": 88,
+    "zh_docs": 311,
+    "zh_listed": 39,
     "zh_unknown": 0,
-    "in_registry": 402
+    "in_registry": 423
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -34,24 +34,24 @@
     "automation": "自动化流程"
   },
   "capability_counts": {
-    "sync": 55,
-    "publish": 42,
-    "writing": 32,
-    "knowledge": 67,
-    "tasks": 52,
-    "reading": 55,
-    "media": 59,
-    "ai": 65,
-    "ui": 127,
-    "editing": 96,
-    "canvas": 39,
-    "search": 42,
+    "sync": 57,
+    "publish": 46,
+    "writing": 34,
+    "knowledge": 70,
+    "tasks": 55,
+    "reading": 58,
+    "media": 63,
+    "ai": 69,
+    "ui": 133,
+    "editing": 99,
+    "canvas": 40,
+    "search": 45,
     "chinese": 12,
-    "learning": 19,
-    "data": 57,
+    "learning": 20,
+    "data": 59,
     "translation": 8,
-    "dev": 15,
-    "automation": 28
+    "dev": 16,
+    "automation": 29
   },
   "capability_keywords": {
     "sync": {
@@ -707,6 +707,26 @@
       "plugin_id": "super-table"
     },
     {
+      "name": "ReadEase",
+      "repo": "LCPYM/readease-obsidian",
+      "author": "LCPYM",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "在阅读视图用浮动面板调节主题、字体、行距与页宽，并开启护眼滤色和阅读辅助。",
+      "capabilities": [
+        "reading",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 3,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "readease"
+    },
+    {
       "name": "Drawio Preview",
       "repo": "nnq7/obsidian-drawio-preview",
       "author": "nnq7",
@@ -813,7 +833,7 @@
         "editing",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 34,
@@ -881,6 +901,28 @@
       "zh_evidence": "README 中文",
       "in_registry": false,
       "plugin_id": ""
+    },
+    {
+      "name": "Mapdown",
+      "repo": "leftlive/mapdown",
+      "author": "leftlive",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "把 Markdown 笔记当思维导图编辑，图与正文共用同一文件、双向同步，可嵌入笔记",
+      "capabilities": [
+        "sync",
+        "writing",
+        "editing",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 7,
+      "zh": "docs",
+      "zh_evidence": "Readme-zh.md",
+      "in_registry": true,
+      "plugin_id": "mapdown"
     },
     {
       "name": "Keyword Decorator",
@@ -971,7 +1013,7 @@
         "writing",
         "reading"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -991,7 +1033,7 @@
         "editing",
         "canvas"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 20,
@@ -1183,6 +1225,45 @@
       "plugin_id": "syntax-palette"
     },
     {
+      "name": "Hierarchy Navigator",
+      "repo": "butfool/obsidian-hierarchy-navigator",
+      "author": "butfool",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "在每篇笔记顶部渲染父级、同级、子级导航块，不改源文件",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "hierarchy-navigator"
+    },
+    {
+      "name": "Text Reference",
+      "repo": "cimuyang/text-reference",
+      "author": "cimuyang",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "选中任意文字即可复制引用并粘贴进别的笔记，引文与出处合成行内链接，接入原生反向链接，原文改动时提示核对。",
+      "capabilities": [
+        "knowledge",
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "text-reference"
+    },
+    {
       "name": "Tag Graph",
       "repo": "elliott-json-park/obsidian-tag-graph",
       "author": "elliott-json-park",
@@ -1240,6 +1321,28 @@
       "zh_evidence": "README-ZH.md",
       "in_registry": true,
       "plugin_id": "close-and-switch-to-recent-tab"
+    },
+    {
+      "name": "WebNovel Assistant",
+      "repo": "HatanoChihiro/obsidian-webnovel-assistant",
+      "author": "HatanoChihiro",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "网文与故事写作一站式套件：字数统计与每日目标、章节快照、时间线与伏笔、设定图谱。",
+      "capabilities": [
+        "sync",
+        "writing",
+        "knowledge",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 273,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh-CN.json",
+      "in_registry": true,
+      "plugin_id": "web-novel-assistant"
     },
     {
       "name": "AntV Infographic",
@@ -1577,6 +1680,26 @@
       "plugin_id": "calendar-panel"
     },
     {
+      "name": "Tideline",
+      "repo": "Qua-Drant/Tideline",
+      "author": "Qua-Drant",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "手绘航海风日程与任务工作台，用来规划每日安排与待办。",
+      "capabilities": [
+        "tasks",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 33,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "tideline"
+    },
+    {
       "name": "Thino (Formerly Memos)",
       "repo": "Quorafind/Obsidian-Thino",
       "author": "Quorafind",
@@ -1884,7 +2007,7 @@
       "capabilities": [
         "ai"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -1905,7 +2028,7 @@
         "editing",
         "learning"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 122,
@@ -1963,7 +2086,7 @@
         "ai",
         "automation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 13,
@@ -2132,7 +2255,7 @@
         "canvas",
         "learning"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 29,
@@ -2406,6 +2529,27 @@
       "plugin_id": "wechat-public-platform"
     },
     {
+      "name": "ZotLit",
+      "repo": "aidenlx/zotlit",
+      "author": "aidenlx",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "Zotero 文献研究台：库内检索与批注 PDF、生成文献笔记、边写边引并导出带参考文献的 Word。",
+      "capabilities": [
+        "publish",
+        "reading",
+        "search"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1106,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "zotlit"
+    },
+    {
       "name": "AI Linzi",
       "repo": "AlinaWang321/ai-linzi-obsidian",
       "author": "AlinaWang321",
@@ -2419,7 +2563,7 @@
         "editing",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 3,
@@ -2720,7 +2864,7 @@
       "capabilities": [
         "sync"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -3186,6 +3330,26 @@
       "plugin_id": "mindflow"
     },
     {
+      "name": "MindTree",
+      "repo": "Awen-9/obsidian-mindtree",
+      "author": "Awen-9",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "把 Markdown 大纲渲染成 XMind 风格导图，标题与列表即节点，改动写回 Markdown",
+      "capabilities": [
+        "knowledge",
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "mindtree"
+    },
+    {
       "name": "Foxycape PDF",
       "repo": "foxycape/obsidian-pdf",
       "author": "foxycape",
@@ -3319,7 +3483,7 @@
         "canvas",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 5,
@@ -3403,7 +3567,7 @@
         "editing",
         "canvas"
       ],
-      "updated": "2026-10",
+      "updated": "2026-11",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -3549,28 +3713,6 @@
       "plugin_id": "plugin-zh-notes"
     },
     {
-      "name": "WebNovel Assistant",
-      "repo": "HatanoChihiro/obsidian-webnovel-assistant",
-      "author": "HatanoChihiro",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "网文与故事写作一站式套件：字数统计与每日目标、章节快照、时间线与伏笔、设定图谱。",
-      "capabilities": [
-        "sync",
-        "writing",
-        "knowledge",
-        "data"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 273,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh-CN.json",
-      "in_registry": true,
-      "plugin_id": "web-novel-assistant"
-    },
-    {
       "name": "Screenshot Selection",
       "repo": "HWY1dot0/obsidian-screenshot-selection",
       "author": "HWY1dot0",
@@ -3658,7 +3800,7 @@
         "ui",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -3904,7 +4046,7 @@
         "ui",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -3933,6 +4075,44 @@
       "plugin_id": "ai-connected"
     },
     {
+      "name": "Ulysses Feel",
+      "repo": "AsIsacy/obsidian-ulysses-feel",
+      "author": "AsIsacy",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "开箱即用的 Ulysses 写作体验：零跳动实时预览、打字机滚动、聚焦模式与无标题文稿列表。",
+      "capabilities": [
+        "writing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "ulysses-feel"
+    },
+    {
+      "name": "HTML Frame",
+      "repo": "aStudyMachine/obsidian-html-frame",
+      "author": "aStudyMachine",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "把嵌入笔记的本地 HTML 文件渲染为独立隔离的框架卡片。",
+      "capabilities": [
+        "knowledge"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "html-frame"
+    },
+    {
       "name": "Sub Page",
       "repo": "aStudyMachine/sub-page",
       "author": "aStudyMachine",
@@ -3944,7 +4124,7 @@
         "knowledge",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -3972,26 +4152,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "homebound-webdav"
-    },
-    {
-      "name": "MindTree",
-      "repo": "Awen-9/obsidian-mindtree",
-      "author": "Awen-9",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把 Markdown 大纲渲染成 XMind 风格导图，标题与列表即节点，改动写回 Markdown",
-      "capabilities": [
-        "knowledge",
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "mindtree"
     },
     {
       "name": "AniLink",
@@ -4152,23 +4312,24 @@
       "plugin_id": "tag-relation"
     },
     {
-      "name": "Hierarchy Navigator",
-      "repo": "butfool/obsidian-hierarchy-navigator",
-      "author": "butfool",
+      "name": "VaultPilot Workbench",
+      "repo": "CavinHuang/obsidian-vault-pilot",
+      "author": "CavinHuang",
       "category": "新插件观察区",
       "tier": "observe",
-      "description": "在每篇笔记顶部渲染父级、同级、子级导航块，不改源文件",
+      "description": "在 Obsidian 中管理今日焦点、快速捕捉、RSS 阅读、AI 协作与笔记库整理。",
       "capabilities": [
-        "ui"
+        "reading",
+        "ai"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
-      "stars": 1,
+      "stars": 0,
       "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
+      "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "hierarchy-navigator"
+      "plugin_id": "vaultpilot-workbench"
     },
     {
       "name": "University Schedule and Calendar",
@@ -4261,7 +4422,7 @@
       "capabilities": [
         "canvas"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -4269,26 +4430,6 @@
       "zh_evidence": "README 中文",
       "in_registry": false,
       "plugin_id": ""
-    },
-    {
-      "name": "Text Reference",
-      "repo": "cimuyang/text-reference",
-      "author": "cimuyang",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "选中任意文字即可复制引用并粘贴进别的笔记，引文与出处合成行内链接，接入原生反向链接，原文改动时提示核对。",
-      "capabilities": [
-        "knowledge",
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "text-reference"
     },
     {
       "name": "xiaoji",
@@ -4562,7 +4703,7 @@
         "media",
         "dev"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -4815,7 +4956,7 @@
       "capabilities": [
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -4841,7 +4982,7 @@
         "canvas",
         "translation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -4926,7 +5067,7 @@
         "ai",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -5008,7 +5149,7 @@
         "editing",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -5047,7 +5188,7 @@
         "editing",
         "automation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -5075,6 +5216,26 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "canvas-authoring"
+    },
+    {
+      "name": "Callout Style Manager",
+      "repo": "h-ruii/callout-style-manager",
+      "author": "h-ruii",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在设置面板集中管理 Callout 标注的颜色与图标样式，支持扫描现有标注。",
+      "capabilities": [
+        "reading",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "callout-style-manager"
     },
     {
       "name": "Checkbox Reminder",
@@ -5316,6 +5477,23 @@
       "plugin_id": "video-library"
     },
     {
+      "name": "Gameeer",
+      "repo": "houjoe0829/obsidian-gameeer",
+      "author": "houjoe0829",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "Available in English, 简体中文, 繁体中文, and 日本语.",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "src/locales/zh-TW.ts",
+      "in_registry": true,
+      "plugin_id": "gameeer"
+    },
+    {
       "name": "Smart Chinese Numbering",
       "repo": "HuiStin2021/obsidian-chinese-smart-numbering",
       "author": "HuiStin2021",
@@ -5335,6 +5513,27 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "chinese-smart-numbering"
+    },
+    {
+      "name": "Tukatuka",
+      "repo": "idcaisy/Tukatuka",
+      "author": "idcaisy",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在 tuka 代码块中渲染仿 Bases 风格的图片卡片画廊，支持图床外链，不扫描全库、不侵入原生 Bases。",
+      "capabilities": [
+        "knowledge",
+        "media",
+        "editing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "tukatuka"
     },
     {
       "name": "Nihong AI explaination",
@@ -5408,7 +5607,7 @@
         "media",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -5477,6 +5676,27 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "xhs-card-studio"
+    },
+    {
+      "name": "gogoga Image",
+      "repo": "JackWeiGogoga/gogoga-image",
+      "author": "JackWeiGogoga",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "Markdown 图片排版与整理工具：支持对齐、环绕、缩放编辑与批量清理。",
+      "capabilities": [
+        "media",
+        "editing",
+        "automation"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 5,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "gogoga-image"
     },
     {
       "name": "Voice Diary Recorder",
@@ -5549,7 +5769,7 @@
         "ui",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -5651,7 +5871,7 @@
         "editing",
         "canvas"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -5698,6 +5918,27 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "equation-ordinal"
+    },
+    {
+      "name": "Pin Ask",
+      "repo": "jvjjjj/obsidian-pin-ask",
+      "author": "jvjjjj",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "选中文字即可在可拖拽浮窗内结合全文向 AI 提问并获取解释。",
+      "capabilities": [
+        "ai",
+        "ui",
+        "search"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "pin-ask"
     },
     {
       "name": "Rich Treetable",
@@ -5759,6 +6000,25 @@
       "plugin_id": "pinyin-companion"
     },
     {
+      "name": "Visual Agent Map",
+      "repo": "kevcltsai/visual-agent-map",
+      "author": "kevcltsai",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "用可视化研究导图与 AI 协作拆解和探索复杂问题。",
+      "capabilities": [
+        "ai"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 4,
+      "zh": "ui",
+      "zh_evidence": "i18n/zh-CN.ts",
+      "in_registry": true,
+      "plugin_id": "visual-agent-map"
+    },
+    {
       "name": "Hover Image",
       "repo": "keyoneway/hover-image",
       "author": "keyoneway",
@@ -5808,7 +6068,7 @@
         "media",
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -5849,7 +6109,7 @@
         "search",
         "dev"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -6019,48 +6279,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "papermark"
-    },
-    {
-      "name": "ReadEase",
-      "repo": "LCPYM/readease-obsidian",
-      "author": "LCPYM",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在阅读视图用浮动面板调节主题、字体、行距与页宽，并开启护眼滤色和阅读辅助。",
-      "capabilities": [
-        "reading",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 3,
-      "zh": "listed",
-      "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "readease"
-    },
-    {
-      "name": "Mapdown",
-      "repo": "leftlive/mapdown",
-      "author": "leftlive",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把 Markdown 笔记当思维导图编辑，图与正文共用同一文件、双向同步，可嵌入笔记",
-      "capabilities": [
-        "sync",
-        "writing",
-        "editing",
-        "canvas"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 7,
-      "zh": "docs",
-      "zh_evidence": "Readme-zh.md",
-      "in_registry": true,
-      "plugin_id": "mapdown"
     },
     {
       "name": "Bases Calendar",
@@ -6271,7 +6489,7 @@
       "capabilities": [
         "learning"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -6300,6 +6518,26 @@
       "zh_evidence": "README.zh.md",
       "in_registry": true,
       "plugin_id": "inkwright"
+    },
+    {
+      "name": "LexDays",
+      "repo": "Lynn-x/LexDays",
+      "author": "Lynn-x",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "将每日笔记变成纸感手账计划器，支持今日、周视图、事件与习惯打卡，自带中文界面。",
+      "capabilities": [
+        "tasks",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 3,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "lexdays"
     },
     {
       "name": "Getnote Brain",
@@ -6502,6 +6740,26 @@
       "plugin_id": "pangu-cn"
     },
     {
+      "name": "WeChat Inbox Sync",
+      "repo": "mingjuner123-spec/wechat-inbox-sync",
+      "author": "mingjuner123-spec",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "将微信小程序收集的文字、网页、音频与文件同步进 Obsidian 笔记库。",
+      "capabilities": [
+        "sync",
+        "media"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 39,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "wechat-inbox-sync"
+    },
+    {
       "name": "Novel Writer AI",
       "repo": "Moxifeng11/novel-writer-ai",
       "author": "Moxifeng11",
@@ -6513,7 +6771,7 @@
         "knowledge",
         "ai"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -6601,6 +6859,26 @@
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
       "plugin_id": "meeting-live"
+    },
+    {
+      "name": "Bear Blog Publisher",
+      "repo": "narallee/obsidian-bearblog",
+      "author": "narallee",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "通过 Bear Blog API 直接在 Obsidian 中发布、更新与导入博客文章。",
+      "capabilities": [
+        "publish",
+        "dev"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "src/locales/zh-Hans.ts",
+      "in_registry": true,
+      "plugin_id": "bear-blog-publisher"
     },
     {
       "name": "Word Mode",
@@ -6725,6 +7003,26 @@
       "plugin_id": "heading-guard"
     },
     {
+      "name": "Taskbar Vaults",
+      "repo": "NolanDrago/obsidian-taskbar-vaults",
+      "author": "NolanDrago",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在 Windows 任务栏为每个 Obsidian 仓库分配独立分组与自定义图标。",
+      "capabilities": [
+        "tasks",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-Hans.md",
+      "in_registry": true,
+      "plugin_id": "taskbar-vaults"
+    },
+    {
       "name": "Notes Activity Calendar",
       "repo": "Norman-lawyer/notes-activity-calendar",
       "author": "Norman-lawyer",
@@ -6808,6 +7106,26 @@
       "plugin_id": "ai-note-agent"
     },
     {
+      "name": "Semlink",
+      "repo": "ouou365/Semlink",
+      "author": "ouou365",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "结合语义搜索与 AI 对话检索库内笔记，快速找回过往记录。",
+      "capabilities": [
+        "ai",
+        "search"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "ui",
+      "zh_evidence": "src/locales/zh-Hant.ts",
+      "in_registry": true,
+      "plugin_id": "semlink"
+    },
+    {
       "name": "3D Model Gallery",
       "repo": "Paipa03/obsidian-three-d-model-gallery",
       "author": "Paipa03",
@@ -6827,6 +7145,25 @@
       "zh_evidence": "",
       "in_registry": true,
       "plugin_id": "three-d-model-gallery"
+    },
+    {
+      "name": "OneLine",
+      "repo": "phangky/obsidian-oneline",
+      "author": "phangky",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "从全库带标签前缀的单行记录自动汇总生成分布式表格。",
+      "capabilities": [
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "oneline"
     },
     {
       "name": "Knowledge Base Manager",
@@ -6929,6 +7266,26 @@
       "plugin_id": "deepseek-vault-agent"
     },
     {
+      "name": "S3 Bridge",
+      "repo": "rain204203-eng/obsidian-s3-bridge",
+      "author": "rain204203-eng",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "通过 S3 兼容对象存储同步 Obsidian 笔记、附件及其他插件配置。",
+      "capabilities": [
+        "sync",
+        "media"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "s-three-bridge"
+    },
+    {
       "name": "Note Galaxy",
       "repo": "remageht/note-galaxy",
       "author": "remageht",
@@ -6959,7 +7316,7 @@
         "writing",
         "ai"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -6979,7 +7336,7 @@
         "ui",
         "dev"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -6998,7 +7355,7 @@
       "capabilities": [
         "learning"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -7039,7 +7396,7 @@
         "search",
         "automation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -7442,6 +7799,29 @@
       "plugin_id": "github-vault-sync-desktop"
     },
     {
+      "name": "NoteToMP",
+      "repo": "sunbooshi/note-to-mp",
+      "author": "sunbooshi",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "保留 Obsidian 原生语法与公式图表，30+ 主题一键排版并发送至微信公众号草稿箱。",
+      "capabilities": [
+        "publish",
+        "writing",
+        "ui",
+        "editing",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 332,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "note-to-mp"
+    },
+    {
       "name": "Clear Unused Attachment",
       "repo": "superbaseballman/clear-unused-attachment-obsidian",
       "author": "superbaseballman",
@@ -7793,7 +8173,7 @@
         "editing",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -7877,7 +8257,7 @@
         "reading",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -7899,7 +8279,7 @@
         "editing",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -7920,7 +8300,7 @@
         "ui",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -7999,7 +8379,7 @@
         "canvas",
         "data"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8160,7 +8540,7 @@
         "ai",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8168,6 +8548,26 @@
       "zh_evidence": "",
       "in_registry": true,
       "plugin_id": "mind-tree"
+    },
+    {
+      "name": "Koalablog",
+      "repo": "wzhzzmzzy/obsidian-koalablog",
+      "author": "wzhzzmzzy",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在 Obsidian 中直接浏览、编辑并保存你自己的 Koalablog 站点文章。",
+      "capabilities": [
+        "publish",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "koalablog"
     },
     {
       "name": "Diagram Ink",
@@ -8357,6 +8757,26 @@
       "plugin_id": "claude-style-enhance"
     },
     {
+      "name": "Pensea",
+      "repo": "y15865708228-pixel/yang",
+      "author": "y15865708228-pixel",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "基于 PARA 的知识管理插件，整合灵感流与间隔重复复习。",
+      "capabilities": [
+        "knowledge",
+        "learning"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 9,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "pensea"
+    },
+    {
       "name": "Cpp-Input-Guard",
       "repo": "Yaki-Blake/Cpp-Input-Guard",
       "author": "Yaki-Blake",
@@ -8366,7 +8786,7 @@
       "capabilities": [
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -8617,8 +9037,8 @@
       "archived": false,
       "stale": false,
       "stars": 0,
-      "zh": "listed",
-      "zh_evidence": "",
+      "zh": "docs",
+      "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "novel-view"
     },
@@ -8651,7 +9071,7 @@
       "capabilities": [
         "knowledge"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -8770,7 +9190,7 @@
         "publish",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -8850,7 +9270,7 @@
         "reading",
         "canvas"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
