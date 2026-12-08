@@ -1,10 +1,10 @@
 # Awesome-Obsidian-zh
 
 <p>
-  <img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPKM-er%2Fawesome-obsidian-zh%2Fmain%2Fplugins.json&query=$.counts.plugins&style=flat-square&label=plugins&color=2f6754&cacheSeconds=3600](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPKM-er%2Fawesome-obsidian-zh%2Fmain%2Fplugins.json&query=$.counts.plugins&style=flat-square&label=plugins&color=2f6754&cacheSeconds=3600)" alt="Curated plugins">
-  <img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPKM-er%2Fawesome-obsidian-zh%2Fmain%2Fplugins.json&query=$.counts.zh_ui&style=flat-square&label=zh%20UI&color=ad3e32&cacheSeconds=3600](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPKM-er%2Fawesome-obsidian-zh%2Fmain%2Fplugins.json&query=$.counts.zh_ui&style=flat-square&label=zh%20UI&color=ad3e32&cacheSeconds=3600)" alt="Chinese UI verified">
-  <img src="[https://img.shields.io/github/last-commit/PKM-er/awesome-obsidian-zh?style=flat-square&label=updated&color=6d665d](https://img.shields.io/github/last-commit/PKM-er/awesome-obsidian-zh?style=flat-square&label=updated&color=6d665d)" alt="Last commit">
-  <img src="[https://img.shields.io/github/stars/PKM-er/awesome-obsidian-zh?style=flat-square&color=d0a85c](https://img.shields.io/github/stars/PKM-er/awesome-obsidian-zh?style=flat-square&color=d0a85c)" alt="GitHub stars">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPKM-er%2Fawesome-obsidian-zh%2Fmain%2Fplugins.json&query=$.counts.plugins&style=flat-square&label=plugins&color=2f6754&cacheSeconds=3600" alt="Curated plugins">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPKM-er%2Fawesome-obsidian-zh%2Fmain%2Fplugins.json&query=$.counts.zh_ui&style=flat-square&label=zh%20UI&color=ad3e32&cacheSeconds=3600" alt="Chinese UI verified">
+  <img src="https://img.shields.io/github/last-commit/PKM-er/awesome-obsidian-zh?style=flat-square&label=updated&color=6d665d" alt="Last commit">
+  <img src="https://img.shields.io/github/stars/PKM-er/awesome-obsidian-zh?style=flat-square&color=d0a85c" alt="GitHub stars">
 </p>
 
 快速跳转：[中文插件列表](#原生中文插件欢迎支持) · [精选主题](#精选中文主题) · [AI Agent 索引](#给-ai-agent-的插件索引) · [新手与社区](GUIDE.md) · [社区汉化](I18N_GUIDE.md) · [贡献指南](CONTRIBUTING.md)
