@@ -1,8 +1,8 @@
 # Awesome-Obsidian-zh
 
-![](https://img.shields.io/badge/language-Chinese-white.svg) ![](https://img.shields.io/github/stars/PKM-er/awesome-obsidian-zh.svg)
+[https://img.shields.io/badge/language-Chinese-white.svg] [https://img.shields.io/github/stars/PKM-er/awesome-obsidian-zh.svg]
 
-快速跳转：[新手入门](#新手入门) · [中文插件列表](#原生中文插件欢迎支持) · [精选主题](#精选中文主题) · [社区汉化指引](#社区汉化指引) · [AI Agent 索引](#给-ai-agent-的插件索引) · [贡献指南](#贡献指南)
+快速跳转：[中文插件列表](#原生中文插件欢迎支持) · [精选主题](#精选中文主题) · [AI Agent 索引](#给-ai-agent-的插件索引) · [新手与社区](GUIDE.md) · [社区汉化](I18N_GUIDE.md) · [贡献指南](CONTRIBUTING.md)
 
 <details>
 <summary>展开完整目录</summary>
@@ -11,8 +11,6 @@
 ## 目录
 
 - [简介](#简介)
-- [新手入门](#新手入门)
-- [官方中文社区与资源](#官方中文社区与资源)
 - [原生中文插件，欢迎支持](#原生中文插件欢迎支持)
   - [界面与视图增强](#界面与视图增强)
   - [编辑与格式化](#编辑与格式化)
@@ -27,9 +25,8 @@
   - [娱乐与多媒体](#娱乐与多媒体)
   - [其他工具](#其他工具)
 - [精选中文主题](#精选中文主题)
-- [社区汉化指引](#社区汉化指引)
 - [给 AI Agent 的插件索引](#给-ai-agent-的插件索引)
-- [贡献指南](#贡献指南)
+- [参与共建](#参与共建)
 - [Star History](#star-history)
 <!-- TOC:END -->
 
@@ -37,29 +34,11 @@
 
 ## 简介
 
-- 🀄本项目旨在持续汇集 GitHub 上的 [Obsidian](https://obsidian.md/) **原生中文插件**和**自带中文翻译**的活跃插件，为中文用户提供一个发现、安装和参与贡献的中文资源索引。
+🀄 持续汇集 GitHub 上的 [Obsidian](https://obsidian.md/) **原生中文插件**、**自带中文翻译的活跃插件**与中文主题（主表 + [观察区](OBSERVE.md) 合计约 400 条精选）。首次安装插件或寻找官方中文社区，见 **[新手入门与中文社区资源](GUIDE.md)**。
 
 > **只想让 Agent 帮你挑插件？** 把下面这段复制给它：
 >
 > 「结合你对我的长期记忆和日常使用习惯，用 awesome-obsidian-zh 的插件索引（`plugins.json`，约 400 条中文精选）帮我挑 Obsidian 插件。先用一句话说明你推断出我当下最需要的场景和偏好，再直接给 3 个候选（1 主推 + 2 替代），每条写明中文支持情况、安装方式和一句为什么适合我；如果你对我不够了解，先问 1～2 个简短问题再推荐；没有合适的就直说，不要硬凑。」
-
-## 新手入门
-
-第一次用 Obsidian 或第一次装社区插件？按下面三步即可：
-
-1. **开启社区插件市场**：打开 Obsidian → `设置` → `第三方插件` → 关闭「安全模式」→ 点击「浏览」即可搜索并安装插件。
-2. **装社区商店里搜不到的插件**：部分小众或刚发布的中文插件标有 `[BRAT]`，尚未进入官方市场。可先安装 [BRAT](https://github.com/TfTHacker/obsidian42-brat) 插件，再填入对应 GitHub 仓库地址（形如 `用户名/仓库名`）即可安装。
-3. **装中文主题**：到 `设置 → 外观 → 主题 → 管理 → 打开社区主题市场` 搜索本列表「精选中文主题」里的主题名即可一键应用。
-
-> 提示：社区插件与主题都保存在你的本地库里，随时可在「第三方插件 / 外观」里停用或卸载；不确定的插件，先用一个测试库试用更稳妥。
-
-## 官方中文社区与资源
-
-- **[Obsidian 中文论坛](https://forum-zh.obsidian.md/)**: 官方的中文用户交流社区。
-- **[Discord 官方中文频道](https://discord.com/channels/686053708261228577/735629542906920993)**: 实时的在线聊天频道。
-- **[Obsidian 官方中文文档](https://publish.obsidian.md/help-zh/%E7%94%B1%E6%AD%A4%E5%BC%80%E5%A7%8B)**: 官方文档的中文翻译版（更新稍有延迟）。
-- **[PKMer](https://pkmer.cn/)**: 致力于打造东半球强大的知识管理社区，提供丰富的教程和资源。
-- **[LifeOS](https://github.com/quanru/obsidian-example-lifeos)**: 一个基于 Obsidian 打造的个人生活管理系统范例。
 
 ## 原生中文插件，欢迎支持
 
@@ -308,68 +287,21 @@
 |[Maple](https://github.com/subframe7536/obsidian-theme-maple)|`subframe7536`|现代圆润、动效精致，内嵌自研字体 Maple Mono|
 |[Scriptorium](https://github.com/ouatis/obsidian-scriptorium)|`ouatis`|把笔记变回一页暖纸——学术衬线排版，为长文读写而设|
 
-## 社区汉化指引
-
-**无需代码背景，你也可以为社区做贡献！** 许多热门的国际插件都开放了社区翻译，你可以直接把下面这句提示词发给你的 AI Agent，让它按规程帮你补全或润色中文译文，确认 diff 后再提 PR：
-
-```text
-请先阅读 https://raw.githubusercontent.com/PKM-er/awesome-obsidian-zh/main/I18N_GUIDE.md 并严格按其中的「给 AI Agent 的执行规程」，帮我为 GitHub 仓库 <owner/repo> 补全或润色简体中文翻译，先展示改动摘要和 diff，等我确认后再 fork 并提交 PR。
-```
-
-完整的 AI Agent 执行规程、手动参与步骤与欢迎汉化的热门插件列表，请查看 **[社区汉化指引（I18N_GUIDE.md）](I18N_GUIDE.md)**。
-
 ## 给 AI Agent 的插件索引
 
-列表除了给人看，也给 Agent 用。下面三份机器可读入口都由 `.github/scripts/check_plugins.py --export` 从 README / OBSERVE / 新鲜度缓存生成，随每轮扫描自动更新：
-
-- **[`plugins.json`](plugins.json)** —— 收录的全部插件（主表 + 观察区）：`name`/`repo`/`author`/`category`/`tier`/`description`/`capabilities`（能力标签，如「同步备份」「写作辅助」）/`desktop_only`（是否仅限桌面端）/`updated`/`archived`/`stars`/`zh`（中文支持分级：`ui` > `docs` > `listed`）/`zh_evidence`/`in_registry`/`plugin_id`。
-- **[`llms.txt`](llms.txt)** —— 给 LLM 的场景化使用说明：记忆优先、信息不足再问、只给 3 条、怎么排序与回答。
-- **[`skills/awesome-obsidian-plugins/`](skills/awesome-obsidian-plugins/SKILL.md)** —— 一个 Agent Skill：`SKILL.md` + 分类/中文核验/安装/贡献四份参考 + 纯标准库脚本 `scripts/recommend.py`（按需推荐，支持 `--mobile` 与 `--installed-file` 跳过已装）、`scripts/audit.py`（读库体检）与 `scripts/find.py`（关键词检索）。
-
-直接安装 Skill（Claude Code / Codex / Cursor 等支持 Agent Skills 的工具）：
+列表同时提供机器可读入口（随每轮扫描自动更新），直接交给 Agent 检索、推荐或给已有插件库做体检即可：
 
 ```bash
 npx skills add PKM-er/awesome-obsidian-zh --skill awesome-obsidian-plugins
 ```
 
-命令行 30 秒上手：
+- **数据与说明**：[`plugins.json`](plugins.json)（约 400 条精选结构化索引）· [`llms.txt`](llms.txt)（字段说明、推荐与排序规则、CLI 用法）· [`SKILL.md`](skills/awesome-obsidian-plugins/SKILL.md)（Agent Skill 与推荐/体检脚本）
+- **插件库体检提示词与新手安装指南**：见 [GUIDE.md](GUIDE.md)
 
-```bash
-curl -s https://raw.githubusercontent.com/PKM-er/awesome-obsidian-zh/main/plugins.json \
-  | jq '[.plugins[] | select(.zh=="ui")] | length'
+## 参与共建
 
-python skills/awesome-obsidian-plugins/scripts/recommend.py --need "手机上同步笔记" --prefer zh
-python skills/awesome-obsidian-plugins/scripts/audit.py --installed-file /path/to/vault/.obsidian/community-plugins.json
-```
-
-> **已有插件库想做一次体检？** 把下面这段发给能读本地文件的 Agent：
->
-> 「读取我 Obsidian 库里的 `.obsidian/community-plugins.json`，结合 awesome-obsidian-zh 的 `plugins.json`（或运行 `scripts/audit.py`）帮我体检已装插件：标出已归档/长期未更新的风险项、功能重叠可以精简的组合、有中文界面替代的插件，以及适合发起汉化 PR 的英文插件。」
-
-它的推荐逻辑是「记忆优先、冷启动再问、只给 3 条」：如果 Agent 已经了解你的使用场景、偏好或已装插件，会先一句话确认推断并直接给 3 个候选；信息不足时才先问 1～2 个问题（① 具体场景；② 更看重中文界面、上手快、稳定省心还是功能最全），而不是一上来就甩长表。
-
-它有两点明确的边界：
-
-- **中文优先，但不是纯中文清单。** 命中时优先推荐自带中文界面（`zh=ui`）或中文文档（`zh=docs`）的插件；没有中文方案时会直说，而不是硬凑。
-- **覆盖的是精选，不是全量。** 约 400 条不等于市场里的 1.1 万条；查不到不代表不存在，此时会回退到官方市场全量并标注「未收录、未核验」。
-
-如果你在用 Obsidian 官方技能集（`obsidianmd/obsidian-skills`），两者是互补关系：官方技能负责写笔记、仓库 CLI、Bases/Canvas、模板与同步，本 skill 只负责「该装哪个插件、它是否支持中文、怎么装」。
-
-## 贡献指南
-
-我们欢迎所有用户参与共建，让这个列表变得更好！
-
-如果你发现或开发了优秀的中文插件/主题，或希望对现有条目进行补充修改，请通过 **[提交一个 Issue](https://github.com/PKM-er/awesome-obsidian-zh/issues)** 或提交 Pull Request。
-
-**提交标准:**
-
-1. **强相关性**: 插件/主题由中文开发者主导，或对中文环境有特别优化，或拥有高质量的中文翻译。
-2. **可用性**: 插件/主题在 Obsidian 最新版中可稳定运行。新条目先进入「新插件观察区」，建仓满 30 天且有 5 个以上 Star 或 500 次以上下载后，自动转入主题表格；建仓满 120 天仍不足 3 个 Star、200 次下载且 180 天没有更新的条目会被自动移出。
-3. **遵循格式**: 提交时请参考本文档的表格格式。
-
-> 多数条目由脚本从 Obsidian 社区插件市场自动筛选，升降档也由脚本自动完成，没有人工闸门。因门槛被挡但有实际用户或中文适配的插件，欢迎在 Issue 中说明。
-
-被脚本跳过、等待人工补一句中文描述的插件，都记在 [`.github/needs-desc.md`](.github/needs-desc.md) 里；补的话直接在 `.github/scripts/curated.json` 的 `descriptions` 加一行即可。
+- **给国际插件做汉化**（零代码也可让 Agent 协助提 PR）：见 [社区汉化指引（I18N_GUIDE.md）](I18N_GUIDE.md)
+- **推荐插件 / 补充描述 / 查看自动收录门槛**：见 [贡献指南（CONTRIBUTING.md）](CONTRIBUTING.md) 或直接 [提交 Issue](https://github.com/PKM-er/awesome-obsidian-zh/issues)
 
 ## Star History
 
