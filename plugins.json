@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:34:05+00:00",
+  "generated_at": "2026-12-08T16:38:38+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 444,
+    "plugins": 442,
     "categories": 11,
-    "zh_ui": 113,
+    "zh_ui": 112,
     "zh_docs": 321,
-    "zh_listed": 10,
+    "zh_listed": 9,
     "zh_unknown": 0,
-    "in_registry": 429,
-    "mobile_ready": 296,
-    "desktop_only": 145
+    "in_registry": 428,
+    "mobile_ready": 295,
+    "desktop_only": 144
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -44,14 +44,14 @@
     "knowledge": 72,
     "tasks": 60,
     "reading": 61,
-    "media": 64,
+    "media": 63,
     "ai": 70,
-    "ui": 137,
+    "ui": 136,
     "editing": 101,
     "canvas": 40,
     "search": 45,
-    "chinese": 12,
-    "learning": 20,
+    "chinese": 11,
+    "learning": 19,
     "data": 60,
     "translation": 9,
     "security": 9,
@@ -1286,27 +1286,6 @@
       "desktop_only": false
     },
     {
-      "name": "Zhongwen Block",
-      "repo": "0918nobita/obsidian-zhongwen-block",
-      "author": "0918nobita",
-      "category": "链接与知识管理",
-      "tier": "listed",
-      "description": "为中文学习者提供专门的练习和展示块。",
-      "capabilities": [
-        "chinese",
-        "learning"
-      ],
-      "updated": "2025-07",
-      "archived": false,
-      "stale": false,
-      "stars": 35,
-      "zh": "listed",
-      "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "zhongwen-block",
-      "desktop_only": false
-    },
-    {
       "name": "Better Search Result Views",
       "repo": "1012-web/better-search-result-views",
       "author": "1012-web",
@@ -2165,27 +2144,6 @@
       "in_registry": true,
       "plugin_id": "attachmenter",
       "desktop_only": false
-    },
-    {
-      "name": "Image Toolkit",
-      "repo": "sissilab/obsidian-image-toolkit",
-      "author": "sissilab",
-      "category": "多媒体与附件",
-      "tier": "listed",
-      "description": "提供点击查看大图、旋转、缩放等图片浏览功能。",
-      "capabilities": [
-        "media",
-        "ui"
-      ],
-      "updated": "2024-10",
-      "archived": false,
-      "stale": true,
-      "stars": 432,
-      "zh": "ui",
-      "zh_evidence": "src/lang/locale/zh-cn.ts",
-      "in_registry": false,
-      "plugin_id": "",
-      "desktop_only": true
     },
     {
       "name": "Pick Me",
