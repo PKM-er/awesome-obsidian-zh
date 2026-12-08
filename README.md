@@ -62,6 +62,7 @@
 | [ParaFlow](https://github.com/flovst/obsidian-paraflow) | `flovst` | 实时预览下的结构化列表编辑，附 Typora 风格的阅读与编辑样式 · 最后更新 2026-11 |
 | [Quiet Outline](https://github.com/guopenghui/obsidian-quiet-outline) | `guopenghui` | 提供一个功能更强大、更美观的大纲视图。 · 最后更新 2026-11 |
 | [Nav Dock](https://github.com/ichris007/nav-dock) | `ichris007` | 把导航笔记和速查页放在侧栏图标旁的浮窗里，不占标签页 · 最后更新 2026-10 |
+| [gogoga icons](https://github.com/JackWeiGogoga/gogoga-icons) | `JackWeiGogoga` | gogoga 主题的配套插件：用 addIcon() 把约 110 个内置 Lucide 图标换成 Phosphor 图标。 · 最后更新 2026-11 |
 | [EzIndex](https://github.com/jmedzen/ezindex) | `jmedzen` | 为笔记和文件夹快速生成索引与目录 · 最后更新 2026-10 |
 | [Aio Explorer](https://github.com/Juhao147/aio-explorer) | `Juhao147` | 文件浏览器的一站式增强：排序、拖拽、专注模式、文件计数与清理 · 最后更新 2026-11 |
 | [Super Table](https://github.com/kingbeyond/obsidian-super-table) | `kingbeyond` | 在笔记里做类数据库表格：类型化字段、筛选、排序、分组与多视图 · 最后更新 2026-10 |
@@ -70,6 +71,8 @@
 | [Floating TOC](https://github.com/PKM-er/obsidian-floating-toc-plugin) | `PKM-er` | 在笔记侧边生成一个浮动的目录大纲。 · 最后更新 2026-01 |
 | [Desktop Stickies](https://github.com/springrain1/obsidian-desktop-sticky-notes) | `springrain1` | 拟物风格的桌面便笺与小组件，实时预览，贴壁纸，与库同步 · 最后更新 2026-10 |
 | [Any Viewer](https://github.com/tingke/obsidian-any-viewer) | `tingke` | 在笔记中插入并预览任意文件，Word、Excel、PPT 可内嵌渲染，其他格式显示文件卡片并用系统应用打开 · 最后更新 2026-11 |
+| [VitePress Theme](https://github.com/weizwz/obsidian-vitepress) | `weizwz` | 把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组 · 最后更新 2026-12 |
+| [Mobile Home](https://github.com/ZhaoFeng521/mobile-navigator) | `ZhaoFeng521` | Mobile Home 为 Obsidian 提供专为手机设计的首页和文件浏览界面，也适配平板和电脑。 · 最后更新 2026-11 |
 
 ### 编辑与格式化
 
@@ -89,6 +92,7 @@
 | [HandNote](https://github.com/Pilgrimagecoding/obsidian-handnote-public) | `Pilgrimagecoding` | 在笔记页上手写绘图，可转文字与公式，也能批注 PDF 与 Office 文档 · 最后更新 2026-12 |
 | [Editing Toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) | `PKM-er` | 添加一个类似 Word 的浮动编辑工具栏，提供可视化操作。 · 最后更新 2026-12 |
 | [Best Mermaid](https://github.com/play2003/best-mermaid) | `play2003` | 接管阅读视图的 Mermaid 渲染：跟随主题、风格包、缩放平移与导出 PNG · 最后更新 2026-11 |
+| [Natural Language Dates - Chinese](https://github.com/skyue/obsidian-nldates-chinese) | `skyue` | 支持中文自然语言输入日期，如 @今天、@下周三、@3天后 · 最后更新 2026-11 |
 | [Formula Library](https://github.com/strangelion/obsidian-formula-library) | `strangelion` | 可视化 LaTeX 编辑、公式库检索、模板、Mermaid 与函数绘图 · 最后更新 2026-10 |
 | [Easy Typing](https://github.com/Yaozhuwa/easy-typing-obsidian) | `Yaozhuwa` | 增强中文输入体验，如智能标点转换、格式清理等。 [BRAT] · 最后更新 2026-11 |
 
@@ -112,6 +116,7 @@
 | [Tab Tray](https://github.com/iceblyte/tab-tray) | `iceblyte` | 给原生标签栏加上浏览器式的固定与分组，并持久保存 · 最后更新 2026-11 |
 | [Tab Groups](https://github.com/imsang27/obsidian-tab-groups) | `imsang27` | 像 Chrome 一样给标签分组并加彩色标签，可折叠、重排、整组拖动 · 最后更新 2026-11 |
 | [Awesome Brain Manager](https://github.com/JuckZ/awesome-brain-manager) | `JuckZ` | 集成多种实用功能，解决日常使用中的琐碎问题。 [BRAT] · 最后更新 2026-02 |
+| [Better Quiz Box](https://github.com/Junzi-ana/better-quizbox) | `Junzi-ana` | 专为配合 Spaced Repetition 插件的复习流程而设计：记忆卡翻面重渲染时，选项顺序与已作答的内容都会保留。 · 最后更新 2026-10 |
 | [Harbor Tab](https://github.com/Moyf/harbor-tab) | `Moyf` | 浏览器式首页标签页：即时搜索文件、星标与最近文件 · 最后更新 2026-10 |
 | [Vault Curate](https://github.com/notoriouslab/vault-curate) | `notoriouslab` | 本地中文语义搜索与 AI 整理插件，三路融合检索（BM25 + 语义 + 模糊），WebGPU 加速，AI 整理默认关闭。 · 最后更新 2026-10 |
 | [Thought Navigator](https://github.com/qingxuanlin-s/obsidian-thought-navigator) | `qingxuanlin-s` | 可视化知识工作台：连接笔记、搭 MOC、做思维导图，把卡片盒变成可导航的思考地图 · 最后更新 2026-10 |
@@ -143,6 +148,7 @@
 | 插件 | 作者 | 核心功能 |
 | --- | --- | --- |
 | [Media Marker](https://github.com/Blontern/obsidian-media-marker) | `Blontern` | 点转录文档里的时间戳即可跳转播放嵌入的音视频 · 最后更新 2026-10 |
+| [Screenshot Selection](https://github.com/HWY1dot0/obsidian-screenshot-selection) | `HWY1dot0` | 把选中的内容截成 PNG 并复制到剪贴板 · 最后更新 2026-10 |
 | [Qiaomu Audio](https://github.com/joeseesun/qiaomu-audio) | `joeseesun` | 把笔记导出成音频或带字幕视频，支持朗读与听写，可选系统、本地或云端语音 · 最后更新 2026-10 |
 | [Cozy Read Aloud](https://github.com/laginae/note-reader-cosyvoice) | `laginae` | 朗读笔记、文本 PDF、本地 HTML 与网页，支持高亮、大纲导航与音频导出 · 最后更新 2026-12 |
 | [Attachmenter](https://github.com/NatLee/obsidian-attachmenter) | `NatLee` | 每篇笔记一个附件夹：粘贴图片归档、远程图片下载到本地、扫描修复旧附件 · 最后更新 2026-11 |
@@ -221,6 +227,8 @@
 | [MySecret](https://github.com/abismalmx/MySecret) | `abismalmx` | 用 AES-256-GCM 与 Argon2id 加密笔记和附件，不破坏搜索与关系图 · 最后更新 2026-11 |
 | [Personal Assistant](https://github.com/edonyzpc/personal-assistant) | `edonyzpc` | 自动化管理你的库，如定期创建笔记、整理文件等。 · 最后更新 2026-11 |
 | [Download Pulse](https://github.com/elliott-json-park/obsidian-download-pulse) | `elliott-json-park` | 插件作者的下载分析看板：各插件下载量、排名与里程碑，可监控竞品并导出分享卡片 · 最后更新 2026-11 |
+| [File Ignore](https://github.com/Feng6611/Obsidian-File-Ignore) | `Feng6611` | 用点前缀管理文件索引，真正隐藏或排除文件，体验类似 .gitignore · 最后更新 2026-10 |
+| [Chinese Notes](https://github.com/Frank998-dpf/plugin-zh-notes) | `Frank998-dpf` | 给已装插件补充中文别名、用途说明和个人备注，内置 6329 条离线译名 · 最后更新 2026-11 |
 | [Files Cooker](https://github.com/ivaneye/obsidian-files-cooker) | `ivaneye` | 对库内文件进行批量操作和处理。 · 最后更新 2026-10 |
 | [Bamboo Immortals](https://github.com/miaoziguan/obsidian-bamboo-immortals) | `miaoziguan` | 竹林修仙传：基于 OGAS 理念的中国风目标自动化管理 · 最后更新 2026-12 |
 | [China BRAT](https://github.com/notesynchelper/chinabrat) | `notesynchelper` | 粘贴插件仓库地址即可安装社区插件，面向国内网络环境提供镜像示例地址 · 最后更新 2026-08 |
@@ -269,16 +277,7 @@
 
 ### 其他工具
 
-| 插件 | 作者 | 核心功能 |
-| --- | --- | --- |
-| [File Ignore](https://github.com/Feng6611/Obsidian-File-Ignore) | `Feng6611` | 用点前缀管理文件索引，真正隐藏或排除文件，体验类似 .gitignore · 最后更新 2026-10 |
-| [Chinese Notes](https://github.com/Frank998-dpf/plugin-zh-notes) | `Frank998-dpf` | 给已装插件补充中文别名、用途说明和个人备注，内置 6329 条离线译名 · 最后更新 2026-11 |
-| [Screenshot Selection](https://github.com/HWY1dot0/obsidian-screenshot-selection) | `HWY1dot0` | 把选中的内容截成 PNG 并复制到剪贴板 · 最后更新 2026-10 |
-| [gogoga icons](https://github.com/JackWeiGogoga/gogoga-icons) | `JackWeiGogoga` | gogoga 主题的配套插件：用 addIcon() 把约 110 个内置 Lucide 图标换成 Phosphor 图标。 · 最后更新 2026-11 |
-| [Better Quiz Box](https://github.com/Junzi-ana/better-quizbox) | `Junzi-ana` | 专为配合 Spaced Repetition 插件的复习流程而设计：记忆卡翻面重渲染时，选项顺序与已作答的内容都会保留。 · 最后更新 2026-10 |
-| [Natural Language Dates - Chinese](https://github.com/skyue/obsidian-nldates-chinese) | `skyue` | 支持中文自然语言输入日期，如 @今天、@下周三、@3天后 · 最后更新 2026-11 |
-| [VitePress Theme](https://github.com/weizwz/obsidian-vitepress) | `weizwz` | 把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组 · 最后更新 2026-12 |
-| [Mobile Home](https://github.com/ZhaoFeng521/mobile-navigator) | `ZhaoFeng521` | Mobile Home 为 Obsidian 提供专为手机设计的首页和文件浏览界面，也适配平板和电脑。 · 最后更新 2026-11 |
+_（暂无未分类条目）_
 
 > 新收录的插件候选池已移出首页，见 [OBSERVE.md](OBSERVE.md)。
 

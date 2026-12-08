@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T12:46:19+00:00",
+  "generated_at": "2026-12-08T16:34:05+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
     "plugins": 444,
-    "categories": 12,
+    "categories": 11,
     "zh_ui": 113,
     "zh_docs": 321,
     "zh_listed": 10,
@@ -537,8 +537,7 @@
     "效率与系统",
     "学术与写作",
     "思维导图与阅读",
-    "娱乐与多媒体",
-    "其他工具"
+    "娱乐与多媒体"
   ],
   "plugins": [
     {
@@ -704,6 +703,26 @@
       "desktop_only": true
     },
     {
+      "name": "gogoga icons",
+      "repo": "JackWeiGogoga/gogoga-icons",
+      "author": "JackWeiGogoga",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "gogoga 主题的配套插件：用 addIcon() 把约 110 个内置 Lucide 图标换成 Phosphor 图标。",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 3,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "gogoga-icons",
+      "desktop_only": false
+    },
+    {
       "name": "EzIndex",
       "repo": "jmedzen/ezindex",
       "author": "jmedzen",
@@ -864,6 +883,48 @@
       "zh_evidence": "README.zh.md",
       "in_registry": true,
       "plugin_id": "any-viewer",
+      "desktop_only": false
+    },
+    {
+      "name": "VitePress Theme",
+      "repo": "weizwz/obsidian-vitepress",
+      "author": "weizwz",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组",
+      "capabilities": [
+        "writing",
+        "ui",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/locales/zh.ts",
+      "in_registry": true,
+      "plugin_id": "vitepress-theme",
+      "desktop_only": false
+    },
+    {
+      "name": "Mobile Home",
+      "repo": "ZhaoFeng521/mobile-navigator",
+      "author": "ZhaoFeng521",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "Mobile Home 为 Obsidian 提供专为手机设计的首页和文件浏览界面，也适配平板和电脑。",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 8,
+      "zh": "ui",
+      "zh_evidence": "locales/zh-TW.json",
+      "in_registry": true,
+      "plugin_id": "navigator-cards",
       "desktop_only": false
     },
     {
@@ -1159,6 +1220,26 @@
       "in_registry": true,
       "plugin_id": "best-mermaid",
       "desktop_only": true
+    },
+    {
+      "name": "Natural Language Dates - Chinese",
+      "repo": "skyue/obsidian-nldates-chinese",
+      "author": "skyue",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "支持中文自然语言输入日期，如 @今天、@下周三、@3天后",
+      "capabilities": [
+        "chinese"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "nldates-chinese",
+      "desktop_only": false
     },
     {
       "name": "Formula Library",
@@ -1538,6 +1619,26 @@
       "in_registry": false,
       "plugin_id": "",
       "desktop_only": null
+    },
+    {
+      "name": "Better Quiz Box",
+      "repo": "Junzi-ana/better-quizbox",
+      "author": "Junzi-ana",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "专为配合 Spaced Repetition 插件的复习流程而设计：记忆卡翻面重渲染时，选项顺序与已作答的内容都会保留。",
+      "capabilities": [
+        "learning"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 5,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "better-quizbox",
+      "desktop_only": false
     },
     {
       "name": "Harbor Tab",
@@ -1975,6 +2076,26 @@
       "zh_evidence": "README_CN.md",
       "in_registry": true,
       "plugin_id": "media-marker",
+      "desktop_only": false
+    },
+    {
+      "name": "Screenshot Selection",
+      "repo": "HWY1dot0/obsidian-screenshot-selection",
+      "author": "HWY1dot0",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "把选中的内容截成 PNG 并复制到剪贴板",
+      "capabilities": [
+        "editing"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "screenshot-selection",
       "desktop_only": false
     },
     {
@@ -3323,6 +3444,47 @@
       "desktop_only": false
     },
     {
+      "name": "File Ignore",
+      "repo": "Feng6611/Obsidian-File-Ignore",
+      "author": "Feng6611",
+      "category": "效率与系统",
+      "tier": "listed",
+      "description": "用点前缀管理文件索引，真正隐藏或排除文件，体验类似 .gitignore",
+      "capabilities": [
+        "knowledge"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 28,
+      "zh": "docs",
+      "zh_evidence": "README-zh.md",
+      "in_registry": true,
+      "plugin_id": "file-ignore",
+      "desktop_only": true
+    },
+    {
+      "name": "Chinese Notes",
+      "repo": "Frank998-dpf/plugin-zh-notes",
+      "author": "Frank998-dpf",
+      "category": "效率与系统",
+      "tier": "listed",
+      "description": "给已装插件补充中文别名、用途说明和个人备注，内置 6329 条离线译名",
+      "capabilities": [
+        "knowledge",
+        "chinese"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "plugin-zh-notes",
+      "desktop_only": true
+    },
+    {
       "name": "Files Cooker",
       "repo": "ivaneye/obsidian-files-cooker",
       "author": "ivaneye",
@@ -3960,169 +4122,6 @@
       "zh_evidence": "src/i18n/zh.json",
       "in_registry": true,
       "plugin_id": "xiangqi",
-      "desktop_only": false
-    },
-    {
-      "name": "File Ignore",
-      "repo": "Feng6611/Obsidian-File-Ignore",
-      "author": "Feng6611",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "用点前缀管理文件索引，真正隐藏或排除文件，体验类似 .gitignore",
-      "capabilities": [
-        "knowledge"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 28,
-      "zh": "docs",
-      "zh_evidence": "README-zh.md",
-      "in_registry": true,
-      "plugin_id": "file-ignore",
-      "desktop_only": true
-    },
-    {
-      "name": "Chinese Notes",
-      "repo": "Frank998-dpf/plugin-zh-notes",
-      "author": "Frank998-dpf",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "给已装插件补充中文别名、用途说明和个人备注，内置 6329 条离线译名",
-      "capabilities": [
-        "knowledge",
-        "chinese"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "plugin-zh-notes",
-      "desktop_only": true
-    },
-    {
-      "name": "Screenshot Selection",
-      "repo": "HWY1dot0/obsidian-screenshot-selection",
-      "author": "HWY1dot0",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "把选中的内容截成 PNG 并复制到剪贴板",
-      "capabilities": [
-        "editing"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "screenshot-selection",
-      "desktop_only": false
-    },
-    {
-      "name": "gogoga icons",
-      "repo": "JackWeiGogoga/gogoga-icons",
-      "author": "JackWeiGogoga",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "gogoga 主题的配套插件：用 addIcon() 把约 110 个内置 Lucide 图标换成 Phosphor 图标。",
-      "capabilities": [
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 3,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "gogoga-icons",
-      "desktop_only": false
-    },
-    {
-      "name": "Better Quiz Box",
-      "repo": "Junzi-ana/better-quizbox",
-      "author": "Junzi-ana",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "专为配合 Spaced Repetition 插件的复习流程而设计：记忆卡翻面重渲染时，选项顺序与已作答的内容都会保留。",
-      "capabilities": [
-        "learning"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 5,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "better-quizbox",
-      "desktop_only": false
-    },
-    {
-      "name": "Natural Language Dates - Chinese",
-      "repo": "skyue/obsidian-nldates-chinese",
-      "author": "skyue",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "支持中文自然语言输入日期，如 @今天、@下周三、@3天后",
-      "capabilities": [
-        "chinese"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "nldates-chinese",
-      "desktop_only": false
-    },
-    {
-      "name": "VitePress Theme",
-      "repo": "weizwz/obsidian-vitepress",
-      "author": "weizwz",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组",
-      "capabilities": [
-        "writing",
-        "ui",
-        "data"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/locales/zh.ts",
-      "in_registry": true,
-      "plugin_id": "vitepress-theme",
-      "desktop_only": false
-    },
-    {
-      "name": "Mobile Home",
-      "repo": "ZhaoFeng521/mobile-navigator",
-      "author": "ZhaoFeng521",
-      "category": "其他工具",
-      "tier": "listed",
-      "description": "Mobile Home 为 Obsidian 提供专为手机设计的首页和文件浏览界面，也适配平板和电脑。",
-      "capabilities": [
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 8,
-      "zh": "ui",
-      "zh_evidence": "locales/zh-TW.json",
-      "in_registry": true,
-      "plugin_id": "navigator-cards",
       "desktop_only": false
     },
     {
