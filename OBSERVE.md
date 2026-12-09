@@ -15,6 +15,7 @@
 | [Inline Predict](https://github.com/3265204/obsidian-inline-predict) | `3265204` | 行内 AI 补全：灰字预览、分步接受、本地用量统计，兼容 OpenAI 接口 · 最后更新 2026-10 |
 | [Wujie Hub](https://github.com/adventurer2008/wujie-hub) | `adventurer2008` | 插件安装中心：经 GitHub 镜像搜索、安装与升级社区插件，并管理无界同步版本与回退 · 最后更新 2026-11 |
 | [MD Annotator](https://github.com/AIPMwx/obsidian-md-annotator) | `AIPMwx` | 选中文字写修改意见，以 CriticMarkup 格式写入 Markdown，方便交给 AI 按批注修改。 · 最后更新 2026-11 |
+| [OM Dashboard](https://github.com/allenplay1124/OM-Dashboard) | `allenplay1124` | 把 Obsidian 变成个人工作台首页，支持时间问候、全局搜索，以及笔记、项目与任务统计。 · 最后更新 2026-12 |
 | [LaC.CostSet](https://github.com/alvinfunborn/lac-costset) | `alvinfunborn` | 用 TOML 管理个人物品清单：价格、日期、标签、回收价值与每日成本趋势 · 最后更新 2026-10 |
 | [WeChat Workbench](https://github.com/anightmonarch/obsidian-wechat-workbench) | `anightmonarch` | 公众号草稿的发布工作台：写作、排版、预览、复制与同步 · 最后更新 2026-11 |
 | [Nebula Focus](https://github.com/AnthemZhou/Nebula_Focus) | `AnthemZhou` | 为 Obsidian 提供 Notion-like 的页面侧栏、Bases 表格、卡片和原位编辑。 · 最后更新 2026-12 |
@@ -33,6 +34,7 @@
 | [Tag Relation](https://github.com/BugStack27/obsidian-tag-relation) | `BugStack27` | 本插件通过 BRAT 安装。 · 最后更新 2026-11 |
 | [VaultPilot Workbench](https://github.com/CavinHuang/obsidian-vault-pilot) | `CavinHuang` | 在 Obsidian 中管理今日焦点、快速捕捉、RSS 阅读、AI 协作与笔记库整理。 · 最后更新 2026-12 |
 | [University Schedule and Calendar](https://github.com/Cesemess/obsidian-uni-calendar) | `Cesemess` | 课表侧栏：上课倒计时、课程模板、科目文件夹映射与自动链接笔记 · 最后更新 2026-10 |
+| [Reference Buoys](https://github.com/Changeuu/ReferenceBuoys) | `Changeuu` | 预览公式、图表和章节引用，固定对照，并通过可堆叠浮标返回阅读位置。 · 最后更新 2026-12 |
 | [Excali Canvas Optimizer](https://github.com/changxi4848/excalidraw-canvas-optimizer) | `changxi4848` | Excalidraw 配套优化：导航小地图 + 顺滑缩放拖动，几千笔画也不卡。 · 最后更新 2026-11 |
 | [Bear Cursor](https://github.com/cherishh/obsidian-bear-cursor) | `cherishh` | 为编辑器加入受 Bear 启发的红色 2px 插入光标，高度跟随当前行并柔和闪烁。 · 最后更新 2026-11 |
 | [Resume Atelier](https://github.com/chick26/resume-atelier) | `chick26` | 用 Markdown 写简历并实时预览 A4 纸面分页，可切换主题、拖动栏目并导出为 PDF。 · 最后更新 2026-11 |
@@ -64,7 +66,6 @@
 | [Cloud Vault Sync](https://github.com/fancykaras/cloud-vault-sync) | `fancykaras` | 用 Google Drive 与百度网盘在电脑和手机间双向同步仓库，支持端到端加密与三路合并。 · 最后更新 2026-12 |
 | [SmartTask](https://github.com/fat-pumpkin/SmarTask) | `fat-pumpkin` | 高性能、易操作的智能任务管理插件。支持多视图、快速创建、智能查询。 · 最后更新 2026-10 |
 | [Annex Gallery](https://github.com/flmaximwang/ObsidianPlugin-AnnexGallery) | `flmaximwang` | 一份数据一张卡，封面、名称与关键元数据并排铺开，按样品、日期、参数一筛就只剩你关心的那几张。 · 最后更新 2026-11 |
-| [Hypomnema](https://github.com/Floernt/hypomnema) | `Floernt` | 在段落或某个点上写批注、回复并分类，批注以纯文本存回笔记，可全库搜索 · 最后更新 2026-12 |
 | [Video Note Studio](https://github.com/FlowerSea111222/obsidian-video-note-studio) | `FlowerSea111222` | 独立播放器窗口播放链接/本地视频；B站、抖音、公众号、网盘、网页贴链接转笔记；时间戳、AI 摘要、翻译、OCR、Canvas 拆解、拆书、使用习惯记录。 · 最后更新 2026-12 |
 | [LaTeX Super Converter](https://github.com/fqm1149/latex-super-converter) | `fqm1149` | 一键把 AI 输出的不规范 LaTeX 改成可渲染写法，转换定界符并识别无定界符的裸公式，不动表格与代码块。 · 最后更新 2026-11 |
 | [Merged Table](https://github.com/Frecely/obsidian-merged-table) | `Frecely` | 创建并编辑带合并单元格的表格，也能把已有普通 Markdown 表格转换成可合并表格。 · 最后更新 2026-11 |
@@ -129,7 +130,6 @@
 | [Blueee Notes](https://github.com/Kristinblue/blueee-notes) | `Kristinblue` | 在多台设备间加密同步所选笔记、附件与插件清单，支持仅拉取、仅推送或双向同步并能自动合并冲突。 · 最后更新 2026-11 |
 | [Mind Map Canvas](https://github.com/Kryon-4Y4/mindmap-canvas) | `Kryon-4Y4` | 在 Obsidian 中创建和编辑思维导图。基于 Markdown 嵌套列表存储结构，提供可缩放、可拖拽的无限画布。 · 最后更新 2026-10 |
 | [Refactor Lens](https://github.com/lacemou/RefactorLens) | `lacemou` | 在编辑器内比对两版稿件，行内标出增删与段落搬移，可恢复删除文字、暂存灵感，并调用 Codex 改写。 · 最后更新 2026-11 |
-| [PaperMark](https://github.com/laginae/papermark) | `laginae` | 把图片合成 PDF、加可搜索的 OCR 文字并编辑书签，默认本地处理 · 最后更新 2026-11 |
 | [Bases Calendar](https://github.com/lesk-org/obsidian-bases-calendar) | `lesk-org` | 为 Obsidian Bases 提供日历与议程视图：把带日期属性的笔记集合显示在月历上，或按日期排成议程列表。 · 最后更新 2026-11 |
 | [Fluid Sidebar](https://github.com/letheli710/obsidian-fluid-sidebar) | `letheli710` | 让手机版 Obsidian 的侧边栏像原生 App 一样跟手，笔记缩成圆角卡片推开 · 最后更新 2026-11 |
 | [Notebook Navigator Folder Tools](https://github.com/letheli710/obsidian-notebook-navigator-folder-tools) | `letheli710` | 给 Notebook Navigator 列表加子文件夹下钻、目录缩进线与子文件夹分组 · 最后更新 2026-11 |
@@ -156,7 +156,6 @@
 | [Pangu CN](https://github.com/milubxaq/obsidian-pangu-cn) | `milubxaq` | 自动在中英文、中文与数字之间补空格，整理中文标点；支持粘贴时自动排版与整篇/选区/文件夹批量处理。 · 最后更新 2026-11 |
 | [Novel Writer AI](https://github.com/Moxifeng11/novel-writer-ai) | `Moxifeng11` | 全流程 AI 长篇小说创作系统，在 Obsidian 内完成构思、大纲、设定管理、正文生成与质量复盘。 · 最后更新 2026-12 |
 | [Life Map](https://github.com/moyanmoyu/obsidian-life-map) | `moyanmoyu` | 把笔记属性里的坐标、GeoJSON、CSV 与接口数据汇到一张地图上，支持多图层叠加、搜索筛选与地点聚合 · 最后更新 2026-11 |
-| [HTML Widget Embed](https://github.com/MrDongShan/obsidian-html-widget) | `MrDongShan` | 把库里的 .html 文件渲染成笔记中的可交互组件。 · 最后更新 2026-11 |
 | [Chat Log Render](https://github.com/muzaijian/obsidian-chat-log-render) | `muzaijian` | 把微信、QQ 等原始聊天记录粘进 chat 代码块，阅读视图里自动渲染成聊天气泡卡片。 · 最后更新 2026-11 |
 | [Meeting Live](https://github.com/n0ctx/obsidian-meeting-live) | `n0ctx` | 在笔记里开会：本地录音、火山引擎实时语音识别、AI 阶段总结与会议笔记 · 最后更新 2026-11 |
 | [Bear Blog Publisher](https://github.com/narallee/obsidian-bearblog) | `narallee` | 通过 Bear Blog API 直接在 Obsidian 中发布、更新与导入博客文章。 · 最后更新 2026-12 |
@@ -201,7 +200,6 @@
 | [sun-kb-home](https://github.com/shiyi-sun/obsidian-plugins-sun-home) | `shiyi-sun` | 把 Obsidian 首页变成知识库卡片墙，以真实文件夹分组，点击进入知识库的树状目录；支持拖拽排序、置顶与隐藏文件。 · 最后更新 2026-11 |
 | [Note Agent](https://github.com/sigmalos/Note-Agent) | `sigmalos` | 接入自有大模型，集侧边栏对话、仓库级 Agent、Diff 预览编辑、行内补全与本地语义检索。 · 最后更新 2026-11 |
 | [Code Block Toolkit](https://github.com/silence-lei/code-block-toolkit) | `silence-lei` | 给围栏代码块加上语言自动补全、复制按钮、行号、折叠与智能选区，编辑体验接近 Typora。 · 最后更新 2026-11 |
-| [ConfigSync Hub](https://github.com/silence-lei/configsync-hub) | `silence-lei` | 跨库同步配置：插件、主题、CSS 片段、快捷键与设置一次配置多库生效 · 最后更新 2026-10 |
 | [Plan to Day](https://github.com/SiliconNomadLucas/Plan-To-Day) | `SiliconNomadLucas` | 本地优先的任务与目标规划插件，把长期目标拆成年度、季度、月度、周计划，再把周目标转为今日任务 · 最后更新 2026-11 |
 | [Excerpt Collector](https://github.com/softlight0629/excerpt-collector) | `softlight0629` | 选中任意笔记中的文字，一次操作即可复制并追加到预设的目标笔记，原笔记不变。 · 最后更新 2026-11 |
 | [WordPress Publisher](https://github.com/spark-ai-boy/obsidian-wordpress-publisher) | `spark-ai-boy` | 把笔记发布为 WordPress 文章：分类标签、特色图、定时发布、多站点同步 · 最后更新 2026-11 |
@@ -214,7 +212,6 @@
 | [Diff Sync (WebDAV)](https://github.com/sylvaire/obsidian-diff-sync) | `sylvaire` | 基于 WebDAV 的块级差分同步，只传输变化的数据块，改名零成本，冲突双方内容都保留。 · 最后更新 2026-11 |
 | [Diary Weather with China AQI](https://github.com/SyuanVenn/obsidian-diary-weather-china-aqi) | `SyuanVenn` | 选中城市后一键把天气与 AQI 写入日记 frontmatter，数据来自 Open-Meteo，无需 API Key。 · 最后更新 2026-12 |
 | [PDF++ Region Editor](https://github.com/Tang-Jay/obsidain-pdf-rect-editor) | `Tang-Jay` | 拖动调整已有 PDF++ 矩形选区，并同步更新 Markdown 链接与 Excalidraw 图片裁切。 · 最后更新 2026-11 |
-| [Chinese UI Translator](https://github.com/Tangerine-Cat888/chinese-ui-translator) | `Tangerine-Cat888` | 按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。 · 最后更新 2026-11 |
 | [Zhaohua Xishi](https://github.com/Tangerine-Cat888/zhaohua-xishi) | `Tangerine-Cat888` | 从日记里随机回顾或按「往年今日」翻旧文，并把今天的感想追加到当日笔记 · 最后更新 2026-11 |
 | [Target Copy](https://github.com/tanjialin-labs/target-copy) | `tanjialin-labs` | 按目标应用生成合适格式复制笔记：文档、Notion、Slack 等，本地转换不改原文。 · 最后更新 2026-11 |
 | [Study Time Statistics](https://github.com/tanzy226/obsidian-study-time-statistics) | `tanzy226` | 自动记录笔记和 PDF 的阅读时长与打开次数，并用趋势图、热力图和库内排行展示你的学习投入。 · 最后更新 2026-11 |
@@ -239,11 +236,9 @@
 | [Trade Journal](https://github.com/wangxiaoqian2042/trade-journal) | `wangxiaoqian2042` | 本地优先的交易日志：CSV 导入、盈亏看板、日历热力图与资金曲线 · 最后更新 2026-10 |
 | [File Master](https://github.com/weichen-ink/file-master) | `weichen-ink` | 自建存储的附件管理：剪贴板自动上传、SHA-256 去重与零断链批量迁移 · 最后更新 2026-12 |
 | [Univer Sheet](https://github.com/weigram/obsidian-univer) | `weigram` | 在 Obsidian 里打开、编辑和新建 Univer 表格与关系型数据库 · 最后更新 2026-11 |
-| [Attachment Cards](https://github.com/Wing-zlatan/obsidian-attachment-cards) | `Wing-zlatan` | 把 PDF、Word 等文档嵌入压成可点的文件卡片，保留原生语法，点击即打开原文件 · 最后更新 2026-11 |
 | [MdAssetSync](https://github.com/wlunan/MdAssetSync) | `wlunan` | 将外部 Markdown 文件导入笔记库，按其原始文件夹解析相对路径，把本地图片一并复制到附件目录 · 最后更新 2026-11 |
 | [Tab Settings Enhanced](https://github.com/wonderez/tab-settings-enhanced) | `wonderez` | 增强标签管理：控制新标签打开位置、可搜索的标签导航与相对定位 · 最后更新 2026-10 |
 | [Feishu Wiki Sync Double](https://github.com/wsa0227/feishu-sync-double) | `wsa0227` | 把飞书知识库的多层目录与单篇分享文档拉取到本地，支持多库管理与只读保护 · 最后更新 2026-11 |
-| [Mind Tree](https://github.com/wucy-personal/obsidian-mind-tree) | `wucy-personal` | AI 导图与主题笔记深度绑定：层级即思路路径，每个主题对应一篇独立笔记 · 最后更新 2026-12 |
 | [Koalablog](https://github.com/wzhzzmzzy/obsidian-koalablog) | `wzhzzmzzy` | 在 Obsidian 中直接浏览、编辑并保存你自己的 Koalablog 站点文章。 · 最后更新 2026-12 |
 | [Diagram Ink](https://github.com/xczs666/obsidian-diagram-ink) | `xczs666` | 在 Obsidian 阅读视图与实时预览中渲染 Mermaid 与 PlantUML 图，双击标签即可改源文。 · 最后更新 2026-12 |
 | [Knowledge Map](https://github.com/xidianhush/knowledge-graph-obsidian-plugin) | `xidianhush` | 用嵌套圆展示文件夹、笔记与标题的层级关系，连线呈现笔记间链接，支持缩放预览、拖拽调整布局并在设备间同步布局。 · 最后更新 2026-11 |
@@ -280,6 +275,5 @@
 | [Dora Dashboard](https://github.com/zibochen6/dora-dashboard) | `zibochen6` | 本地优先的看板首页，安排待办与项目、习惯打卡、写日记和整理阅读摘录与财务记录。 · 最后更新 2026-11 |
 | [Family Tree Canvas](https://github.com/zyk-13/family-tree-canvas) | `zyk-13` | 在画布上手绘家谱：一行一代，不必为每个人建笔记 · 最后更新 2026-10 |
 | [Org Live](https://github.com/zzeitt/obsidian-org-live) | `zzeitt` | 在 Obsidian 里编辑与阅读 Org-mode 文件，带实时预览与阅读视图 · 最后更新 2026-10 |
-| [PageInk](https://github.com/ZZZdragondYNGPHX/pageink) | `ZZZdragondYNGPHX` | 在 Obsidian 中写文字、逐页绘写、展开无边画布，也能批注 PDF，用独立草稿纸演算和摘录。 · 最后更新 2026-12 |
 
 </details>

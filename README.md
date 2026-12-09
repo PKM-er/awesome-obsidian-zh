@@ -150,10 +150,13 @@
 | [Screenshot Selection](https://github.com/HWY1dot0/obsidian-screenshot-selection) | `HWY1dot0` | 把选中的内容截成 PNG 并复制到剪贴板 · 最后更新 2026-10 |
 | [Qiaomu Audio](https://github.com/joeseesun/qiaomu-audio) | `joeseesun` | 把笔记导出成音频或带字幕视频，支持朗读与听写，可选系统、本地或云端语音 · 最后更新 2026-10 |
 | [Cozy Read Aloud](https://github.com/laginae/note-reader-cosyvoice) | `laginae` | 朗读笔记、文本 PDF、本地 HTML 与网页，支持高亮、大纲导航与音频导出 · 最后更新 2026-12 |
+| [PaperMark](https://github.com/laginae/papermark) | `laginae` | 把图片合成 PDF、加可搜索的 OCR 文字并编辑书签，默认本地处理 · 最后更新 2026-11 |
 | [Attachmenter](https://github.com/NatLee/obsidian-attachmenter) | `NatLee` | 每篇笔记一个附件夹：粘贴图片归档、远程图片下载到本地、扫描修复旧附件 · 最后更新 2026-11 |
 | [Pick Me](https://github.com/sxinyuhoo/pickme) | `sxinyuhoo` | 在笔记与 PDF 里选中即提问，批注存成独立 Markdown 文件，原文不改 · 最后更新 2026-11 |
 | [Penbook Notes](https://github.com/wangcccccct/penbook) | `wangcccccct` | 本地手写笔记本、S Pen 压感书写、PDF 批注、页面管理与导入导出。 · 最后更新 2026-10 |
+| [Attachment Cards](https://github.com/Wing-zlatan/obsidian-attachment-cards) | `Wing-zlatan` | 把 PDF、Word 等文档嵌入压成可点的文件卡片，保留原生语法，点击即打开原文件 · 最后更新 2026-11 |
 | [Emo Uploader](https://github.com/yaleiyale/obsidian-emo-uploader) | `yaleiyale` | 聚合多种图床，支持 GitHub、腾讯云 COS 等。 · 最后更新 2024-08 |
+| [PageInk](https://github.com/ZZZdragondYNGPHX/pageink) | `ZZZdragondYNGPHX` | 在 Obsidian 中写文字、逐页绘写、展开无边画布，也能批注 PDF，用独立草稿纸演算和摘录。 · 最后更新 2026-12 |
 
 ### AI 辅助
 
@@ -212,6 +215,7 @@
 | [Dinox Sync](https://github.com/ryzencool/dinox-sync) | `ryzencool` | 将 Dinox 笔记同步到 Obsidian，也可以将 Obsidian 笔记推送到 Dinox。 · 最后更新 2026-11 |
 | [LAN Vault Sync](https://github.com/senjanson/lan-vault-sync) | `senjanson` | 局域网内多台设备直连同步笔记与附件，按字符合并双方编辑避免冲突，无需云端与服务器 · 最后更新 2026-11 |
 | [Daoru](https://github.com/shiyi-sun/obsidian-plugins-sun-daoru) | `shiyi-sun` | 把 Word (.docx) 文档导入为 Markdown 笔记，提取图片和替代文字，保留标题、列表、表格与链接，并列出没能导入的内容。 · 最后更新 2026-11 |
+| [ConfigSync Hub](https://github.com/silence-lei/configsync-hub) | `silence-lei` | 跨库同步配置：插件、主题、CSS 片段、快捷键与设置一次配置多库生效 · 最后更新 2026-10 |
 | [LiveSync](https://github.com/vrtmrz/obsidian-livesync) | `vrtmrz` | 利用自托管的 CouchDB 或类似服务实现多设备实时同步。 · 最后更新 2026-11 |
 | [Douban](https://github.com/Wanxp/obsidian-douban) | `Wanxp` | 从豆瓣导入你的书影音数据。 [BRAT] · 最后更新 2026-08 |
 | [Messager](https://github.com/xiaotianhu/obsidian-messager) | `xiaotianhu` | 通过微信、HTTP API 或邮件把消息发进 Obsidian · 最后更新 2026-03 |
@@ -240,6 +244,7 @@
 
 | 插件 | 作者 | 核心功能 |
 | --- | --- | --- |
+| [Hypomnema](https://github.com/Floernt/hypomnema) | `Floernt` | 在段落或某个点上写批注、回复并分类，批注以纯文本存回笔记，可全库搜索 · 最后更新 2026-12 |
 | [AindentPaper](https://github.com/louvlwu/obsidian-aindentpaper) | `louvlwu` | 按东亚排版习惯给段落加首行缩进，可拆分硬换行，并叠加纸质纹理背景；段距与行高可调。 · 最后更新 2026-10 |
 | [Banxin Typography](https://github.com/simoneven/obsidian-banxin) | `simoneven` | 像 Word 一样用图形界面排版中文笔记：字号、中英文字体、行距、首行缩进、标题编号，内置国标公文与学术论文模板 · 最后更新 2026-11 |
 | [NoteToMP](https://github.com/sunbooshi/note-to-mp) | `sunbooshi` | 保留 Obsidian 原生语法与公式图表，30+ 主题一键排版并发送至微信公众号草稿箱。 · 最后更新 2026-12 |
@@ -261,6 +266,7 @@
 | [Mind Elixir Mindmap](https://github.com/SSShooter/obsidian-mindmap) | `SSShooter` | 为 Obsidian 提供 Markdown 转思维导图 + 内嵌思维导图功能。 · 最后更新 2026-11 |
 | [Easy Text Highlighter](https://github.com/tiffanyiong/easy-text-highlighter) | `tiffanyiong` | 高亮、下划线并归类选中文字，可按颜色或样式筛选后复制或导出 · 最后更新 2026-11 |
 | [MindMap Studio](https://github.com/WinterMosquito/Obsidian-Mindmap-Studio) | `WinterMosquito` | 在 Obsidian 里创建和编辑专业思维导图：六种布局、节点搜索、拖拽排序，支持内部链接、附件导入和图片导出 · 最后更新 2026-11 |
+| [Mind Tree](https://github.com/wucy-personal/obsidian-mind-tree) | `wucy-personal` | AI 导图与主题笔记深度绑定：层级即思路路径，每个主题对应一篇独立笔记 · 最后更新 2026-12 |
 | [Canvas Mind Map](https://github.com/Zenolzx/Canvas-Mind-Map) | `Zenolzx` | 从 Markdown 生成可折叠的 Canvas 思维导图，内置七种布局 · 最后更新 2026-11 |
 
 ### 娱乐与多媒体
@@ -275,7 +281,10 @@
 
 ### 其他工具
 
-_（暂无未分类条目）_
+| 插件 | 作者 | 核心功能 |
+| --- | --- | --- |
+| [HTML Widget Embed](https://github.com/MrDongShan/obsidian-html-widget) | `MrDongShan` | 把库里的 .html 文件渲染成笔记中的可交互组件。 · 最后更新 2026-11 |
+| [Chinese UI Translator](https://github.com/Tangerine-Cat888/chinese-ui-translator) | `Tangerine-Cat888` | 按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。 · 最后更新 2026-11 |
 
 > 新收录的插件候选池已移出首页，见 [OBSERVE.md](OBSERVE.md)。
 

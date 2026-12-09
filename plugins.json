@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:38:38+00:00",
+  "generated_at": "2026-12-09T11:28:32+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 442,
-    "categories": 11,
+    "plugins": 444,
+    "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 321,
+    "zh_docs": 323,
     "zh_listed": 9,
     "zh_unknown": 0,
     "in_registry": 428,
-    "mobile_ready": 295,
+    "mobile_ready": 297,
     "desktop_only": 144
   },
   "capability_labels": {
@@ -42,17 +42,17 @@
     "publish": 47,
     "writing": 32,
     "knowledge": 72,
-    "tasks": 60,
-    "reading": 61,
+    "tasks": 61,
+    "reading": 62,
     "media": 63,
     "ai": 70,
     "ui": 136,
-    "editing": 101,
+    "editing": 102,
     "canvas": 40,
-    "search": 45,
+    "search": 46,
     "chinese": 11,
     "learning": 19,
-    "data": 60,
+    "data": 62,
     "translation": 9,
     "security": 9,
     "dev": 16,
@@ -537,7 +537,8 @@
     "效率与系统",
     "学术与写作",
     "思维导图与阅读",
-    "娱乐与多媒体"
+    "娱乐与多媒体",
+    "其他工具"
   ],
   "plugins": [
     {
@@ -2125,6 +2126,28 @@
       "desktop_only": true
     },
     {
+      "name": "PaperMark",
+      "repo": "laginae/papermark",
+      "author": "laginae",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "把图片合成 PDF、加可搜索的 OCR 文字并编辑书签，默认本地处理",
+      "capabilities": [
+        "reading",
+        "media",
+        "search"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "papermark",
+      "desktop_only": true
+    },
+    {
       "name": "Attachmenter",
       "repo": "NatLee/obsidian-attachmenter",
       "author": "NatLee",
@@ -2187,6 +2210,27 @@
       "desktop_only": false
     },
     {
+      "name": "Attachment Cards",
+      "repo": "Wing-zlatan/obsidian-attachment-cards",
+      "author": "Wing-zlatan",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "把 PDF、Word 等文档嵌入压成可点的文件卡片，保留原生语法，点击即打开原文件",
+      "capabilities": [
+        "knowledge",
+        "media"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "attachment-cards",
+      "desktop_only": false
+    },
+    {
       "name": "Emo Uploader",
       "repo": "yaleiyale/obsidian-emo-uploader",
       "author": "yaleiyale",
@@ -2205,6 +2249,28 @@
       "in_registry": true,
       "plugin_id": "emo-uploader",
       "desktop_only": true
+    },
+    {
+      "name": "PageInk",
+      "repo": "ZZZdragondYNGPHX/pageink",
+      "author": "ZZZdragondYNGPHX",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "在 Obsidian 中写文字、逐页绘写、展开无边画布，也能批注 PDF，用独立草稿纸演算和摘录。",
+      "capabilities": [
+        "writing",
+        "reading",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "pageink",
+      "desktop_only": false
     },
     {
       "name": "Codian",
@@ -2607,8 +2673,8 @@
       "stars": 22,
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-CN.json",
-      "in_registry": true,
-      "plugin_id": "claudian-plus",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": true
     },
     {
@@ -3233,6 +3299,28 @@
       "desktop_only": true
     },
     {
+      "name": "ConfigSync Hub",
+      "repo": "silence-lei/configsync-hub",
+      "author": "silence-lei",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "跨库同步配置：插件、主题、CSS 片段、快捷键与设置一次配置多库生效",
+      "capabilities": [
+        "sync",
+        "ui",
+        "editing"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh.ts",
+      "in_registry": true,
+      "plugin_id": "configsync-hub",
+      "desktop_only": true
+    },
+    {
       "name": "LiveSync",
       "repo": "vrtmrz/obsidian-livesync",
       "author": "vrtmrz",
@@ -3607,6 +3695,26 @@
       "desktop_only": false
     },
     {
+      "name": "Hypomnema",
+      "repo": "Floernt/hypomnema",
+      "author": "Floernt",
+      "category": "学术与写作",
+      "tier": "listed",
+      "description": "在段落或某个点上写批注、回复并分类，批注以纯文本存回笔记，可全库搜索",
+      "capabilities": [
+        "search"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "hypomnema",
+      "desktop_only": false
+    },
+    {
       "name": "AindentPaper",
       "repo": "louvlwu/obsidian-aindentpaper",
       "author": "louvlwu",
@@ -3954,6 +4062,27 @@
       "desktop_only": true
     },
     {
+      "name": "Mind Tree",
+      "repo": "wucy-personal/obsidian-mind-tree",
+      "author": "wucy-personal",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "AI 导图与主题笔记深度绑定：层级即思路路径，每个主题对应一篇独立笔记",
+      "capabilities": [
+        "ai",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "mind-tree",
+      "desktop_only": true
+    },
+    {
       "name": "Canvas Mind Map",
       "repo": "Zenolzx/Canvas-Mind-Map",
       "author": "Zenolzx",
@@ -4080,6 +4209,49 @@
       "zh_evidence": "src/i18n/zh.json",
       "in_registry": true,
       "plugin_id": "xiangqi",
+      "desktop_only": false
+    },
+    {
+      "name": "HTML Widget Embed",
+      "repo": "MrDongShan/obsidian-html-widget",
+      "author": "MrDongShan",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "把库里的 .html 文件渲染成笔记中的可交互组件。",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "html-widget-embed",
+      "desktop_only": true
+    },
+    {
+      "name": "Chinese UI Translator",
+      "repo": "Tangerine-Cat888/chinese-ui-translator",
+      "author": "Tangerine-Cat888",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。",
+      "capabilities": [
+        "ui",
+        "chinese",
+        "learning",
+        "translation"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "chinese-ui-translator",
       "desktop_only": false
     },
     {
@@ -4254,6 +4426,28 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "md-annotator",
+      "desktop_only": false
+    },
+    {
+      "name": "OM Dashboard",
+      "repo": "allenplay1124/OM-Dashboard",
+      "author": "allenplay1124",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "把 Obsidian 变成个人工作台首页，支持时间问候、全局搜索，以及笔记、项目与任务统计。",
+      "capabilities": [
+        "tasks",
+        "search",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "om-dashboard",
       "desktop_only": false
     },
     {
@@ -4632,6 +4826,28 @@
       "zh_evidence": "curated: 内置简体中文界面",
       "in_registry": true,
       "plugin_id": "university-calendar",
+      "desktop_only": false
+    },
+    {
+      "name": "Reference Buoys",
+      "repo": "Changeuu/ReferenceBuoys",
+      "author": "Changeuu",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "预览公式、图表和章节引用，固定对照，并通过可堆叠浮标返回阅读位置。",
+      "capabilities": [
+        "reading",
+        "editing",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "reference-buoys",
       "desktop_only": false
     },
     {
@@ -5282,26 +5498,6 @@
       "in_registry": true,
       "plugin_id": "annex-gallery",
       "desktop_only": true
-    },
-    {
-      "name": "Hypomnema",
-      "repo": "Floernt/hypomnema",
-      "author": "Floernt",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在段落或某个点上写批注、回复并分类，批注以纯文本存回笔记，可全库搜索",
-      "capabilities": [
-        "search"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "listed",
-      "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "hypomnema",
-      "desktop_only": false
     },
     {
       "name": "Video Note Studio",
@@ -6662,28 +6858,6 @@
       "desktop_only": true
     },
     {
-      "name": "PaperMark",
-      "repo": "laginae/papermark",
-      "author": "laginae",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把图片合成 PDF、加可搜索的 OCR 文字并编辑书签，默认本地处理",
-      "capabilities": [
-        "reading",
-        "media",
-        "search"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "papermark",
-      "desktop_only": true
-    },
-    {
       "name": "Bases Calendar",
       "repo": "lesk-org/obsidian-bases-calendar",
       "author": "lesk-org",
@@ -7228,26 +7402,6 @@
       "in_registry": true,
       "plugin_id": "life-map",
       "desktop_only": false
-    },
-    {
-      "name": "HTML Widget Embed",
-      "repo": "MrDongShan/obsidian-html-widget",
-      "author": "MrDongShan",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把库里的 .html 文件渲染成笔记中的可交互组件。",
-      "capabilities": [
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "listed",
-      "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "html-widget-embed",
-      "desktop_only": true
     },
     {
       "name": "Chat Log Render",
@@ -8179,28 +8333,6 @@
       "desktop_only": false
     },
     {
-      "name": "ConfigSync Hub",
-      "repo": "silence-lei/configsync-hub",
-      "author": "silence-lei",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "跨库同步配置：插件、主题、CSS 片段、快捷键与设置一次配置多库生效",
-      "capabilities": [
-        "sync",
-        "ui",
-        "editing"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh.ts",
-      "in_registry": true,
-      "plugin_id": "configsync-hub",
-      "desktop_only": true
-    },
-    {
       "name": "Plan to Day",
       "repo": "SiliconNomadLucas/Plan-To-Day",
       "author": "SiliconNomadLucas",
@@ -8454,29 +8586,6 @@
       "in_registry": true,
       "plugin_id": "pdf-rect-editor",
       "desktop_only": true
-    },
-    {
-      "name": "Chinese UI Translator",
-      "repo": "Tangerine-Cat888/chinese-ui-translator",
-      "author": "Tangerine-Cat888",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。",
-      "capabilities": [
-        "ui",
-        "chinese",
-        "learning",
-        "translation"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "chinese-ui-translator",
-      "desktop_only": false
     },
     {
       "name": "Zhaohua Xishi",
@@ -8989,27 +9098,6 @@
       "desktop_only": true
     },
     {
-      "name": "Attachment Cards",
-      "repo": "Wing-zlatan/obsidian-attachment-cards",
-      "author": "Wing-zlatan",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把 PDF、Word 等文档嵌入压成可点的文件卡片，保留原生语法，点击即打开原文件",
-      "capabilities": [
-        "knowledge",
-        "media"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "attachment-cards",
-      "desktop_only": false
-    },
-    {
       "name": "MdAssetSync",
       "repo": "wlunan/MdAssetSync",
       "author": "wlunan",
@@ -9071,27 +9159,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "feishu-sync-double",
-      "desktop_only": true
-    },
-    {
-      "name": "Mind Tree",
-      "repo": "wucy-personal/obsidian-mind-tree",
-      "author": "wucy-personal",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "AI 导图与主题笔记深度绑定：层级即思路路径，每个主题对应一篇独立笔记",
-      "capabilities": [
-        "ai",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "listed",
-      "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "mind-tree",
       "desktop_only": true
     },
     {
@@ -9752,8 +9819,8 @@
       "stars": 19,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "read-lens",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -9857,28 +9924,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "org-live",
-      "desktop_only": false
-    },
-    {
-      "name": "PageInk",
-      "repo": "ZZZdragondYNGPHX/pageink",
-      "author": "ZZZdragondYNGPHX",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在 Obsidian 中写文字、逐页绘写、展开无边画布，也能批注 PDF，用独立草稿纸演算和摘录。",
-      "capabilities": [
-        "writing",
-        "reading",
-        "canvas"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "pageink",
       "desktop_only": false
     }
   ]

@@ -6512,10 +6512,10 @@
   "allenplay1124/OM-Dashboard": {
     "archived": false,
     "stale": false,
-    "last_update": "2026-11-26T07:03:13Z",
+    "last_update": "2026-12-09T09:26:53Z",
     "ok": true,
     "full_name": "allenplay1124/OM-Dashboard",
-    "checked_at": "2026-11-29T01:24:47.599587+00:00"
+    "checked_at": "2026-12-09T11:28:31.080100+00:00"
   },
   "Airmour/Markmap-Obsidian": {
     "archived": false,
@@ -7284,5 +7284,13 @@
     "ok": true,
     "full_name": "zhaohongxuan/read-lens",
     "checked_at": "2026-12-07T10:54:29.824106+00:00"
+  },
+  "changeuu/ReferenceBuoys": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-08T12:49:12Z",
+    "ok": true,
+    "full_name": "Changeuu/ReferenceBuoys",
+    "checked_at": "2026-12-09T11:28:30.890875+00:00"
   }
 }

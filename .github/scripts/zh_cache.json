@@ -1,12 +1,4 @@
 {
-  "0918nobita/obsidian-zhongwen-block": {
-    "zh": "listed",
-    "zh_evidence": "",
-    "stars": 35,
-    "checked_at": "2026-12-07T02:42:46.872995+00:00",
-    "zh_cjk": 9,
-    "desktop_only": false
-  },
   "0xcjl/RecordNote": {
     "zh": "docs",
     "zh_evidence": "README 中文",
@@ -126,6 +118,14 @@
     "checked_at": "2026-12-07T02:43:00.692964+00:00",
     "zh_cjk": 13357,
     "desktop_only": true
+  },
+  "allenplay1124/OM-Dashboard": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "zh_cjk": 1440,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-09T11:28:32.061493+00:00"
   },
   "alvinfunborn/lac-costset": {
     "zh": "docs",
@@ -366,6 +366,14 @@
     "checked_at": "2026-12-07T02:43:19.976434+00:00",
     "zh_cjk": 20,
     "desktop_only": false
+  },
+  "Changeuu/ReferenceBuoys": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "zh_cjk": 9252,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-09T11:28:32.223721+00:00"
   },
   "changxi4848/excalidraw-canvas-optimizer": {
     "zh": "docs",
@@ -2581,14 +2589,6 @@
     "stars": 0,
     "checked_at": "2026-12-07T02:43:10.466133+00:00",
     "zh_cjk": 1580,
-    "desktop_only": true
-  },
-  "sissilab/obsidian-image-toolkit": {
-    "zh": "ui",
-    "zh_evidence": "src/lang/locale/zh-cn.ts",
-    "stars": 432,
-    "checked_at": "2026-12-07T02:42:54.828364+00:00",
-    "zh_cjk": 0,
     "desktop_only": true
   },
   "skyue/obsidian-nldates-chinese": {
