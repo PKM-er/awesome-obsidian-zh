@@ -62,6 +62,7 @@
 | [ParaFlow](https://github.com/flovst/obsidian-paraflow) | `flovst` | 实时预览下的结构化列表编辑，附 Typora 风格的阅读与编辑样式 · 最后更新 2026-11 |
 | [Quiet Outline](https://github.com/guopenghui/obsidian-quiet-outline) | `guopenghui` | 提供一个功能更强大、更美观的大纲视图。 · 最后更新 2026-11 |
 | [Nav Dock](https://github.com/ichris007/nav-dock) | `ichris007` | 把导航笔记和速查页放在侧栏图标旁的浮窗里，不占标签页 · 最后更新 2026-10 |
+| [Vault Dock](https://github.com/Ivansushkin/obsidian-vault-dock) | `Ivansushkin` | 在侧边栏为每个已登记仓库生成磁贴，点击即可一键切换仓库并把对应窗口调到前台。 · 最后更新 2026-11 |
 | [gogoga icons](https://github.com/JackWeiGogoga/gogoga-icons) | `JackWeiGogoga` | gogoga 主题的配套插件：用 addIcon() 把约 110 个内置 Lucide 图标换成 Phosphor 图标。 · 最后更新 2026-11 |
 | [EzIndex](https://github.com/jmedzen/ezindex) | `jmedzen` | 为笔记和文件夹快速生成索引与目录 · 最后更新 2026-10 |
 | [Aio Explorer](https://github.com/Juhao147/aio-explorer) | `Juhao147` | 文件浏览器的一站式增强：排序、拖拽、专注模式、文件计数与清理 · 最后更新 2026-11 |
@@ -104,6 +105,7 @@
 | [Any Block](https://github.com/any-block/any-block) | `any-block` | 灵活创建内容块，支持列表转表格、引用转换等。 [BRAT] · 最后更新 2026-11 |
 | [With Keyline](https://github.com/BADtoBad/with-keyline) | `BADtoBad` | 选区工具、块手柄、页面提及与文件图标等写作导航增强，配 Keyline 主题 · 最后更新 2026-11 |
 | [Syntax Palette](https://github.com/bilibilijojo/obsidian-syntax-palette) | `bilibilijojo` | 给 Markdown 代码块上色，15 套主题，可选行号与自动换行 · 最后更新 2026-11 |
+| [Linker](https://github.com/bratietokone/Linker4Obsidian) | `bratietokone` | 自动嵌入附件和 YouTube 视频，同时让笔记保持普通 Wiki 链接 · 最后更新 2026-10 |
 | [Hierarchy Navigator](https://github.com/butfool/obsidian-hierarchy-navigator) | `butfool` | 在每篇笔记顶部渲染父级、同级、子级导航块，不改源文件 · 最后更新 2026-11 |
 | [Text Reference](https://github.com/cimuyang/text-reference) | `cimuyang` | 选中任意文字即可复制引用并粘贴进别的笔记，引文与出处合成行内链接，接入原生反向链接，原文改动时提示核对。 · 最后更新 2026-11 |
 | [Tag Graph](https://github.com/elliott-json-park/obsidian-tag-graph) | `elliott-json-park` | Bases 关系图谱：标签、文件夹与属性成为枢纽节点，拖动笔记即可打标签，可合并、重命名或隐藏标签 · 最后更新 2026-11 |
@@ -148,6 +150,7 @@
 | --- | --- | --- |
 | [Media Marker](https://github.com/Blontern/obsidian-media-marker) | `Blontern` | 点转录文档里的时间戳即可跳转播放嵌入的音视频 · 最后更新 2026-10 |
 | [Screenshot Selection](https://github.com/HWY1dot0/obsidian-screenshot-selection) | `HWY1dot0` | 把选中的内容截成 PNG 并复制到剪贴板 · 最后更新 2026-10 |
+| [AutoGallery](https://github.com/JH0531/obsidian-autogallery) | `JH0531` | 自动排布笔记中的图片，连续图片合成等高行，单图按比例定宽并可让文字环绕，排版参数写在图片标题里 · 最后更新 2026-11 |
 | [Qiaomu Audio](https://github.com/joeseesun/qiaomu-audio) | `joeseesun` | 把笔记导出成音频或带字幕视频，支持朗读与听写，可选系统、本地或云端语音 · 最后更新 2026-10 |
 | [Cozy Read Aloud](https://github.com/laginae/note-reader-cosyvoice) | `laginae` | 朗读笔记、文本 PDF、本地 HTML 与网页，支持高亮、大纲导航与音频导出 · 最后更新 2026-12 |
 | [PaperMark](https://github.com/laginae/papermark) | `laginae` | 把图片合成 PDF、加可搜索的 OCR 文字并编辑书签，默认本地处理 · 最后更新 2026-11 |
@@ -179,12 +182,13 @@
 | [Claude Studio](https://github.com/perezamadorluisenrique-gif/claude-studio) | `perezamadorluisenrique-gif` | Notion 风格的 AI 写作、对话与库操作，由本地 Claude Code CLI 驱动 · 最后更新 2026-10 |
 | [Trans-Hub Localizer](https://github.com/SakenW/trans-hub-obsidian-localizer) | `SakenW` | 给社区插件界面套本地化翻译：优先自带译文、复用社区译词，不用 AI · 最后更新 2026-11 |
 | [Tars](https://github.com/TarsLab/obsidian-tars) | `TarsLab` | 基于笔记标签和上下文，提供智能文本生成建议。 · 最后更新 2026-08 |
+| [Agent Terminal](https://github.com/VaalRL/obsidian-agent-terminal) | `VaalRL` | 在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权 · 最后更新 2026-11 |
 | [Vault Coach](https://github.com/Wanjin5508/vault-coach) | `Wanjin5508` | AI 学习助手：带引用的问答、语义检索、按笔记出练习题、学习地图与掌握度 · 最后更新 2026-11 |
 | [Claudian Plus](https://github.com/wuyifan-code/Claudian-plus) | `wuyifan-code` | 以 Codex 为主的多智能体工作台，把编码代理接进库里的笔记与会话 · 最后更新 2026-11 |
 | [AI Vault Assistant](https://github.com/XinwangTao/obsidian-ai-vault-assistant) | `XinwangTao` | 本地 AI 助手：整理库内笔记、构建关联、列出插件与命令，可接 MCP 供外部 Agent 调用 · 最后更新 2026-09 |
 | [Vault Agent](https://github.com/yanqingwang/opensource-AI-vault-agent) | `yanqingwang` | 国内可直连的 AI 库代理，支持 DeepSeek、GLM、Kimi、Qwen，能自主搜索与编辑笔记 · 最后更新 2026-11 |
-| [bz Reader](https://github.com/yeshimei/bz-reader) | `yeshimei` | 把 Obsidian 变成全能本地阅读器，支持 PDF 与漫画、AI 全书问答、离线有声书及阅读统计。 · 最后更新 2026-11 |
-| [bz Review](https://github.com/yeshimei/bz-review) | `yeshimei` | 由 AI 自动制卡与整理卡片，并结合 FSRS-7 间隔重复算法安排复习，让你专注阅读与记忆。 · 最后更新 2026-11 |
+| [bz Reader](https://github.com/yeshimei/bz-reader) | `yeshimei` | 把 Obsidian 变成全能本地阅读器，支持 PDF 与漫画、AI 全书问答、离线有声书及阅读统计。 · 最后更新 2026-12 |
+| [bz Review](https://github.com/yeshimei/bz-review) | `yeshimei` | 由 AI 自动制卡与整理卡片，并结合 FSRS-7 间隔重复算法安排复习，让你专注阅读与记忆。 · 最后更新 2026-12 |
 | [claudian](https://github.com/YishenTu/claudian) | `YishenTu` | 把 Claude Code／Codex 嵌进 Obsidian，当 AI 协作者做代码与写作辅助 · 最后更新 2026-12 |
 | [Canvas Smart Paste](https://github.com/zhao414/canvas-smart-paste) | `zhao414` | Obsidian 插件：智能粘贴剪贴板内容到 Canvas。 · 最后更新 2026-11 |
 
@@ -285,6 +289,7 @@
 | --- | --- | --- |
 | [HTML Widget Embed](https://github.com/MrDongShan/obsidian-html-widget) | `MrDongShan` | 把库里的 .html 文件渲染成笔记中的可交互组件。 · 最后更新 2026-11 |
 | [Chinese UI Translator](https://github.com/Tangerine-Cat888/chinese-ui-translator) | `Tangerine-Cat888` | 按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。 · 最后更新 2026-11 |
+| [Family Tree Canvas](https://github.com/zyk-13/family-tree-canvas) | `zyk-13` | 在画布上手绘家谱：一行一代，不必为每个人建笔记 · 最后更新 2026-10 |
 
 > 新收录的插件候选池已移出首页，见 [OBSERVE.md](OBSERVE.md)。
 

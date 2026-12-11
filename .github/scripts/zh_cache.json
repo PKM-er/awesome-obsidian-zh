@@ -527,6 +527,14 @@
     "zh_cjk": 3926,
     "desktop_only": true
   },
+  "daiyonglin/Obsidian-PDF-translator": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 962,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-11T15:12:25.921225+00:00"
+  },
   "dan9574/office-flow": {
     "zh": "docs",
     "zh_evidence": "README.zh-CN.md",
@@ -1535,6 +1543,14 @@
     "zh_cjk": 137,
     "desktop_only": false
   },
+  "Kulei007/obsidian-mermaid-scribe": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "zh_cjk": 1313,
+    "stars": 0,
+    "desktop_only": true,
+    "checked_at": "2026-12-11T15:12:26.052664+00:00"
+  },
   "lacemou/RefactorLens": {
     "zh": "docs",
     "zh_evidence": "README 中文",
@@ -2094,6 +2110,14 @@
     "checked_at": "2026-12-07T02:43:08.510685+00:00",
     "zh_cjk": 1882,
     "desktop_only": true
+  },
+  "omd-local/obsidian-omd-home": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "zh_cjk": 8975,
+    "stars": 1,
+    "desktop_only": true,
+    "checked_at": "2026-12-11T15:12:26.119348+00:00"
   },
   "onecat-77/moye-notes-free": {
     "zh": "docs",
@@ -2983,6 +3007,14 @@
     "zh_cjk": 1051,
     "desktop_only": false
   },
+  "vryTfmcat/brain-scratchpad": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 254,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-11T15:12:25.971420+00:00"
+  },
   "vryTfmcat/four-layer-todo": {
     "zh": "docs",
     "zh_evidence": "README.zh.md",
@@ -3518,6 +3550,14 @@
     "checked_at": "2026-12-07T02:43:07.095455+00:00",
     "zh_cjk": 0,
     "desktop_only": false
+  },
+  "zuojinxin/obsidian-folder-hush": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 247,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-11T15:12:26.152012+00:00"
   },
   "zwpaper/obsidian-progressbar": {
     "zh": "listed",

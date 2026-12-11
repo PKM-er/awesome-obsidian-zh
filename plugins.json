@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T11:28:32+00:00",
+  "generated_at": "2026-12-11T15:12:26+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 444,
+    "plugins": 449,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 323,
+    "zh_docs": 328,
     "zh_listed": 9,
     "zh_unknown": 0,
-    "in_registry": 428,
-    "mobile_ready": 297,
-    "desktop_only": 144
+    "in_registry": 431,
+    "mobile_ready": 300,
+    "desktop_only": 146
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -41,14 +41,14 @@
     "sync": 58,
     "publish": 47,
     "writing": 32,
-    "knowledge": 72,
+    "knowledge": 74,
     "tasks": 61,
     "reading": 62,
     "media": 63,
     "ai": 70,
-    "ui": 136,
+    "ui": 137,
     "editing": 102,
-    "canvas": 40,
+    "canvas": 41,
     "search": 46,
     "chinese": 11,
     "learning": 19,
@@ -702,6 +702,26 @@
       "in_registry": true,
       "plugin_id": "nav-dock",
       "desktop_only": true
+    },
+    {
+      "name": "Vault Dock",
+      "repo": "Ivansushkin/obsidian-vault-dock",
+      "author": "Ivansushkin",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "在侧边栏为每个已登记仓库生成磁贴，点击即可一键切换仓库并把对应窗口调到前台。",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "curated: src/i18n.ts 支持简繁中文",
+      "in_registry": true,
+      "plugin_id": "vault-dock",
+      "desktop_only": false
     },
     {
       "name": "gogoga icons",
@@ -1371,6 +1391,26 @@
       "desktop_only": false
     },
     {
+      "name": "Linker",
+      "repo": "bratietokone/Linker4Obsidian",
+      "author": "bratietokone",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "自动嵌入附件和 YouTube 视频，同时让笔记保持普通 Wiki 链接",
+      "capabilities": [
+        "media"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/locales/zh-CN.ts",
+      "in_registry": true,
+      "plugin_id": "linker",
+      "desktop_only": true
+    },
+    {
       "name": "Hierarchy Navigator",
       "repo": "butfool/obsidian-hierarchy-navigator",
       "author": "butfool",
@@ -1576,8 +1616,8 @@
       "stars": 3,
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-tw.json",
-      "in_registry": true,
-      "plugin_id": "tab-groups",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": true
     },
     {
@@ -2079,6 +2119,27 @@
       "desktop_only": false
     },
     {
+      "name": "AutoGallery",
+      "repo": "JH0531/obsidian-autogallery",
+      "author": "JH0531",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "自动排布笔记中的图片，连续图片合成等高行，单图按比例定宽并可让文字环绕，排版参数写在图片标题里",
+      "capabilities": [
+        "media",
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "src/locales/zh.js",
+      "in_registry": true,
+      "plugin_id": "autogallery",
+      "desktop_only": false
+    },
+    {
       "name": "Qiaomu Audio",
       "repo": "joeseesun/qiaomu-audio",
       "author": "joeseesun",
@@ -2205,8 +2266,8 @@
       "stars": 9,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "penbook",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -2636,6 +2697,26 @@
       "desktop_only": false
     },
     {
+      "name": "Agent Terminal",
+      "repo": "VaalRL/obsidian-agent-terminal",
+      "author": "VaalRL",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权",
+      "capabilities": [
+        "ai"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "curated: docs/zh-TW/ 繁體中文文档（界面纯英文）",
+      "in_registry": true,
+      "plugin_id": "agent-terminal",
+      "desktop_only": true
+    },
+    {
       "name": "Vault Coach",
       "repo": "Wanjin5508/vault-coach",
       "author": "Wanjin5508",
@@ -2731,7 +2812,7 @@
         "ai",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 45,
@@ -2754,7 +2835,7 @@
         "ai",
         "learning"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 9,
@@ -4255,6 +4336,26 @@
       "desktop_only": false
     },
     {
+      "name": "Family Tree Canvas",
+      "repo": "zyk-13/family-tree-canvas",
+      "author": "zyk-13",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "在画布上手绘家谱：一行一代，不必为每个人建笔记",
+      "capabilities": [
+        "canvas"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "family-tree-canvas",
+      "desktop_only": false
+    },
+    {
       "name": "RecordNote",
       "repo": "0xcjl/RecordNote",
       "author": "0xcjl",
@@ -4746,26 +4847,6 @@
       "desktop_only": false
     },
     {
-      "name": "Linker",
-      "repo": "bratietokone/Linker4Obsidian",
-      "author": "bratietokone",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "自动嵌入附件和 YouTube 视频，同时让笔记保持普通 Wiki 链接",
-      "capabilities": [
-        "media"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/locales/zh-CN.ts",
-      "in_registry": true,
-      "plugin_id": "linker",
-      "desktop_only": true
-    },
-    {
       "name": "Tag Relation",
       "repo": "BugStack27/obsidian-tag-relation",
       "author": "BugStack27",
@@ -4861,7 +4942,7 @@
         "ui",
         "canvas"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 5,
@@ -4903,7 +4984,7 @@
         "ui",
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -5143,6 +5224,24 @@
       "in_registry": true,
       "plugin_id": "wechat-reader",
       "desktop_only": true
+    },
+    {
+      "name": "PDF Inline Translator",
+      "repo": "daiyonglin/Obsidian-PDF-translator",
+      "author": "daiyonglin",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "2. Click 追加选区 — the card shows “选择中…”.",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "pdf-translator",
+      "desktop_only": false
     },
     {
       "name": "Office Flow",
@@ -5589,8 +5688,8 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "feishu-document-layout",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -6183,26 +6282,6 @@
       "desktop_only": true
     },
     {
-      "name": "Vault Dock",
-      "repo": "Ivansushkin/obsidian-vault-dock",
-      "author": "Ivansushkin",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在侧边栏为每个已登记仓库生成磁贴，点击即可一键切换仓库并把对应窗口调到前台。",
-      "capabilities": [
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "curated: src/i18n.ts 支持简繁中文",
-      "in_registry": true,
-      "plugin_id": "vault-dock",
-      "desktop_only": false
-    },
-    {
       "name": "WeChat Layout",
       "repo": "Jackiechan24/WeChat_gzh_studio",
       "author": "Jackiechan24",
@@ -6286,27 +6365,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "voice-diary-recorder",
-      "desktop_only": false
-    },
-    {
-      "name": "AutoGallery",
-      "repo": "JH0531/obsidian-autogallery",
-      "author": "JH0531",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "自动排布笔记中的图片，连续图片合成等高行，单图按比例定宽并可让文字环绕，排版参数写在图片标题里",
-      "capabilities": [
-        "media",
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "src/locales/zh.js",
-      "in_registry": true,
-      "plugin_id": "autogallery",
       "desktop_only": false
     },
     {
@@ -6836,6 +6894,26 @@
       "in_registry": true,
       "plugin_id": "mindmap-canvas",
       "desktop_only": false
+    },
+    {
+      "name": "Mermaid Scribe",
+      "repo": "Kulei007/obsidian-mermaid-scribe",
+      "author": "Kulei007",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "title: · 标题 · 配置项). Press Tab on a line inside the block to",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "mermaid-scribe",
+      "desktop_only": true
     },
     {
       "name": "Refactor Lens",
@@ -7638,6 +7716,24 @@
       "in_registry": true,
       "plugin_id": "notes-activity-calendar",
       "desktop_only": false
+    },
+    {
+      "name": "OMD Home",
+      "repo": "omd-local/obsidian-omd-home",
+      "author": "omd-local",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "or 简体中文指南. Pair the plugin with the separately",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "omd-home",
+      "desktop_only": true
     },
     {
       "name": "Moye Notes",
@@ -8822,26 +8918,6 @@
       "desktop_only": true
     },
     {
-      "name": "Agent Terminal",
-      "repo": "VaalRL/obsidian-agent-terminal",
-      "author": "VaalRL",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权",
-      "capabilities": [
-        "ai"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "curated: docs/zh-TW/ 繁體中文文档（界面纯英文）",
-      "in_registry": true,
-      "plugin_id": "agent-terminal",
-      "desktop_only": true
-    },
-    {
       "name": "Quarto Adapter",
       "repo": "Vara326/quarto_adapter",
       "author": "Vara326",
@@ -9010,6 +9086,27 @@
       "in_registry": true,
       "plugin_id": "beyond-code-tab",
       "desktop_only": true
+    },
+    {
+      "name": "Brain Scratchpad",
+      "repo": "vryTfmcat/brain-scratchpad",
+      "author": "vryTfmcat",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在自由画布上放置便签、连线和涂鸦，或把卡片分到分类板的不同区域。",
+      "capabilities": [
+        "knowledge",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "brain-scratchpad",
+      "desktop_only": false
     },
     {
       "name": "Four Layer Todo",
@@ -9453,7 +9550,7 @@
       "capabilities": [
         "ai"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -9474,7 +9571,7 @@
         "knowledge",
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -9819,8 +9916,8 @@
       "stars": 19,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "read-lens",
       "desktop_only": false
     },
     {
@@ -9886,23 +9983,23 @@
       "desktop_only": true
     },
     {
-      "name": "Family Tree Canvas",
-      "repo": "zyk-13/family-tree-canvas",
-      "author": "zyk-13",
+      "name": "Folder Hush",
+      "repo": "zuojinxin/obsidian-folder-hush",
+      "author": "zuojinxin",
       "category": "新插件观察区",
       "tier": "observe",
-      "description": "在画布上手绘家谱：一行一代，不必为每个人建笔记",
+      "description": "中文名：目录轻隐",
       "capabilities": [
-        "canvas"
+        "knowledge"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
       "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
+      "zh_evidence": "README 中文",
       "in_registry": true,
-      "plugin_id": "family-tree-canvas",
+      "plugin_id": "folder-hush",
       "desktop_only": false
     },
     {
