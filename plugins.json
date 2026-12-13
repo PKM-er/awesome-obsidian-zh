@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:12:26+00:00",
+  "generated_at": "2026-12-13T13:34:01+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 449,
+    "plugins": 451,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 328,
+    "zh_docs": 330,
     "zh_listed": 9,
     "zh_unknown": 0,
-    "in_registry": 431,
-    "mobile_ready": 300,
-    "desktop_only": 146
+    "in_registry": 432,
+    "mobile_ready": 301,
+    "desktop_only": 147
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -45,14 +45,14 @@
     "tasks": 61,
     "reading": 62,
     "media": 63,
-    "ai": 70,
+    "ai": 71,
     "ui": 137,
-    "editing": 102,
+    "editing": 103,
     "canvas": 41,
     "search": 46,
     "chinese": 11,
     "learning": 19,
-    "data": 62,
+    "data": 63,
     "translation": 9,
     "security": 9,
     "dev": 16,
@@ -612,7 +612,7 @@
         "ui",
         "automation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 800,
@@ -794,7 +794,7 @@
         "ui",
         "data"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -896,7 +896,7 @@
       "capabilities": [
         "knowledge"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -1001,7 +1001,7 @@
         "ui",
         "automation"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -1077,6 +1077,26 @@
       "desktop_only": false
     },
     {
+      "name": "Zh Search",
+      "repo": "louis-1448-2/obsidian-zh-search",
+      "author": "louis-1448-2",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "面向中文的全文搜索：分词、BM25 相关度排序与摘要预览",
+      "capabilities": [
+        "search"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "zh-search",
+      "desktop_only": false
+    },
+    {
       "name": "Keyword Decorator",
       "repo": "Moyf/keyword-decorator",
       "author": "Moyf",
@@ -1148,7 +1168,7 @@
       "capabilities": [
         "reading"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -1232,7 +1252,7 @@
         "reading",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -1338,7 +1358,7 @@
       "capabilities": [
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 569,
@@ -1610,7 +1630,7 @@
       "capabilities": [
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 3,
@@ -1692,7 +1712,7 @@
         "ai",
         "search"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 164,
@@ -1746,6 +1766,26 @@
       "desktop_only": false
     },
     {
+      "name": "Code Block Toolkit",
+      "repo": "silence-lei/code-block-toolkit",
+      "author": "silence-lei",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "给围栏代码块加上语言自动补全、复制按钮、行号、折叠与智能选区，编辑体验接近 Typora。",
+      "capabilities": [
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "curated: src/strings.ts 支持简体中文",
+      "in_registry": true,
+      "plugin_id": "code-block-toolkit",
+      "desktop_only": false
+    },
+    {
       "name": "iJipu",
       "repo": "snailhome/obsidian-ijipu",
       "author": "snailhome",
@@ -1755,7 +1795,7 @@
       "capabilities": [
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 4,
@@ -1880,7 +1920,7 @@
         "ui",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 6,
@@ -2033,6 +2073,27 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "a-home",
+      "desktop_only": false
+    },
+    {
+      "name": "Trade Journal",
+      "repo": "wangxiaoqian2042/trade-journal",
+      "author": "wangxiaoqian2042",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "本地优先的交易日志：CSV 导入、盈亏看板、日历热力图与资金曲线",
+      "capabilities": [
+        "tasks",
+        "data"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh.md",
+      "in_registry": true,
+      "plugin_id": "trade-journal",
       "desktop_only": false
     },
     {
@@ -2260,7 +2321,7 @@
         "publish",
         "canvas"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 9,
@@ -2467,7 +2528,7 @@
         "reading",
         "ai"
       ],
-      "updated": "2026-08",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -2489,7 +2550,7 @@
         "ai",
         "canvas"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1407,
@@ -2534,7 +2595,7 @@
         "chinese",
         "translation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 42,
@@ -2644,7 +2705,7 @@
         "writing",
         "ai"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -2748,14 +2809,14 @@
       "capabilities": [
         "ai"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 22,
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-CN.json",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "claudian-plus",
       "desktop_only": true
     },
     {
@@ -3391,7 +3452,7 @@
         "ui",
         "editing"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -3411,7 +3472,7 @@
       "capabilities": [
         "sync"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 13162,
@@ -3518,7 +3579,7 @@
         "search",
         "security"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -3538,7 +3599,7 @@
       "capabilities": [
         "automation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 150,
@@ -3927,6 +3988,27 @@
       "desktop_only": false
     },
     {
+      "name": "Excali Canvas Optimizer",
+      "repo": "changxi4848/excalidraw-canvas-optimizer",
+      "author": "changxi4848",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "Excalidraw 配套优化：导航小地图 + 顺滑缩放拖动，几千笔画也不卡。",
+      "capabilities": [
+        "ui",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 5,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "excalidraw-canvas-optimizer",
+      "desktop_only": true
+    },
+    {
       "name": "Foxycape PDF",
       "repo": "foxycape/obsidian-pdf",
       "author": "foxycape",
@@ -4242,7 +4324,7 @@
         "data",
         "fun"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 31,
@@ -4561,7 +4643,7 @@
       "capabilities": [
         "data"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -4710,7 +4792,7 @@
         "media",
         "security"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -4927,30 +5009,9 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "reference-buoys",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
-    },
-    {
-      "name": "Excali Canvas Optimizer",
-      "repo": "changxi4848/excalidraw-canvas-optimizer",
-      "author": "changxi4848",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "Excalidraw 配套优化：导航小地图 + 顺滑缩放拖动，几千笔画也不卡。",
-      "capabilities": [
-        "ui",
-        "canvas"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 5,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "excalidraw-canvas-optimizer",
-      "desktop_only": true
     },
     {
       "name": "Bear Cursor",
@@ -5127,7 +5188,7 @@
         "media",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -5439,7 +5500,7 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -5462,7 +5523,7 @@
         "ui",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -5768,7 +5829,7 @@
         "knowledge",
         "learning"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -6063,7 +6124,7 @@
         "publish",
         "media"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -6209,7 +6270,7 @@
         "learning",
         "translation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -7125,26 +7186,6 @@
       "desktop_only": false
     },
     {
-      "name": "Zh Search",
-      "repo": "louis-1448-2/obsidian-zh-search",
-      "author": "louis-1448-2",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "面向中文的全文搜索：分词、BM25 相关度排序与摘要预览",
-      "capabilities": [
-        "search"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "zh-search",
-      "desktop_only": false
-    },
-    {
       "name": "Pineapple English Listening",
       "repo": "louiseleeAI/pineapple-english",
       "author": "louiseleeAI",
@@ -7495,7 +7536,7 @@
         "ui",
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -7568,6 +7609,24 @@
       "in_registry": true,
       "plugin_id": "natlee-word-mode",
       "desktop_only": false
+    },
+    {
+      "name": "PromptHub",
+      "repo": "neo466-eacc/obsidian-prompthub",
+      "author": "neo466-eacc",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "如果您觉得这个插件对您的学习有所帮助，欢迎请作者喝杯咖啡！",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "prompthub",
+      "desktop_only": true
     },
     {
       "name": "PrismGlass",
@@ -7980,7 +8039,7 @@
         "ai",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -8209,7 +8268,7 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8293,7 +8352,7 @@
         "ui",
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8406,26 +8465,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "note-agent",
-      "desktop_only": false
-    },
-    {
-      "name": "Code Block Toolkit",
-      "repo": "silence-lei/code-block-toolkit",
-      "author": "silence-lei",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "给围栏代码块加上语言自动补全、复制按钮、行号、折叠与智能选区，编辑体验接近 Typora。",
-      "capabilities": [
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "curated: src/strings.ts 支持简体中文",
-      "in_registry": true,
-      "plugin_id": "code-block-toolkit",
       "desktop_only": false
     },
     {
@@ -8564,7 +8603,7 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -8796,7 +8835,7 @@
         "media",
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8934,8 +8973,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "quarto-adapter",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -9132,27 +9171,6 @@
       "desktop_only": true
     },
     {
-      "name": "Trade Journal",
-      "repo": "wangxiaoqian2042/trade-journal",
-      "author": "wangxiaoqian2042",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "本地优先的交易日志：CSV 导入、盈亏看板、日历热力图与资金曲线",
-      "capabilities": [
-        "tasks",
-        "data"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh.md",
-      "in_registry": true,
-      "plugin_id": "trade-journal",
-      "desktop_only": false
-    },
-    {
       "name": "File Master",
       "repo": "weichen-ink/file-master",
       "author": "weichen-ink",
@@ -9312,7 +9330,7 @@
         "sync",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -9320,6 +9338,28 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "knowledge-graph-smoke",
+      "desktop_only": false
+    },
+    {
+      "name": "GPT Lecture Paste",
+      "repo": "Xielby/gpt-lecture-paste",
+      "author": "Xielby",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "把 GPT 回答粘贴成可编辑的 Obsidian 笔记，保留标题、LaTeX 公式、表格、代码和 Mermaid 图。",
+      "capabilities": [
+        "ai",
+        "editing",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "gpt-lecture-paste",
       "desktop_only": false
     },
     {

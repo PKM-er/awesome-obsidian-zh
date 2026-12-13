@@ -1983,6 +1983,14 @@
     "zh_cjk": 6577,
     "desktop_only": false
   },
+  "neo466-eacc/obsidian-prompthub": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "zh_cjk": 1546,
+    "stars": 1,
+    "desktop_only": true,
+    "checked_at": "2026-12-13T13:34:01.361489+00:00"
+  },
   "neoalex11/prism-glass": {
     "zh": "docs",
     "zh_evidence": "README.zh-CN.md",
@@ -3182,6 +3190,14 @@
     "checked_at": "2026-12-07T02:44:08.647165+00:00",
     "zh_cjk": 1152,
     "desktop_only": false
+  },
+  "Xielby/gpt-lecture-paste": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 360,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-13T13:34:01.402077+00:00"
   },
   "XijlI/endnote-cite": {
     "zh": "docs",
