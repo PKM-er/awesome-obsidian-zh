@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T13:34:01+00:00",
+  "generated_at": "2026-12-13T15:29:34+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 451,
+    "plugins": 452,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 330,
+    "zh_docs": 331,
     "zh_listed": 9,
     "zh_unknown": 0,
-    "in_registry": 432,
-    "mobile_ready": 301,
+    "in_registry": 433,
+    "mobile_ready": 302,
     "desktop_only": 147
   },
   "capability_labels": {
@@ -40,14 +40,14 @@
   "capability_counts": {
     "sync": 58,
     "publish": 47,
-    "writing": 32,
+    "writing": 33,
     "knowledge": 74,
     "tasks": 61,
     "reading": 62,
     "media": 63,
     "ai": 71,
     "ui": 137,
-    "editing": 103,
+    "editing": 104,
     "canvas": 41,
     "search": 46,
     "chinese": 11,
@@ -1197,6 +1197,27 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "desklamp",
+      "desktop_only": false
+    },
+    {
+      "name": "Faircopy",
+      "repo": "ouatis/obsidian-qinggao",
+      "author": "ouatis",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "面向中英文混排的克制型 Markdown 排版与写作输入",
+      "capabilities": [
+        "writing",
+        "editing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "qinggao",
       "desktop_only": false
     },
     {

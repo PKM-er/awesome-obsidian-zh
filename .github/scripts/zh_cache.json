@@ -2191,6 +2191,14 @@
     "zh_cjk": 1025,
     "desktop_only": false
   },
+  "ouatis/obsidian-qinggao": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "zh_cjk": 684,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-13T15:29:30.252946+00:00"
+  },
   "ouatis/obsidian-skill-switchboard": {
     "zh": "ui",
     "zh_evidence": "src/locales/zh-CN.ts",

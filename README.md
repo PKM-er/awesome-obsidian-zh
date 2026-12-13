@@ -91,6 +91,7 @@
 | [Visual Math](https://github.com/oranipost/visual-math-editor) | `oranipost` | 不写 LaTeX 也能记数学、化学、物理笔记，可画函数图与三维曲面 · 最后更新 2026-11 |
 | [Collate](https://github.com/ouatis/obsidian-bigao) | `ouatis` | 并排对照两篇笔记，按词高亮差异 · 最后更新 2026-12 |
 | [Desk Lamp](https://github.com/ouatis/obsidian-desklamp) | `ouatis` | 房间大灯关掉，只留一盏——高亮当前行、句、段落或小节，其余内容柔和变暗的写作聚焦插件。 · 最后更新 2026-12 |
+| [Faircopy](https://github.com/ouatis/obsidian-qinggao) | `ouatis` | 面向中英文混排的克制型 Markdown 排版与写作输入 · 最后更新 2026-12 |
 | [HandNote](https://github.com/Pilgrimagecoding/obsidian-handnote-public) | `Pilgrimagecoding` | 在笔记页上手写绘图，可转文字与公式，也能批注 PDF 与 Office 文档 · 最后更新 2026-12 |
 | [Editing Toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) | `PKM-er` | 添加一个类似 Word 的浮动编辑工具栏，提供可视化操作。 · 最后更新 2026-12 |
 | [Best Mermaid](https://github.com/play2003/best-mermaid) | `play2003` | 接管阅读视图的 Mermaid 渲染：跟随主题、风格包、缩放平移与导出 PNG · 最后更新 2026-12 |
