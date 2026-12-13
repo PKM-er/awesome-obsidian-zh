@@ -36,7 +36,7 @@ from urllib3.util.retry import Retry
 from capabilities import (
     CAPABILITY_KEYWORDS,
     CAPABILITY_LABELS,
-    _capability_hit,
+    _capability_hit,  # noqa: F401
     derive_capabilities,
 )
 from exporter import (
@@ -56,24 +56,24 @@ from exporter import (
     validate_plugins_json,
 )
 from readme_io import (
-    BRAT_MARK_RE,
-    DESC_MAX_CHARS,
-    DESC_REMNANT_RE,
+    BRAT_MARK_RE,  # noqa: F401
+    DESC_MAX_CHARS,  # noqa: F401
+    DESC_REMNANT_RE,  # noqa: F401
     FRESHNESS_DATE_RE,
-    FRESHNESS_MARKER_RE,
+    FRESHNESS_MARKER_RE,  # noqa: F401
     OBSERVE_DETAILS_CLOSE,
-    OBSERVE_DETAILS_OPEN,
+    OBSERVE_DETAILS_OPEN,  # noqa: F401
     OBSERVE_DOC_HEADING,
     OBSERVE_EMPTY_NOTE,
     OBSERVE_NOTE,
-    OBSERVE_README_LINK,
+    OBSERVE_README_LINK,  # noqa: F401
     OBSERVE_SECTION,
     OBSERVE_SECTION_NAME,
-    OBSERVE_SUMMARY_LABEL,
+    OBSERVE_SUMMARY_LABEL,  # noqa: F401
     OBSERVE_TABLE_SKELETON,
     OTHER_TOOLS_SECTION,
     PLUGIN_ROW_CELL_RE,
-    PLUGIN_ROW_RE,
+    PLUGIN_ROW_RE,  # noqa: F401
     PLUGIN_SECTION_END,
     PLUGIN_SECTION_START,
     _format_update_ym,
@@ -83,19 +83,19 @@ from readme_io import (
     dedupe_plugin_rows,
     description_problem,
     ensure_observe_link,
-    find_unmanaged_observe_rows,
-    find_unmanaged_rows,
-    generate_toc,
+    find_unmanaged_observe_rows,  # noqa: F401
+    find_unmanaged_rows,  # noqa: F401
+    generate_toc,  # noqa: F401
     is_broken_desc,
     is_table_separator,
-    make_anchor,
-    markdown_cells,
+    make_anchor,  # noqa: F401
+    markdown_cells,  # noqa: F401
     normalize_observe_doc,
     observe_details_header,
-    observe_doc_skeleton,
+    observe_doc_skeleton,  # noqa: F401
     observe_document_rows,
     observe_section_bounds,
-    observe_summary,
+    observe_summary,  # noqa: F401
     parse_current_plugins,
     parse_observe_rows,
     parse_plugin_rows,
@@ -105,38 +105,38 @@ from readme_io import (
     sort_plugin_tables_by_author,
     split_row,
     strip_freshness_decorations,
-    strip_freshness_marker,
-    table_author_sort_key,
+    strip_freshness_marker,  # noqa: F401
+    table_author_sort_key,  # noqa: F401
     validate_observe,
     validate_readme,
 )
 from scoring import (
-    CH_TOPICS,
-    CLASSIFY_PRIORITY,
-    CN_CITIES,
-    CN_MARK_RE,
-    CN_SIGNAL_WEIGHTS,
-    CODE_FENCE_RE,
-    INLINE_CODE_RE,
-    KANA_RE,
+    CH_TOPICS,  # noqa: F401
+    CLASSIFY_PRIORITY,  # noqa: F401
+    CN_CITIES,  # noqa: F401
+    CN_MARK_RE,  # noqa: F401
+    CN_SIGNAL_WEIGHTS,  # noqa: F401
+    CODE_FENCE_RE,  # noqa: F401
+    INLINE_CODE_RE,  # noqa: F401
+    KANA_RE,  # noqa: F401
     README_CJK_BODY_MIN,
-    REVIEWED_TAIL_RE,
-    SECTION_KEYWORDS,
+    REVIEWED_TAIL_RE,  # noqa: F401
+    SECTION_KEYWORDS,  # noqa: F401
     clean_desc,
     classify_section,
     collect_signals,
     compute_scores,
     decide_missing_repo_action,
     decide_stale,
-    extract_chinese_summary,
+    extract_chinese_summary,  # noqa: F401
     follow_repo_rename,
     has_cn,
     observe_last_activity_days,
     observe_repo_listed,
-    outside_code,
+    outside_code,  # noqa: F401
     parse_github_time,
     readme_zh_evidence,
-    zhconv,
+    zhconv,  # noqa: F401
 )
 
 COMMUNITY_URL = "https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-plugins.json"
