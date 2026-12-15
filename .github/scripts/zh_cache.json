@@ -919,6 +919,14 @@
     "zh_cjk": 1822,
     "desktop_only": false
   },
+  "guilier/relation-weaver": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 5391,
+    "stars": 6,
+    "desktop_only": false,
+    "checked_at": "2026-12-15T19:41:16.132813+00:00"
+  },
   "guopanqi/obsidian-canvas-authoring": {
     "zh": "docs",
     "zh_evidence": "README 中文",
@@ -1791,13 +1799,13 @@
     "zh_cjk": 8,
     "desktop_only": false
   },
-  "MatsuriMW/card-walk": {
+  "MatsuriMW/cognitive-map": {
     "zh": "docs",
     "zh_evidence": "README.zh-CN.md",
+    "zh_cjk": 5536,
     "stars": 0,
-    "checked_at": "2026-12-07T02:43:46.904281+00:00",
-    "zh_cjk": 1732,
-    "desktop_only": false
+    "desktop_only": false,
+    "checked_at": "2026-12-15T19:41:16.115116+00:00"
   },
   "MatsuriMW/emacs-logseq-inspired-outline": {
     "zh": "docs",

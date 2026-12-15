@@ -80,6 +80,7 @@
 | 插件 | 作者 | 核心功能 |
 | --- | --- | --- |
 | [cm-chs-patch](https://github.com/aidenlx/cm-chs-patch) | `aidenlx` | 优化中文分词，使得双击可以精确选中中文词语。 · 最后更新 2026-12 |
+| [Editor-like Reading View](https://github.com/H9-G/editor-like-reading-view) | `H9-G` | 阅读视图按编辑器的样子渲染，保留空行、缩进、行内空格以及引用与标注块内的空行缩进，不改动原笔记 · 最后更新 2026-12 |
 | [gogoga Table](https://github.com/JackWeiGogoga/gogoga-table) | `JackWeiGogoga` | 把笔记里的表格变成可点击编辑的表格视图，支持单元格配色、合并与公式列，文件内容仍是纯文本表格 · 最后更新 2026-12 |
 | [HomePulse](https://github.com/jukkau/HomePulse) | `jukkau` | 组件化的个人主页仪表盘：网格布局、拖拽编辑与工作流小组件 · 最后更新 2026-12 |
 | [Zone Scroll Zoom](https://github.com/kqint/obsidian-zone-scroll-zoom) | `kqint` | 用快捷键缩放界面或字号，缩放位置跟随鼠标 · 最后更新 2026-10 |
@@ -143,7 +144,7 @@
 | [Thino (Formerly Memos)](https://github.com/Quorafind/Obsidian-Thino) | `Quorafind` | 强大的日记与信息捕捉工具，支持回顾和碎片化记录。 · 最后更新 2026-11 |
 | [Planfold](https://github.com/remi-huang/planfold) | `remi-huang` | 在一个首页里规划日、周、月、年，纯 Markdown 计划器 · 最后更新 2026-11 |
 | [Task Genius](https://github.com/taskgenius/taskgenius-plugin) | `taskgenius` | 提供全面的任务管理功能。 · 最后更新 2026-11 |
-| [A-Home](https://github.com/VinVinVin444/A-Home-Releases) | `VinVinVin444` | All-in-one 个人工作台，在一个主页中集中管理看板、计划、任务、笔记、倒数日、进度与生活记录。 · 最后更新 2026-11 |
+| [A-Home](https://github.com/VinVinVin444/A-Home-Releases) | `VinVinVin444` | All-in-one 个人工作台，在一个主页中集中管理看板、计划、任务、笔记、倒数日、进度与生活记录。 · 最后更新 2026-12 |
 | [Trade Journal](https://github.com/wangxiaoqian2042/trade-journal) | `wangxiaoqian2042` | 本地优先的交易日志：CSV 导入、盈亏看板、日历热力图与资金曲线 · 最后更新 2026-10 |
 | [Journal Partner](https://github.com/zhaohongxuan/journal-partner) | `zhaohongxuan` | 自动高亮日记区的时间戳，用快速记录面板写入想法、图片、语音与待办 · 最后更新 2026-12 |
 | [Progressbar](https://github.com/zwpaper/obsidian-progressbar) | `zwpaper` | 使用代码块在笔记中轻松生成和展示各种样式的进度条。 [长期未更新] · 最后更新 2025-10 |
@@ -176,6 +177,7 @@
 | [Harness Like](https://github.com/frank6com/obsidian-harness-like) | `frank6com` | DeepSeek Harness 理念的桌面端实现：内置 Cordis 插件体系与 AI agent，可带审批读写笔记，并支持在对话内创建 Cordis 插件。 · 最后更新 2026-09 |
 | [Pimate](https://github.com/gorazenxu/pimate) | `gorazenxu` | 在库内嵌入 Pi Coding Agent 与 Antigravity CLI，不离编辑器即可对话、改文件和执行命令。 · 最后更新 2026-12 |
 | [Agent Review](https://github.com/jiaoxiu20040903-crypto/Agent_Review) | `jiaoxiu20040903-crypto` | 结构化阅读批注：高亮、便签、关系线，支持人机协作，纯本地 · 最后更新 2026-12 |
+| [DeepSeek Chat](https://github.com/KivenBig/obsidian-deepseek-chat) | `KivenBig` | 自带 API Key 在 Obsidian 里用 DeepSeek 对话，支持联网与深度搜索 · 最后更新 2026-12 |
 | [YOLO](https://github.com/Lapis0x0/obsidian-yolo) | `Lapis0x0` | Agent 式 AI 助手：对话、写作、白板、学习，支持 RAG、MCP、Skills 与工具调用 · 最后更新 2026-12 |
 | [DSH Math Notes Assistant](https://github.com/maple110011/dsh-obsidian-math) | `maple110011` | 数学笔记的 AI 长期记忆助手：跨会话收集、打磨并连接证明与灵感，纯本地 · 最后更新 2026-10 |
 | [Chinese Market](https://github.com/miaoziguan/obsidian-chinese-plugin-market) | `miaoziguan` | 面向中文用户的 Obsidian 社区插件搜索工具：输入关键词即可检索并展示翻译后的插件卡片，支持 AI 语义 / 名称 / 作者搜索。 · 最后更新 2026-12 |
@@ -186,9 +188,10 @@
 | [Claude Studio](https://github.com/perezamadorluisenrique-gif/claude-studio) | `perezamadorluisenrique-gif` | Notion 风格的 AI 写作、对话与库操作，由本地 Claude Code CLI 驱动 · 最后更新 2026-12 |
 | [Trans-Hub Localizer](https://github.com/SakenW/trans-hub-obsidian-localizer) | `SakenW` | 给社区插件界面套本地化翻译：优先自带译文、复用社区译词，不用 AI · 最后更新 2026-11 |
 | [Tars](https://github.com/TarsLab/obsidian-tars) | `TarsLab` | 基于笔记标签和上下文，提供智能文本生成建议。 · 最后更新 2026-08 |
-| [Agent Terminal](https://github.com/VaalRL/obsidian-agent-terminal) | `VaalRL` | 在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权 · 最后更新 2026-11 |
+| [Agent Terminal](https://github.com/VaalRL/obsidian-agent-terminal) | `VaalRL` | 在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权 · 最后更新 2026-12 |
 | [Vault Coach](https://github.com/Wanjin5508/vault-coach) | `Wanjin5508` | AI 学习助手：带引用的问答、语义检索、按笔记出练习题、学习地图与掌握度 · 最后更新 2026-11 |
 | [Claudian Plus](https://github.com/wuyifan-code/Claudian-plus) | `wuyifan-code` | 以 Codex 为主的多智能体工作台，把编码代理接进库里的笔记与会话 · 最后更新 2026-12 |
+| [Claudian Scheduler](https://github.com/XIKONGSAKET/claudian-scheduler) | `XIKONGSAKET` | 定时向 Claudian 的指定对话框发送任务：把请求排到 DeepSeek 低谷时段（北京时间 00:30-08:30）自动发出，节省 API 成本。 · 最后更新 2026-08 |
 | [AI Vault Assistant](https://github.com/XinwangTao/obsidian-ai-vault-assistant) | `XinwangTao` | 本地 AI 助手：整理库内笔记、构建关联、列出插件与命令，可接 MCP 供外部 Agent 调用 · 最后更新 2026-09 |
 | [Vault Agent](https://github.com/yanqingwang/opensource-AI-vault-agent) | `yanqingwang` | 国内可直连的 AI 库代理，支持 DeepSeek、GLM、Kimi、Qwen，能自主搜索与编辑笔记 · 最后更新 2026-11 |
 | [bz Reader](https://github.com/yeshimei/bz-reader) | `yeshimei` | 把 Obsidian 变成全能本地阅读器，支持 PDF 与漫画、AI 全书问答、离线有声书及阅读统计。 · 最后更新 2026-12 |
@@ -208,7 +211,7 @@
 | [Synology QuickSync](https://github.com/fangjing2021/obsidian-synology-sync) | `fangjing2021` | 通过群晖 File Station 与 QuickConnect 把笔记库双向同步到 NAS · 最后更新 2026-11 |
 | [Flomo ZIP Import](https://github.com/iBlinkQ/Flomo2Obsidian) | `iBlinkQ` | 纯本地离线导入 flomo 导出的 ZIP 压缩包，批量转为 Obsidian Markdown 笔记 · 最后更新 2026-11 |
 | [WP Publisher](https://github.com/irisable/wp-publisher-for-obsidian) | `irisable` | 把笔记发布到 WordPress 并做受控双向同步：Gutenberg 区块、媒体去重、预览与多站点发布。 · 最后更新 2026-11 |
-| [Citekey Import Bridge](https://github.com/KeiYuHin/zotero-obsidian-bridge) | `KeiYuHin` | 为 Zotero → Obsidian 的 citekey 文献笔记流程提供的两个配套插件，需配合安装。 · 最后更新 2026-11 |
+| [Citekey Import Bridge](https://github.com/KeiYuHin/zotero-obsidian-bridge) | `KeiYuHin` | 为 Zotero → Obsidian 的 citekey 文献笔记流程提供的两个配套插件，需配合安装。 · 最后更新 2026-12 |
 | [Dedao KB Sync](https://github.com/leschamy4-del/obsidian-dedao-kb-sync) | `leschamy4-del` | 同步得到大脑知识库与订阅内容到 Obsidian，按库/博主自动建文件夹并打标签 · 最后更新 2026-09 |
 | [LUMI Sync](https://github.com/lufei150426/lumi-sync) | `lufei150426` | 跨平台知识入库工具：将微信、飞书、网页的文章、聊天与音视频经 AI 整理后沉淀到笔记库 · 最后更新 2026-08 |
 | [Wucai](https://github.com/makediff/obsidian-wucai) | `makediff` | 同步"五彩"高亮标注服务中的内容。 [BRAT] · 最后更新 2026-12 |
@@ -239,6 +242,7 @@
 | [Download Pulse](https://github.com/elliott-json-park/obsidian-download-pulse) | `elliott-json-park` | 插件作者的下载分析看板：各插件下载量、排名与里程碑，可监控竞品并导出分享卡片 · 最后更新 2026-11 |
 | [File Ignore](https://github.com/Feng6611/Obsidian-File-Ignore) | `Feng6611` | 用点前缀管理文件索引，真正隐藏或排除文件，体验类似 .gitignore · 最后更新 2026-10 |
 | [Chinese Notes](https://github.com/Frank998-dpf/plugin-zh-notes) | `Frank998-dpf` | 给已装插件补充中文别名、用途说明和个人备注，内置 6329 条离线译名 · 最后更新 2026-11 |
+| [Remember Settings Window](https://github.com/GitHub-Xzhi/obsidian-remember-settings-window) | `GitHub-Xzhi` | 记住并恢复【在独立窗口中打开设置】窗口的尺寸和位置。 · 最后更新 2026-08 |
 | [Files Cooker](https://github.com/ivaneye/obsidian-files-cooker) | `ivaneye` | 对库内文件进行批量操作和处理。 · 最后更新 2026-10 |
 | [Bamboo Immortals](https://github.com/miaoziguan/obsidian-bamboo-immortals) | `miaoziguan` | 竹林修仙传：基于 OGAS 理念的中国风目标自动化管理 · 最后更新 2026-12 |
 | [China BRAT](https://github.com/notesynchelper/chinabrat) | `notesynchelper` | 粘贴插件仓库地址即可安装社区插件，面向国内网络环境提供镜像示例地址 · 最后更新 2026-08 |
@@ -292,8 +296,9 @@
 
 | 插件 | 作者 | 核心功能 |
 | --- | --- | --- |
+| [xiaoji](https://github.com/cimuyang/xiaoji) | `cimuyang` | 简洁的小记空间：在原生 Markdown 里记录、查找与回顾想法 · 最后更新 2026-11 |
 | [HTML Widget Embed](https://github.com/MrDongShan/obsidian-html-widget) | `MrDongShan` | 把库里的 .html 文件渲染成笔记中的可交互组件。 · 最后更新 2026-11 |
-| [Chinese UI Translator](https://github.com/Tangerine-Cat888/chinese-ui-translator) | `Tangerine-Cat888` | 按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。 · 最后更新 2026-11 |
+| [Chinese UI Translator](https://github.com/Tangerine-Cat888/chinese-ui-translator) | `Tangerine-Cat888` | 按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。 · 最后更新 2026-12 |
 | [Family Tree Canvas](https://github.com/zyk-13/family-tree-canvas) | `zyk-13` | 在画布上手绘家谱：一行一代，不必为每个人建笔记 · 最后更新 2026-10 |
 
 > 新收录的插件候选池已移出首页，见 [OBSERVE.md](OBSERVE.md)。

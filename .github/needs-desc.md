@@ -8,48 +8,67 @@
 `"<插件名>": "<一句话中文描述>",`，合入后下一轮扫描会自动把它放进
 「新插件观察区」。
 
-最后更新：2026-12-13 13:33 UTC · 积压 40 条
+最后更新：2026-12-15 19:40 UTC · 积压 59 条
 
 | # | 插件 | 仓库 | 作者 | 自动清洗结果 | 上游描述片段 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | AnyBlock | [any-block/obsidian-any-block](https://github.com/any-block/obsidian-any-block) | any-block | not-chinese | Take any fragment as a block and render it into multiple eff |
 | 2 | zettelkasten navigation | [pkm-er/obsidian-zettelkasten-navigation](https://github.com/pkm-er/obsidian-zettelkasten-navigation) | PKM-er | not-chinese | Visualize a Luhmann-style zettelkasten. |
-| 3 | Anki Card Link | [wangruobing-dev/obsidian-anki-card-link](https://github.com/wangruobing-dev/obsidian-anki-card-link) | wangruobing-dev | not-chinese | Open Anki searches from Obsidian using note IDs, card IDs, t |
-| 4 | WriteX | [pakco77/WriteX](https://github.com/pakco77/WriteX) | pakco77 | placeholder | Format Markdown notes for WeChat Official Accounts. Preview  |
-| 5 | Word Memo | [losecloud/Obsidian-Word-Memo](https://github.com/losecloud/Obsidian-Word-Memo) | Losecloud | placeholder | Look up words and translate selected text from notes and PDF |
-| 6 | Dada Todo List | [plover-py/obsidian-DadaTodoList](https://github.com/plover-py/obsidian-DadaTodoList) | Plover-PY | placeholder | Tasks and checklists in plain Markdown checkboxes. Day, week |
-| 7 | Waitforit Companion | [lan-zk/obsidian-waitforit-companion](https://github.com/lan-zk/obsidian-waitforit-companion) | Lan-zk | not-chinese | Living 24fps WebGL2 meadow landscape, focus mode command, an |
-| 8 | Tend | [staringiht/opentrend](https://github.com/staringiht/opentrend) | staringiht | placeholder | A workspace for goals and tasks. - This plugin has not been  |
-| 9 | Echo Loop | [yuhang-dong/obsidian-echo-loop](https://github.com/yuhang-dong/obsidian-echo-loop) | yuhang-dong | placeholder | Build audio-first lessons from a script or recording, then p |
-| 10 | Paper Duet | [jejunewu/obsidian-paper-duet](https://github.com/jejunewu/obsidian-paper-duet) | jejunewu | placeholder | Read and annotate research PDFs and view English originals a |
-| 11 | Ganttra | [soren-ac/Ganttra](https://github.com/soren-ac/Ganttra) | Soren-ac | not-chinese | Plan projects in a Gantt timeline with task dependencies, sc |
-| 12 | Code Studio | [chuanfuchen/obsidian-code-studio](https://github.com/chuanfuchen/obsidian-code-studio) | ChuanfuChen | not-chinese | Edit code files in a real CodeMirror editor — highlighting,  |
-| 13 | Boot to Tray | [mjcaywt/boot-to-tray](https://github.com/mjcaywt/boot-to-tray) | mjcaywt | placeholder | Start with Windows straight into the system tray, close the  |
-| 14 | Canvas Fold | [tang-jay/canvas-fold](https://github.com/tang-jay/canvas-fold) | Tang-Jay | placeholder | Set Canvas edges to solid or dashed lines and fold branches  |
-| 15 | My Board | [siebengestirn/my-board](https://github.com/siebengestirn/my-board) | siebengestirn | placeholder | A local-first note board with Markdown notes, checklists, la |
-| 16 | Fenglin BaZi | [shen5a2/fenglin-bazi](https://github.com/shen5a2/fenglin-bazi) | shen5a2 | placeholder | Chinese BaZi (Four Pillars) charts from a solar or lunar bir |
-| 17 | Research Notes Tree | [bangyou0912/obsidian-research-notes-tree](https://github.com/bangyou0912/obsidian-research-notes-tree) | bangyou0912 | not-chinese | Draw your research as a tree of motivation, constraint, obje |
-| 18 | Encrypted Drive Sync | [nascencex-cell/obsidian-gdrive-e2ee-sync](https://github.com/nascencex-cell/obsidian-gdrive-e2ee-sync) | nascencex-cell | placeholder | Sync vault notes and large attachments with Google Drive usi |
-| 19 | Faircopy | [ouatis/obsidian-qinggao](https://github.com/ouatis/obsidian-qinggao) | ouatis | too-long | 面向中英文混排的克制型 Markdown 排版与写作输入。CJK-aware Markdown formatting a |
-| 20 | Note Snippets | [zhaoyunxi802-star/note-snippets](https://github.com/zhaoyunxi802-star/note-snippets) | zhaoyunxi802-star | placeholder | Type // to find and insert formulas, tables, callouts, and t |
-| 21 | ChronoStream | [holaorca/ChronoStream](https://github.com/holaorca/ChronoStream) | HolaOrca | not-chinese | Continuous-scroll calendar for Markdown tasks with multi-day |
-| 22 | Local Harness | [liankang0/obsidian-agent](https://github.com/liankang0/obsidian-agent) | liankang0 | not-chinese | Run a local AI agent over your vault: it searches and edits  |
-| 23 | Rednote Tailor | [apri1qing/obsidian-rednote-tailor](https://github.com/apri1qing/obsidian-rednote-tailor) | Apri1qing | not-chinese | Design Xiaohongshu card templates with solid shape text back |
-| 24 | Mermaid Canvas Viewer | [dchih/obsidian-mermaid-canvas-viewer](https://github.com/dchih/obsidian-mermaid-canvas-viewer) | Dchih | not-chinese | View Mermaid and Pele diagrams in an opaque fullscreen canva |
-| 25 | Apple Timer | [kuranado2/obsidian-apple-timer](https://github.com/kuranado2/obsidian-apple-timer) | KURANADO2 | not-chinese | A beautiful Pomodoro Technique timer with sound alerts, opti |
-| 26 | Math Dependency Prototype | [i0amlk/Math-graph-plugin](https://github.com/i0amlk/Math-graph-plugin) | I0amLK | not-chinese | Browse theorem-level proof dependencies in local Markdown no |
-| 27 | Ambraia | [d4ruerk/Obsidian-Ambraia](https://github.com/d4ruerk/Obsidian-Ambraia) | d4ruerk | placeholder | Add page icons and covers, databases, a calendar, templates, |
-| 28 | bz home | [yeshimei/bz-home](https://github.com/yeshimei/bz-home) | yeshimei | html-residue | A dockable home panel for your vault: notes, files, commands |
-| 29 | AnchorSync | [distantlullaby/obsidian-anchorsync](https://github.com/distantlullaby/obsidian-anchorsync) | distantlullaby | not-chinese | Automatically update Wiki, Markdown, YAML, and Canvas links  |
-| 30 | Lets Sail Icons | [letswritetw/lets-sail-icons](https://github.com/letswritetw/lets-sail-icons) | letswritetw | not-chinese | Choose icons, line colors, and backgrounds for top-level fol |
-| 31 | Live Reading | [omnizest/obsidian-live-reading](https://github.com/omnizest/obsidian-live-reading) | Omnizest | not-chinese | Render reading view using Live Preview for identical Markdow |
-| 32 | Daily Workbench | [beaufang/daily-workbench](https://github.com/beaufang/daily-workbench) | beaufang | placeholder | Capture notes, turn them into linked tasks, and review your  |
-| 33 | UI Sounds | [matthew-pot/obsidian-ui-sounds](https://github.com/matthew-pot/obsidian-ui-sounds) | matthew-pot | not-chinese | Play sound effects for creating, deleting, moving, completin |
-| 34 | Typewriter Scroll Fix | [chichichi959595/typewriter-scroll-fix](https://github.com/chichichi959595/typewriter-scroll-fix) | chichichi959595 | not-chinese | Keep the active line at a fixed height with typewriter-style |
-| 35 | Calendar Kit | [star-ll/obsidian-calendar-kit](https://github.com/star-ll/obsidian-calendar-kit) | star-ll | placeholder | A calendar and periodic notes plugin with regional calendars |
-| 36 | Figure View | [ncepuee/FigureView](https://github.com/ncepuee/FigureView) | ncepuee | not-chinese | Embed Visio diagrams, PowerPoint slides and draw.io files in |
-| 37 | Trash Can Undo | [matthew-pot/obsidian-trash-can-undo](https://github.com/matthew-pot/obsidian-trash-can-undo) | matthew-pot | not-chinese | Undo deleting files and folders with Ctrl/Cmd+Z or Edit › Un |
-| 38 | Line Actions | [ichris007/line-actions](https://github.com/ichris007/line-actions) | ichris007 | placeholder | Hover a line to reveal a compact gutter toolbar for formatti |
-| 39 | Feedian | [matthew-pot/obsidian-feedian](https://github.com/matthew-pot/obsidian-feedian) | matthew-pot | placeholder | Read RSS and YouTube feeds in five columns of cards, save ev |
-| 40 | WB Web Clipper | [awanfen-sh/wb-web-clipper](https://github.com/awanfen-sh/wb-web-clipper) | awanfen-sh | too-long | 将任意网页剪藏为 Markdown 笔记：微信公众号、今日头条、知乎回答/文章/想法/问题页及通用文章，保留排版与图片。 |
+| 3 | Focus Time | [astradev123/obsidian-focus-time](https://github.com/astradev123/obsidian-focus-time) | astradev123 | not-chinese | Track the time spent on each note and visualize the data. |
+| 4 | PaperForge | [lllin000/PaperForge](https://github.com/lllin000/PaperForge) | LLLin000 | placeholder | PaperForge — Zotero literature pipeline. Sync PDFs, run OCR, |
+| 5 | IssueTracker | [eve1329/issuetracker](https://github.com/eve1329/issuetracker) | eve1329 | placeholder | Sync GitCode issues, classifications, and daily reports into |
+| 6 | Anki Card Link | [wangruobing-dev/obsidian-anki-card-link](https://github.com/wangruobing-dev/obsidian-anki-card-link) | wangruobing-dev | not-chinese | Open Anki searches from Obsidian using note IDs, card IDs, t |
+| 7 | LiteSync | [kjoner/litesync](https://github.com/kjoner/litesync) | KJoner | not-chinese | Sync your vault with your own self-hosted LiteSync server. E |
+| 8 | WriteX | [pakco77/WriteX](https://github.com/pakco77/WriteX) | pakco77 | placeholder | Format Markdown notes for WeChat Official Accounts. Preview  |
+| 9 | HandLayers | [ab11158/hand-note-layers](https://github.com/ab11158/hand-note-layers) | ab11158 | placeholder | Layer-based handwriting and drawing annotations for Markdown |
+| 10 | Word Memo | [losecloud/Obsidian-Word-Memo](https://github.com/losecloud/Obsidian-Word-Memo) | Losecloud | placeholder | Look up words and translate selected text from notes and PDF |
+| 11 | Dada Todo List | [plover-py/obsidian-DadaTodoList](https://github.com/plover-py/obsidian-DadaTodoList) | Plover-PY | placeholder | Tasks and checklists in plain Markdown checkboxes. Day, week |
+| 12 | Waitforit Companion | [lan-zk/obsidian-waitforit-companion](https://github.com/lan-zk/obsidian-waitforit-companion) | Lan-zk | not-chinese | Living 24fps WebGL2 meadow landscape, focus mode command, an |
+| 13 | Echo Loop | [yuhang-dong/obsidian-echo-loop](https://github.com/yuhang-dong/obsidian-echo-loop) | yuhang-dong | placeholder | Build audio-first lessons from a script or recording, then p |
+| 14 | Shixu | [howellzhao/obsidian-shixu](https://github.com/howellzhao/obsidian-shixu) | HowellZhao | placeholder | A local-first task manager built on plain Markdown: My Day,  |
+| 15 | Paper Duet | [jejunewu/obsidian-paper-duet](https://github.com/jejunewu/obsidian-paper-duet) | jejunewu | placeholder | Read and annotate research PDFs and view English originals a |
+| 16 | Ganttra | [soren-ac/Ganttra](https://github.com/soren-ac/Ganttra) | Soren-ac | not-chinese | Plan projects in a Gantt timeline with task dependencies, sc |
+| 17 | Code Studio | [chuanfuchen/obsidian-code-studio](https://github.com/chuanfuchen/obsidian-code-studio) | ChuanfuChen | not-chinese | Edit code files in a real CodeMirror editor — highlighting,  |
+| 18 | Boot to Tray | [mjcaywt/boot-to-tray](https://github.com/mjcaywt/boot-to-tray) | mjcaywt | placeholder | Start with Windows straight into the system tray, close the  |
+| 19 | My Board | [siebengestirn/my-board](https://github.com/siebengestirn/my-board) | siebengestirn | placeholder | A local-first note board with Markdown notes, checklists, la |
+| 20 | Fenglin BaZi | [shen5a2/fenglin-bazi](https://github.com/shen5a2/fenglin-bazi) | shen5a2 | placeholder | Chinese BaZi (Four Pillars) charts from a solar or lunar bir |
+| 21 | Research Notes Tree | [bangyou0912/obsidian-research-notes-tree](https://github.com/bangyou0912/obsidian-research-notes-tree) | bangyou0912 | not-chinese | Draw your research as a tree of motivation, constraint, obje |
+| 22 | Encrypted Drive Sync | [nascencex-cell/obsidian-gdrive-e2ee-sync](https://github.com/nascencex-cell/obsidian-gdrive-e2ee-sync) | nascencex-cell | placeholder | Sync vault notes and large attachments with Google Drive usi |
+| 23 | Read Cite + Agents | [mmabc123/read-cite-agents](https://github.com/mmabc123/read-cite-agents) | MmABC123 | not-chinese | Manage your references, read and annotate PDFs, cite in Word |
+| 24 | Note Snippets | [zhaoyunxi802-star/note-snippets](https://github.com/zhaoyunxi802-star/note-snippets) | zhaoyunxi802-star | placeholder | Type // to find and insert formulas, tables, callouts, and t |
+| 25 | ChronoStream | [holaorca/ChronoStream](https://github.com/holaorca/ChronoStream) | HolaOrca | not-chinese | Continuous-scroll calendar for Markdown tasks with multi-day |
+| 26 | Local Harness | [liankang0/obsidian-agent](https://github.com/liankang0/obsidian-agent) | liankang0 | not-chinese | Run a local AI agent over your vault: it searches and edits  |
+| 27 | Rednote Tailor | [apri1qing/obsidian-rednote-tailor](https://github.com/apri1qing/obsidian-rednote-tailor) | Apri1qing | not-chinese | Design Xiaohongshu card templates with solid shape text back |
+| 28 | Mermaid Canvas Viewer | [dchih/obsidian-mermaid-canvas-viewer](https://github.com/dchih/obsidian-mermaid-canvas-viewer) | Dchih | not-chinese | View Mermaid and Pele diagrams in an opaque fullscreen canva |
+| 29 | Apple Timer | [kuranado2/obsidian-apple-timer](https://github.com/kuranado2/obsidian-apple-timer) | KURANADO2 | not-chinese | A beautiful Pomodoro Technique timer with sound alerts, opti |
+| 30 | Math Dependency Prototype | [i0amlk/Math-graph-plugin](https://github.com/i0amlk/Math-graph-plugin) | I0amLK | not-chinese | Browse theorem-level proof dependencies in local Markdown no |
+| 31 | Ambraia | [d4ruerk/Obsidian-Ambraia](https://github.com/d4ruerk/Obsidian-Ambraia) | d4ruerk | not-chinese | Add page icons and covers, databases, a calendar, templates, |
+| 32 | bz home | [yeshimei/bz-home](https://github.com/yeshimei/bz-home) | yeshimei | html-residue | A dockable home panel for your vault: notes, files, commands |
+| 33 | AnchorSync | [distantlullaby/obsidian-anchorsync](https://github.com/distantlullaby/obsidian-anchorsync) | distantlullaby | not-chinese | Automatically update Wiki, Markdown, YAML, and Canvas links  |
+| 34 | Lets Sail Icons | [letswritetw/lets-sail-icons](https://github.com/letswritetw/lets-sail-icons) | letswritetw | not-chinese | Choose icons, line colors, and backgrounds for top-level fol |
+| 35 | Live Reading | [omnizest/obsidian-live-reading](https://github.com/omnizest/obsidian-live-reading) | Omnizest | not-chinese | Render reading view using Live Preview for identical Markdow |
+| 36 | Daily Workbench | [beaufang/daily-workbench](https://github.com/beaufang/daily-workbench) | beaufang | placeholder | Capture notes, turn them into linked tasks, and review your  |
+| 37 | UI Sounds | [matthew-pot/obsidian-ui-sounds](https://github.com/matthew-pot/obsidian-ui-sounds) | matthew-pot | not-chinese | Play sound effects for creating, deleting, moving, completin |
+| 38 | Typewriter Scroll Fix | [chichichi959595/typewriter-scroll-fix](https://github.com/chichichi959595/typewriter-scroll-fix) | chichichi959595 | not-chinese | Keep the active line at a fixed height with typewriter-style |
+| 39 | Calendar Kit | [star-ll/obsidian-calendar-kit](https://github.com/star-ll/obsidian-calendar-kit) | star-ll | placeholder | A calendar and periodic notes plugin with regional calendars |
+| 40 | Figure View | [ncepuee/FigureView](https://github.com/ncepuee/FigureView) | ncepuee | not-chinese | Embed Visio diagrams, PowerPoint slides and draw.io files in |
+| 41 | Trash Can Undo | [matthew-pot/obsidian-trash-can-undo](https://github.com/matthew-pot/obsidian-trash-can-undo) | matthew-pot | not-chinese | Undo deleting files and folders with Ctrl/Cmd+Z or Edit › Un |
+| 42 | OneBreath OS | [edisonliang/onebreathos](https://github.com/edisonliang/onebreathos) | EdisonLiang | not-chinese | Organize freediving training in Markdown: projects, sessions |
+| 43 | Line Actions | [ichris007/line-actions](https://github.com/ichris007/line-actions) | ichris007 | not-chinese | Hover a line to reveal a compact gutter toolbar for formatti |
+| 44 | Feedian | [matthew-pot/obsidian-feedian](https://github.com/matthew-pot/obsidian-feedian) | matthew-pot | placeholder | Read RSS and YouTube feeds in five columns of cards, save ev |
+| 45 | WB Web Clipper | [awanfen-sh/wb-web-clipper](https://github.com/awanfen-sh/wb-web-clipper) | awanfen-sh | too-long | 将任意网页剪藏为 Markdown 笔记：微信公众号、今日头条、知乎回答/文章/想法/问题页及通用文章，保留排版与图片。 |
+| 46 | QwenNote Sync | [lj5409/Obsidian-QwenNote-Sync](https://github.com/lj5409/Obsidian-QwenNote-Sync) | lj5409 | placeholder | Sync personal QwenNote Minutes AI summaries into your vault  |
+| 47 | PrismTeX | [qxiaolingshang/prism-tex](https://github.com/qxiaolingshang/prism-tex) | QXiaoLingShang | not-chinese | VS Code-style LaTeX autocomplete for Obsidian with live Math |
+| 48 | TeX Lantern | [123parfait/obsidian-tex-lantern](https://github.com/123parfait/obsidian-tex-lantern) | 123parfait | placeholder | Keyboard-only Markdown & LaTeX tutor: Copilot-style gray sug |
+| 49 | PlantUML Local Editor | [xingkonghhc/obsidian-local-plantuml-editor](https://github.com/xingkonghhc/obsidian-local-plantuml-editor) | xingkonghhc | placeholder | Render PlantUML diagrams offline with your own jar: floating |
+| 50 | Hierarchical Knowledge Network | [xys-wmj/hierarchical-knowledge-network](https://github.com/xys-wmj/hierarchical-knowledge-network) | xys-wmj | not-chinese | Turn the graph into a directed, three-layer knowledge networ |
+| 51 | WeChat Studio | [lqshow/wechat-studio-obsidian](https://github.com/lqshow/wechat-studio-obsidian) | lqshow | placeholder | Format notes for WeChat Official Account with 15 editorial s |
+| 52 | Orrery Smoked Prism | [air-yan/orrery-smoked-prism](https://github.com/air-yan/orrery-smoked-prism) | air-yan | not-chinese | Apply a smoked optical UI with cosmic horizon aurora, prisma |
+| 53 | Rclone Sync | [yong-tso/obsidian-rclone-sync](https://github.com/yong-tso/obsidian-rclone-sync) | Yong-Tso | not-chinese | Sync your vault with local rclone (bisync, push, pull), real |
+| 54 | MameKeyNote | [mamekokwai/MameKeyNote](https://github.com/mamekokwai/MameKeyNote) | Mamekokwai | not-chinese | Visualize, edit, and export keyboard shortcut maps with modi |
+| 55 | Kanban Extended | [yzforge/kanban-extended](https://github.com/yzforge/kanban-extended) | yzforge | not-chinese | Single-file Markdown Kanban board with priority swimlanes, t |
+| 56 | Selection Mark Menu | [chartreuse310/obsidian-selection-mark-menu](https://github.com/chartreuse310/obsidian-selection-mark-menu) | Chartreuse310 | not-chinese | Wrap selected text with custom prefixes and suffixes from a  |
+| 57 | Cashbook | [zenpuro/cashbook](https://github.com/zenpuro/cashbook) | zenpuro | not-chinese | Frictionless bookkeeping in 3 seconds. Human-readable monthl |
+| 58 | FloatCards | [lysor01/floatcards](https://github.com/lysor01/floatcards) | Lysor01 | not-chinese | Browse Markdown notes in a grid or masonry wall with animate |
+| 59 | Table View | [ncepuee/TableView](https://github.com/ncepuee/TableView) | ncepuee | placeholder | Format Markdown tables with academic three-line styles, edit |
 

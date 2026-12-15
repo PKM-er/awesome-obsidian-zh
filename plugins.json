@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T15:29:34+00:00",
+  "generated_at": "2026-12-15T19:41:16+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 452,
+    "plugins": 453,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 331,
+    "zh_docs": 332,
     "zh_listed": 9,
     "zh_unknown": 0,
-    "in_registry": 433,
-    "mobile_ready": 302,
+    "in_registry": 434,
+    "mobile_ready": 303,
     "desktop_only": 147
   },
   "capability_labels": {
@@ -40,9 +40,9 @@
   "capability_counts": {
     "sync": 58,
     "publish": 47,
-    "writing": 33,
+    "writing": 34,
     "knowledge": 74,
-    "tasks": 61,
+    "tasks": 62,
     "reading": 62,
     "media": 63,
     "ai": 71,
@@ -966,6 +966,28 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "cm-chs-patch",
+      "desktop_only": false
+    },
+    {
+      "name": "Editor-like Reading View",
+      "repo": "H9-G/editor-like-reading-view",
+      "author": "H9-G",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "阅读视图按编辑器的样子渲染，保留空行、缩进、行内空格以及引用与标注块内的空行缩进，不改动原笔记",
+      "capabilities": [
+        "reading",
+        "ui",
+        "editing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "docs/README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "editor-like-reading-view",
       "desktop_only": false
     },
     {
@@ -2086,7 +2108,7 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 3,
@@ -2560,6 +2582,28 @@
       "desktop_only": false
     },
     {
+      "name": "DeepSeek Chat",
+      "repo": "KivenBig/obsidian-deepseek-chat",
+      "author": "KivenBig",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "自带 API Key 在 Obsidian 里用 DeepSeek 对话，支持联网与深度搜索",
+      "capabilities": [
+        "ai",
+        "search",
+        "dev"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "deepseek-chat",
+      "desktop_only": false
+    },
+    {
       "name": "YOLO",
       "repo": "Lapis0x0/obsidian-yolo",
       "author": "Lapis0x0",
@@ -2788,7 +2832,7 @@
       "capabilities": [
         "ai"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -2838,6 +2882,30 @@
       "zh_evidence": "src/i18n/locales/zh-CN.json",
       "in_registry": true,
       "plugin_id": "claudian-plus",
+      "desktop_only": true
+    },
+    {
+      "name": "Claudian Scheduler",
+      "repo": "XIKONGSAKET/claudian-scheduler",
+      "author": "XIKONGSAKET",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "定时向 Claudian 的指定对话框发送任务：把请求排到 DeepSeek 低谷时段（北京时间 00:30-08:30）自动发出，节省 API 成本。",
+      "capabilities": [
+        "tasks",
+        "ai",
+        "data",
+        "dev",
+        "automation"
+      ],
+      "updated": "2026-08",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "claudian-scheduler",
       "desktop_only": true
     },
     {
@@ -3155,7 +3223,7 @@
       "capabilities": [
         "reading"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 13,
@@ -3691,6 +3759,26 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "plugin-zh-notes",
+      "desktop_only": true
+    },
+    {
+      "name": "Remember Settings Window",
+      "repo": "GitHub-Xzhi/obsidian-remember-settings-window",
+      "author": "GitHub-Xzhi",
+      "category": "效率与系统",
+      "tier": "listed",
+      "description": "记住并恢复【在独立窗口中打开设置】窗口的尺寸和位置。",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-08",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/locale/defaults/zh-cn.json",
+      "in_registry": true,
+      "plugin_id": "remember-settings-window",
       "desktop_only": true
     },
     {
@@ -4396,6 +4484,26 @@
       "desktop_only": false
     },
     {
+      "name": "xiaoji",
+      "repo": "cimuyang/xiaoji",
+      "author": "cimuyang",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "简洁的小记空间：在原生 Markdown 里记录、查找与回顾想法",
+      "capabilities": [
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "xiaoji",
+      "desktop_only": false
+    },
+    {
       "name": "HTML Widget Embed",
       "repo": "MrDongShan/obsidian-html-widget",
       "author": "MrDongShan",
@@ -4428,7 +4536,7 @@
         "learning",
         "translation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -4862,8 +4970,8 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "tradenote",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -4959,7 +5067,7 @@
       "capabilities": [
         "dev"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -5030,8 +5138,8 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "reference-buoys",
       "desktop_only": false
     },
     {
@@ -5094,26 +5202,6 @@
       "zh_evidence": "README 中文",
       "in_registry": false,
       "plugin_id": "",
-      "desktop_only": false
-    },
-    {
-      "name": "xiaoji",
-      "repo": "cimuyang/xiaoji",
-      "author": "cimuyang",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "简洁的小记空间：在原生 Markdown 里记录、查找与回顾想法",
-      "capabilities": [
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "xiaoji",
       "desktop_only": false
     },
     {
@@ -5606,7 +5694,7 @@
         "tasks",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -5764,7 +5852,7 @@
         "editing",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -5809,7 +5897,7 @@
         "reading",
         "learning"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -5818,26 +5906,6 @@
       "in_registry": true,
       "plugin_id": "knowledge-workbench",
       "desktop_only": false
-    },
-    {
-      "name": "Remember Settings Window",
-      "repo": "GitHub-Xzhi/obsidian-remember-settings-window",
-      "author": "GitHub-Xzhi",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "记住并恢复【在独立窗口中打开设置】窗口的尺寸和位置。",
-      "capabilities": [
-        "ui"
-      ],
-      "updated": "2026-08",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/locale/defaults/zh-cn.json",
-      "in_registry": true,
-      "plugin_id": "remember-settings-window",
-      "desktop_only": true
     },
     {
       "name": "fakecard",
@@ -5924,6 +5992,27 @@
       "desktop_only": false
     },
     {
+      "name": "Relation Weaver",
+      "repo": "guilier/relation-weaver",
+      "author": "guilier",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "管理人物关系、阵营、时间线，支持热力图、亲密度演化、生命周期可视化、写作仪表盘",
+      "capabilities": [
+        "writing",
+        "tasks"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 6,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "relation-weaver",
+      "desktop_only": false
+    },
+    {
       "name": "Canvas Authoring",
       "repo": "guopanqi/obsidian-canvas-authoring",
       "author": "guopanqi",
@@ -5975,7 +6064,7 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -5983,28 +6072,6 @@
       "zh_evidence": "docs/README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "checkbox-reminder",
-      "desktop_only": false
-    },
-    {
-      "name": "Editor-like Reading View",
-      "repo": "H9-G/editor-like-reading-view",
-      "author": "H9-G",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "阅读视图按编辑器的样子渲染，保留空行、缩进、行内空格以及引用与标注块内的空行缩进，不改动原笔记",
-      "capabilities": [
-        "reading",
-        "ui",
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "docs/README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "editor-like-reading-view",
       "desktop_only": false
     },
     {
@@ -6018,7 +6085,7 @@
         "reading",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -6058,7 +6125,7 @@
       "capabilities": [
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -6123,7 +6190,7 @@
         "ai",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -6828,28 +6895,6 @@
       "desktop_only": false
     },
     {
-      "name": "DeepSeek Chat",
-      "repo": "KivenBig/obsidian-deepseek-chat",
-      "author": "KivenBig",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "自带 API Key 在 Obsidian 里用 DeepSeek 对话，支持联网与深度搜索",
-      "capabilities": [
-        "ai",
-        "search",
-        "dev"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "deepseek-chat",
-      "desktop_only": false
-    },
-    {
       "name": "Rakkan",
       "repo": "Kivisolipse/Rakkan",
       "author": "Kivisolipse",
@@ -7156,7 +7201,7 @@
         "knowledge",
         "dev"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -7317,7 +7362,7 @@
     },
     {
       "name": "Card Walk",
-      "repo": "MatsuriMW/card-walk",
+      "repo": "MatsuriMW/cognitive-map",
       "author": "MatsuriMW",
       "category": "新插件观察区",
       "tier": "observe",
@@ -7326,14 +7371,14 @@
         "sync",
         "learning"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "card-walk",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -8184,7 +8229,7 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -8498,7 +8543,7 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -8733,7 +8778,7 @@
         "editing",
         "canvas"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8753,7 +8798,7 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8994,8 +9039,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "quarto-adapter",
       "desktop_only": false
     },
     {
@@ -9405,30 +9450,6 @@
       "desktop_only": true
     },
     {
-      "name": "Claudian Scheduler",
-      "repo": "XIKONGSAKET/claudian-scheduler",
-      "author": "XIKONGSAKET",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "定时向 Claudian 的指定对话框发送任务：把请求排到 DeepSeek 低谷时段（北京时间 00:30-08:30）自动发出，节省 API 成本。",
-      "capabilities": [
-        "tasks",
-        "ai",
-        "data",
-        "dev",
-        "automation"
-      ],
-      "updated": "2026-08",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "claudian-scheduler",
-      "desktop_only": true
-    },
-    {
       "name": "agentNote",
       "repo": "xinxinrana/agentNote-Obsidian-",
       "author": "xinxinrana",
@@ -9484,7 +9505,7 @@
         "sync",
         "security"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -9782,7 +9803,7 @@
         "search",
         "automation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -9802,7 +9823,7 @@
       "capabilities": [
         "canvas"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
