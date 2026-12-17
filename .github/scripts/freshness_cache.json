@@ -7396,5 +7396,13 @@
     "ok": true,
     "full_name": "ouatis/obsidian-qinggao",
     "checked_at": "2026-12-15T19:41:14.758082+00:00"
+  },
+  "MatsuriMW/cognitive-map": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-12T23:59:28Z",
+    "ok": true,
+    "full_name": "MatsuriMW/cognitive-map",
+    "checked_at": "2026-12-17T05:58:40.920104+00:00"
   }
 }

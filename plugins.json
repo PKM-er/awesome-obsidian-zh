@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T19:41:16+00:00",
+  "generated_at": "2026-12-17T05:58:41+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
@@ -11,7 +11,7 @@
     "zh_docs": 332,
     "zh_listed": 9,
     "zh_unknown": 0,
-    "in_registry": 434,
+    "in_registry": 436,
     "mobile_ready": 303,
     "desktop_only": 147
   },
@@ -826,6 +826,28 @@
       "desktop_only": false
     },
     {
+      "name": "Notebook Navigator Folder Tools",
+      "repo": "letheli710/obsidian-notebook-navigator-folder-tools",
+      "author": "letheli710",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "给 Notebook Navigator 列表加子文件夹下钻、目录缩进线与子文件夹分组",
+      "capabilities": [
+        "knowledge",
+        "ui",
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "notebook-navigator-folder-tools",
+      "desktop_only": false
+    },
+    {
       "name": "Drawio Preview",
       "repo": "nnq7/obsidian-drawio-preview",
       "author": "nnq7",
@@ -1137,6 +1159,28 @@
       "zh_evidence": "README-zh.md",
       "in_registry": true,
       "plugin_id": "keyword-decorator",
+      "desktop_only": false
+    },
+    {
+      "name": "Word Mode",
+      "repo": "NatLee/obsidian-word-mode",
+      "author": "NatLee",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "像用 Word 一样编辑笔记，提供功能区工具栏和表格、公式、图表编辑器，文件仍保存为纯 Markdown。",
+      "capabilities": [
+        "ui",
+        "editing",
+        "data"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "natlee-word-mode",
       "desktop_only": false
     },
     {
@@ -1577,6 +1621,27 @@
       "desktop_only": true
     },
     {
+      "name": "Relation Weaver",
+      "repo": "guilier/relation-weaver",
+      "author": "guilier",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "管理人物关系、阵营、时间线，支持热力图、亲密度演化、生命周期可视化、写作仪表盘",
+      "capabilities": [
+        "writing",
+        "tasks"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 6,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "relation-weaver",
+      "desktop_only": false
+    },
+    {
       "name": "WebNovel Assistant",
       "repo": "HatanoChihiro/obsidian-webnovel-assistant",
       "author": "HatanoChihiro",
@@ -1679,8 +1744,8 @@
       "stars": 3,
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh-tw.json",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "tab-groups",
       "desktop_only": true
     },
     {
@@ -2076,6 +2141,26 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "planfold",
+      "desktop_only": false
+    },
+    {
+      "name": "TaskNotes Countdown",
+      "repo": "Rexxall/tasknotes-countdown",
+      "author": "Rexxall",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "为 TaskNotes 任务的截止日期做倒计时，给出剩余步骤数、所需节奏、应开始日期以及正在等待的对象",
+      "capabilities": [
+        "tasks"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README_zh.md",
+      "in_registry": true,
+      "plugin_id": "tasknotes-countdown",
       "desktop_only": false
     },
     {
@@ -2693,6 +2778,28 @@
       "in_registry": true,
       "plugin_id": "better-canvas",
       "desktop_only": true
+    },
+    {
+      "name": "AI Note Agent",
+      "repo": "open-center/ai-note-agent",
+      "author": "open-center",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "侧边栏内与多家大模型对话，让 AI 直接读取、检索、新建与修改笔记，每次改动都有差异预览和撤销按钮。",
+      "capabilities": [
+        "ai",
+        "ui",
+        "search"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "ai-note-agent",
+      "desktop_only": false
     },
     {
       "name": "Cobrain",
@@ -3904,6 +4011,27 @@
       "desktop_only": false
     },
     {
+      "name": "SVG Sticker",
+      "repo": "rimpk901/obsidian-svg-sticker",
+      "author": "rimpk901",
+      "category": "效率与系统",
+      "tier": "listed",
+      "description": "给笔记、文件夹和 Make.md 空间贴上自定义 SVG 图标，可批量分配",
+      "capabilities": [
+        "ui",
+        "automation"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 3,
+      "zh": "ui",
+      "zh_evidence": "curated: src/i18n.ts 支持中文",
+      "in_registry": true,
+      "plugin_id": "svg-sticker-makemd-rimpk",
+      "desktop_only": false
+    },
+    {
       "name": "Bring to Front",
       "repo": "rockbenben/bring-obsidian-to-front",
       "author": "rockbenben",
@@ -4484,6 +4612,28 @@
       "desktop_only": false
     },
     {
+      "name": "Sub Page",
+      "repo": "aStudyMachine/sub-page",
+      "author": "aStudyMachine",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "在侧栏把笔记组织成可展开的页面树，正文可用列表或卡片展示子页面。",
+      "capabilities": [
+        "writing",
+        "knowledge",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "sub-page",
+      "desktop_only": false
+    },
+    {
       "name": "xiaoji",
       "repo": "cimuyang/xiaoji",
       "author": "cimuyang",
@@ -4886,28 +5036,6 @@
       "in_registry": true,
       "plugin_id": "html-frame",
       "desktop_only": true
-    },
-    {
-      "name": "Sub Page",
-      "repo": "aStudyMachine/sub-page",
-      "author": "aStudyMachine",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在侧栏把笔记组织成可展开的页面树，正文可用列表或卡片展示子页面。",
-      "capabilities": [
-        "writing",
-        "knowledge",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "sub-page",
-      "desktop_only": false
     },
     {
       "name": "Homebound WebDAV",
@@ -5858,8 +5986,8 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "feishu-document-layout",
       "desktop_only": false
     },
     {
@@ -5989,27 +6117,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "folder-forge",
-      "desktop_only": false
-    },
-    {
-      "name": "Relation Weaver",
-      "repo": "guilier/relation-weaver",
-      "author": "guilier",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "管理人物关系、阵营、时间线，支持热力图、亲密度演化、生命周期可视化、写作仪表盘",
-      "capabilities": [
-        "writing",
-        "tasks"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 6,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "relation-weaver",
       "desktop_only": false
     },
     {
@@ -7106,28 +7213,6 @@
       "desktop_only": false
     },
     {
-      "name": "Notebook Navigator Folder Tools",
-      "repo": "letheli710/obsidian-notebook-navigator-folder-tools",
-      "author": "letheli710",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "给 Notebook Navigator 列表加子文件夹下钻、目录缩进线与子文件夹分组",
-      "capabilities": [
-        "knowledge",
-        "ui",
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "notebook-navigator-folder-tools",
-      "desktop_only": false
-    },
-    {
       "name": "Journal Sync",
       "repo": "LinYunerr/Journal-Sync",
       "author": "LinYunerr",
@@ -7655,28 +7740,6 @@
       "desktop_only": false
     },
     {
-      "name": "Word Mode",
-      "repo": "NatLee/obsidian-word-mode",
-      "author": "NatLee",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "像用 Word 一样编辑笔记，提供功能区工具栏和表格、公式、图表编辑器，文件仍保存为纯 Markdown。",
-      "capabilities": [
-        "ui",
-        "editing",
-        "data"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "natlee-word-mode",
-      "desktop_only": false
-    },
-    {
       "name": "PromptHub",
       "repo": "neo466-eacc/obsidian-prompthub",
       "author": "neo466-eacc",
@@ -7903,28 +7966,6 @@
       "in_registry": true,
       "plugin_id": "ima-speed-sync",
       "desktop_only": true
-    },
-    {
-      "name": "AI Note Agent",
-      "repo": "open-center/ai-note-agent",
-      "author": "open-center",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "侧边栏内与多家大模型对话，让 AI 直接读取、检索、新建与修改笔记，每次改动都有差异预览和撤销按钮。",
-      "capabilities": [
-        "ai",
-        "ui",
-        "search"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "ai-note-agent",
-      "desktop_only": false
     },
     {
       "name": "Semlink",
@@ -8220,26 +8261,6 @@
       "desktop_only": false
     },
     {
-      "name": "TaskNotes Countdown",
-      "repo": "Rexxall/tasknotes-countdown",
-      "author": "Rexxall",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "为 TaskNotes 任务的截止日期做倒计时，给出剩余步骤数、所需节奏、应开始日期以及正在等待的对象",
-      "capabilities": [
-        "tasks"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README_zh.md",
-      "in_registry": true,
-      "plugin_id": "tasknotes-countdown",
-      "desktop_only": false
-    },
-    {
       "name": "Video Summary",
       "repo": "Rexxall/obsidian-video-summary",
       "author": "Rexxall",
@@ -8261,27 +8282,6 @@
       "in_registry": true,
       "plugin_id": "video-summary",
       "desktop_only": true
-    },
-    {
-      "name": "SVG Sticker",
-      "repo": "rimpk901/obsidian-svg-sticker",
-      "author": "rimpk901",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "给笔记、文件夹和 Make.md 空间贴上自定义 SVG 图标，可批量分配",
-      "capabilities": [
-        "ui",
-        "automation"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 3,
-      "zh": "ui",
-      "zh_evidence": "curated: src/i18n.ts 支持中文",
-      "in_registry": true,
-      "plugin_id": "svg-sticker-makemd-rimpk",
-      "desktop_only": false
     },
     {
       "name": "Attachment Atlas",
