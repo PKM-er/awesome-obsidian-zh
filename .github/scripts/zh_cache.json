@@ -1591,6 +1591,14 @@
     "zh_cjk": 0,
     "desktop_only": false
   },
+  "Larryxu001/post-publish": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 754,
+    "stars": 0,
+    "desktop_only": true,
+    "checked_at": "2026-12-19T05:19:09.662575+00:00"
+  },
   "lazyloong/obsidian-fuzzy-chinese": {
     "zh": "docs",
     "zh_evidence": "README 中文",

@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:58:41+00:00",
+  "generated_at": "2026-12-19T05:19:09+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 453,
+    "plugins": 454,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 332,
+    "zh_docs": 333,
     "zh_listed": 9,
     "zh_unknown": 0,
-    "in_registry": 436,
+    "in_registry": 437,
     "mobile_ready": 303,
-    "desktop_only": 147
+    "desktop_only": 148
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -39,12 +39,12 @@
   },
   "capability_counts": {
     "sync": 58,
-    "publish": 47,
-    "writing": 34,
+    "publish": 48,
+    "writing": 35,
     "knowledge": 74,
     "tasks": 62,
     "reading": 62,
-    "media": 63,
+    "media": 64,
     "ai": 71,
     "ui": 137,
     "editing": 104,
@@ -2288,6 +2288,27 @@
       "desktop_only": false
     },
     {
+      "name": "Native File Drag",
+      "repo": "crisxuan/native-file-drag",
+      "author": "crisxuan",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "把文件面板中的笔记和附件直接拖到系统文件管理器或桌面应用中。",
+      "capabilities": [
+        "media",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "native-file-drag",
+      "desktop_only": true
+    },
+    {
       "name": "Screenshot Selection",
       "repo": "HWY1dot0/obsidian-screenshot-selection",
       "author": "HWY1dot0",
@@ -2455,8 +2476,8 @@
       "stars": 9,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "penbook",
       "desktop_only": false
     },
     {
@@ -2643,6 +2664,26 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "pimate",
+      "desktop_only": true
+    },
+    {
+      "name": "Vault Codex",
+      "repo": "HoHoLab/vault-codex",
+      "author": "HoHoLab",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "与本地 Codex 对话、处理笔记，并审阅代理的每一步操作",
+      "capabilities": [
+        "ai"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/locales/zh-CN.json",
+      "in_registry": true,
+      "plugin_id": "vault-codex",
       "desktop_only": true
     },
     {
@@ -2907,6 +2948,28 @@
       "zh_evidence": "curated: 原生中文界面",
       "in_registry": true,
       "plugin_id": "trans-hub-plugin-localizer",
+      "desktop_only": false
+    },
+    {
+      "name": "DuoAI Assistant",
+      "repo": "sxpwx/obsidian-ai-assistant",
+      "author": "sxpwx",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "自定义大模型接口地址与密钥，在笔记里完成续写、总结、翻译、润色和光标停留自动续写。",
+      "capabilities": [
+        "ai",
+        "ui",
+        "translation"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "duoai-assistant",
       "desktop_only": false
     },
     {
@@ -4179,8 +4242,8 @@
       "stars": 15,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "latex-autofill",
       "desktop_only": false
     },
     {
@@ -4483,6 +4546,30 @@
       "desktop_only": true
     },
     {
+      "name": "Mubu Mindmap",
+      "repo": "xkk1213/mubu-mindmap",
+      "author": "xkk1213",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "把 Markdown 笔记转成幕布式思维导图，标题列表自动成树，正文表格图片不截断，调层级不改原文。",
+      "capabilities": [
+        "writing",
+        "media",
+        "editing",
+        "canvas",
+        "data"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "mubu-mindmap",
+      "desktop_only": false
+    },
+    {
       "name": "Canvas Mind Map",
       "repo": "Zenolzx/Canvas-Mind-Map",
       "author": "Zenolzx",
@@ -4654,6 +4741,26 @@
       "desktop_only": false
     },
     {
+      "name": "Mermaid Standard",
+      "repo": "dmstory/obsidian-mermaid-standard",
+      "author": "dmstory",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "接管 Obsidian 自研的 Pele 渲染引擎，改用官方 mermaid，使主题与外观配置重新生效。",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "mermaid-standard",
+      "desktop_only": false
+    },
+    {
       "name": "HTML Widget Embed",
       "repo": "MrDongShan/obsidian-html-widget",
       "author": "MrDongShan",
@@ -4672,6 +4779,27 @@
       "in_registry": true,
       "plugin_id": "html-widget-embed",
       "desktop_only": true
+    },
+    {
+      "name": "Note Galaxy",
+      "repo": "remageht/note-galaxy",
+      "author": "remageht",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "三维笔记关系图，笔记化作星体绕黑洞运转，带仪表盘与辉光特效，界面支持简体中文。",
+      "capabilities": [
+        "knowledge",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh-cn.ts",
+      "in_registry": true,
+      "plugin_id": "note-galaxy",
+      "desktop_only": false
     },
     {
       "name": "Chinese UI Translator",
@@ -5415,27 +5543,6 @@
       "desktop_only": false
     },
     {
-      "name": "Native File Drag",
-      "repo": "crisxuan/native-file-drag",
-      "author": "crisxuan",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把文件面板中的笔记和附件直接拖到系统文件管理器或桌面应用中。",
-      "capabilities": [
-        "media",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "native-file-drag",
-      "desktop_only": true
-    },
-    {
       "name": "VaultBranch",
       "repo": "crli-idea/VaultBranch",
       "author": "crli-idea",
@@ -5665,26 +5772,6 @@
       "zh_evidence": "README 中文",
       "in_registry": false,
       "plugin_id": "",
-      "desktop_only": false
-    },
-    {
-      "name": "Mermaid Standard",
-      "repo": "dmstory/obsidian-mermaid-standard",
-      "author": "dmstory",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "接管 Obsidian 自研的 Pele 渲染引擎，改用官方 mermaid，使主题与外观配置重新生效。",
-      "capabilities": [
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "listed",
-      "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "mermaid-standard",
       "desktop_only": false
     },
     {
@@ -6328,26 +6415,6 @@
       "in_registry": true,
       "plugin_id": "oss-sync",
       "desktop_only": false
-    },
-    {
-      "name": "Vault Codex",
-      "repo": "HoHoLab/vault-codex",
-      "author": "HoHoLab",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "与本地 Codex 对话、处理笔记，并审阅代理的每一步操作",
-      "capabilities": [
-        "ai"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/locales/zh-CN.json",
-      "in_registry": true,
-      "plugin_id": "vault-codex",
-      "desktop_only": true
     },
     {
       "name": "Multi Backup",
@@ -7170,6 +7237,28 @@
       "desktop_only": true
     },
     {
+      "name": "Post Publish",
+      "repo": "Larryxu001/post-publish",
+      "author": "Larryxu001",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在 Obsidian 里把一篇笔记连同图片写进各平台的草稿，不用再逐张插图。",
+      "capabilities": [
+        "publish",
+        "writing",
+        "media"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "media-publish",
+      "desktop_only": true
+    },
+    {
       "name": "Bases Calendar",
       "repo": "lesk-org/obsidian-bases-calendar",
       "author": "lesk-org",
@@ -7332,8 +7421,8 @@
       "stars": 0,
       "zh": "ui",
       "zh_evidence": "curated: src/i18n/ 支持简体中文",
-      "in_registry": true,
-      "plugin_id": "intelliscroll",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -7604,8 +7693,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "better-folder-notes",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -8178,27 +8267,6 @@
       "desktop_only": false
     },
     {
-      "name": "Note Galaxy",
-      "repo": "remageht/note-galaxy",
-      "author": "remageht",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "三维笔记关系图，笔记化作星体绕黑洞运转，带仪表盘与辉光特效，界面支持简体中文。",
-      "capabilities": [
-        "knowledge",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh-cn.ts",
-      "in_registry": true,
-      "plugin_id": "note-galaxy",
-      "desktop_only": false
-    },
-    {
       "name": "AI Assistant Suite",
       "repo": "Rexxall/obsidian-ai-assistant-suite",
       "author": "Rexxall",
@@ -8677,28 +8745,6 @@
       "zh_evidence": "README.zh.md",
       "in_registry": true,
       "plugin_id": "tlt-timeline-things",
-      "desktop_only": false
-    },
-    {
-      "name": "DuoAI Assistant",
-      "repo": "sxpwx/obsidian-ai-assistant",
-      "author": "sxpwx",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "自定义大模型接口地址与密钥，在笔记里完成续写、总结、翻译、润色和光标停留自动续写。",
-      "capabilities": [
-        "ai",
-        "ui",
-        "translation"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "duoai-assistant",
       "desktop_only": false
     },
     {
@@ -9468,30 +9514,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "agentnote",
-      "desktop_only": false
-    },
-    {
-      "name": "Mubu Mindmap",
-      "repo": "xkk1213/mubu-mindmap",
-      "author": "xkk1213",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把 Markdown 笔记转成幕布式思维导图，标题列表自动成树，正文表格图片不截断，调层级不改原文。",
-      "capabilities": [
-        "writing",
-        "media",
-        "editing",
-        "canvas",
-        "data"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "mubu-mindmap",
       "desktop_only": false
     },
     {

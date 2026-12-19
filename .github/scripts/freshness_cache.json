@@ -6515,7 +6515,7 @@
     "last_update": "2026-12-09T09:26:53Z",
     "ok": true,
     "full_name": "allenplay1124/OM-Dashboard",
-    "checked_at": "2026-12-09T11:28:31.080100+00:00"
+    "checked_at": "2026-12-19T05:19:08.848735+00:00"
   },
   "Airmour/Markmap-Obsidian": {
     "archived": false,
@@ -7404,5 +7404,13 @@
     "ok": true,
     "full_name": "MatsuriMW/cognitive-map",
     "checked_at": "2026-12-17T05:58:40.920104+00:00"
+  },
+  "larryxu001/post-publish": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-17T11:24:47Z",
+    "ok": true,
+    "full_name": "Larryxu001/post-publish",
+    "checked_at": "2026-12-19T05:19:08.871844+00:00"
   }
 }
