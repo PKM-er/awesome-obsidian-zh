@@ -132,6 +132,7 @@
 | [iJipu](https://github.com/snailhome/obsidian-ijipu) | `snailhome` | 在笔记里用 jps 代码块写简谱，渲染为 SVG 并可试听，桌面端内置完整编辑器。 · 最后更新 2026-12 |
 | [Update Relative Links](https://github.com/val3344/obsidian-update-relative-links) | `val3344` | 当文件移动时，自动更新指向该文件的相对路径链接。 · 最后更新 2025-10 |
 | [Pensea](https://github.com/y15865708228-pixel/yang) | `y15865708228-pixel` | 基于 PARA 的知识管理插件，整合灵感流与间隔重复复习。 · 最后更新 2026-12 |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - |
 
 ### 任务与日程管理
 
