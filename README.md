@@ -67,6 +67,7 @@
 | [EzIndex](https://github.com/jmedzen/ezindex) | `jmedzen` | 为笔记和文件夹快速生成索引与目录 · 最后更新 2026-10 |
 | [Aio Explorer](https://github.com/Juhao147/aio-explorer) | `Juhao147` | 文件浏览器的一站式增强：排序、拖拽、专注模式、文件计数与清理 · 最后更新 2026-11 |
 | [Super Table](https://github.com/kingbeyond/obsidian-super-table) | `kingbeyond` | 在笔记里做类数据库表格：类型化字段、筛选、排序、分组与多视图 · 最后更新 2026-12 |
+| [OneNote Like Navigator](https://github.com/KOFKINO/onenote-like-navigator) | `KOFKINO` | 以 OneNote 风格浏览文件夹，左栏显示子目录右栏显示直属笔记，可直接管理真实文件。 · 最后更新 2026-11 |
 | [ReadEase](https://github.com/LCPYM/readease-obsidian) | `LCPYM` | 在阅读视图用浮动面板调节主题、字体、行距与页宽，并开启护眼滤色和阅读辅助。 · 最后更新 2026-12 |
 | [Notebook Navigator Folder Tools](https://github.com/letheli710/obsidian-notebook-navigator-folder-tools) | `letheli710` | 给 Notebook Navigator 列表加子文件夹下钻、目录缩进线与子文件夹分组 · 最后更新 2026-11 |
 | [Drawio Preview](https://github.com/nnq7/obsidian-drawio-preview) | `nnq7` | 在 Obsidian 里直接预览 .drawio 图表，支持缩放、平移与多页 · 最后更新 2026-11 |
@@ -74,13 +75,14 @@
 | [Desktop Stickies](https://github.com/springrain1/obsidian-desktop-sticky-notes) | `springrain1` | 拟物风格的桌面便笺与小组件，实时预览，贴壁纸，与库同步 · 最后更新 2026-10 |
 | [Any Viewer](https://github.com/tingke/obsidian-any-viewer) | `tingke` | 在笔记中插入并预览任意文件，Word、Excel、PPT 可内嵌渲染，其他格式显示文件卡片并用系统应用打开 · 最后更新 2026-12 |
 | [VitePress Theme](https://github.com/weizwz/obsidian-vitepress) | `weizwz` | 把笔记排成 VitePress 文档风格：标题行高与正文对齐，渲染属性容器与代码组 · 最后更新 2026-12 |
-| [Mobile Home](https://github.com/ZhaoFeng521/mobile-navigator) | `ZhaoFeng521` | Mobile Home 为 Obsidian 提供专为手机设计的首页和文件浏览界面，也适配平板和电脑。 · 最后更新 2026-11 |
+| [Mobile Home](https://github.com/ZhaoFeng521/mobile-navigator) | `ZhaoFeng521` | Mobile Home 为 Obsidian 提供专为手机设计的首页和文件浏览界面，也适配平板和电脑。 · 最后更新 2026-12 |
 
 ### 编辑与格式化
 
 | 插件 | 作者 | 核心功能 |
 | --- | --- | --- |
 | [cm-chs-patch](https://github.com/aidenlx/cm-chs-patch) | `aidenlx` | 优化中文分词，使得双击可以精确选中中文词语。 · 最后更新 2026-12 |
+| [Merged Table](https://github.com/Frecely/obsidian-merged-table) | `Frecely` | 创建并编辑带合并单元格的表格，也能把已有普通 Markdown 表格转换成可合并表格。 · 最后更新 2026-11 |
 | [Editor-like Reading View](https://github.com/H9-G/editor-like-reading-view) | `H9-G` | 阅读视图按编辑器的样子渲染，保留空行、缩进、行内空格以及引用与标注块内的空行缩进，不改动原笔记 · 最后更新 2026-12 |
 | [gogoga Table](https://github.com/JackWeiGogoga/gogoga-table) | `JackWeiGogoga` | 把笔记里的表格变成可点击编辑的表格视图，支持单元格配色、合并与公式列，文件内容仍是纯文本表格 · 最后更新 2026-12 |
 | [HomePulse](https://github.com/jukkau/HomePulse) | `jukkau` | 组件化的个人主页仪表盘：网格布局、拖拽编辑与工作流小组件 · 最后更新 2026-12 |
@@ -150,6 +152,7 @@
 | [Task Genius](https://github.com/taskgenius/taskgenius-plugin) | `taskgenius` | 提供全面的任务管理功能。 · 最后更新 2026-11 |
 | [A-Home](https://github.com/VinVinVin444/A-Home-Releases) | `VinVinVin444` | All-in-one 个人工作台，在一个主页中集中管理看板、计划、任务、笔记、倒数日、进度与生活记录。 · 最后更新 2026-12 |
 | [Trade Journal](https://github.com/wangxiaoqian2042/trade-journal) | `wangxiaoqian2042` | 本地优先的交易日志：CSV 导入、盈亏看板、日历热力图与资金曲线 · 最后更新 2026-10 |
+| [Diary Cards](https://github.com/YuunJiee/diary-cards) | `YuunJiee` | 把每日笔记呈现成卡片，支持照片月历、心情记录与快速记录。 · 最后更新 2026-12 |
 | [Journal Partner](https://github.com/zhaohongxuan/journal-partner) | `zhaohongxuan` | 自动高亮日记区的时间戳，用快速记录面板写入想法、图片、语音与待办 · 最后更新 2026-12 |
 | [Progressbar](https://github.com/zwpaper/obsidian-progressbar) | `zwpaper` | 使用代码块在笔记中轻松生成和展示各种样式的进度条。 [长期未更新] · 最后更新 2025-10 |
 
@@ -195,6 +198,7 @@
 | [Claude Studio](https://github.com/perezamadorluisenrique-gif/claude-studio) | `perezamadorluisenrique-gif` | Notion 风格的 AI 写作、对话与库操作，由本地 Claude Code CLI 驱动 · 最后更新 2026-12 |
 | [Trans-Hub Localizer](https://github.com/SakenW/trans-hub-obsidian-localizer) | `SakenW` | 给社区插件界面套本地化翻译：优先自带译文、复用社区译词，不用 AI · 最后更新 2026-11 |
 | [DuoAI Assistant](https://github.com/sxpwx/obsidian-ai-assistant) | `sxpwx` | 自定义大模型接口地址与密钥，在笔记里完成续写、总结、翻译、润色和光标停留自动续写。 · 最后更新 2026-11 |
+| [DuoAI-Agent-hub](https://github.com/sxpwx/DuoAI-Agent-hub) | `sxpwx` | 侧边栏调用千问办公、Qoder、Claude Code、Codex、豆包等 Agent 操作笔记库，操作前分级确认。 · 最后更新 2026-11 |
 | [Tars](https://github.com/TarsLab/obsidian-tars) | `TarsLab` | 基于笔记标签和上下文，提供智能文本生成建议。 · 最后更新 2026-08 |
 | [Agent Terminal](https://github.com/VaalRL/obsidian-agent-terminal) | `VaalRL` | 在 Obsidian 内嵌真实终端运行 Claude Code 等 AI 编程助手，支持新会话、续接上次会话与跳过授权 · 最后更新 2026-12 |
 | [Vault Coach](https://github.com/Wanjin5508/vault-coach) | `Wanjin5508` | AI 学习助手：带引用的问答、语义检索、按笔记出练习题、学习地图与掌握度 · 最后更新 2026-11 |
@@ -252,6 +256,7 @@
 | [Chinese Notes](https://github.com/Frank998-dpf/plugin-zh-notes) | `Frank998-dpf` | 给已装插件补充中文别名、用途说明和个人备注，内置 6329 条离线译名 · 最后更新 2026-11 |
 | [Remember Settings Window](https://github.com/GitHub-Xzhi/obsidian-remember-settings-window) | `GitHub-Xzhi` | 记住并恢复【在独立窗口中打开设置】窗口的尺寸和位置。 · 最后更新 2026-08 |
 | [Files Cooker](https://github.com/ivaneye/obsidian-files-cooker) | `ivaneye` | 对库内文件进行批量操作和处理。 · 最后更新 2026-10 |
+| [Storage Cleanup](https://github.com/jiaoyingxing/storage-cleanup) | `jiaoyingxing` | 像手机存储空间一样查看仓库占用，按类目统计内容、插件数据与回收站大小，可清理大文件、0 字节文件与空文件夹。 · 最后更新 2026-11 |
 | [Bamboo Immortals](https://github.com/miaoziguan/obsidian-bamboo-immortals) | `miaoziguan` | 竹林修仙传：基于 OGAS 理念的中国风目标自动化管理 · 最后更新 2026-12 |
 | [China BRAT](https://github.com/notesynchelper/chinabrat) | `notesynchelper` | 粘贴插件仓库地址即可安装社区插件，面向国内网络环境提供镜像示例地址 · 最后更新 2026-08 |
 | [obsidian-i18n](https://github.com/obsidian-forged/i18n) | `obsidian-forged` | 一个帮助用户翻译其他插件界面的工具。 [BRAT] · 最后更新 2026-12 |
@@ -259,7 +264,7 @@
 | [Password Protection](https://github.com/qing3962/password-protection) | `qing3962` | 为指定的笔记或文件夹设置访问密码。 · 最后更新 2026-08 |
 | [SVG Sticker](https://github.com/rimpk901/obsidian-svg-sticker) | `rimpk901` | 给笔记、文件夹和 Make.md 空间贴上自定义 SVG 图标，可批量分配 · 最后更新 2026-11 |
 | [Bring to Front](https://github.com/rockbenben/bring-obsidian-to-front) | `rockbenben` | 后台出现弹窗或通知时自动把 Obsidian 窗口置顶 · 最后更新 2026-10 |
-| [Content Library Dashboard](https://github.com/sourit2001/content-library) | `sourit2001` | 给书、播客、网页剪辑与任意文件夹做液态玻璃风格看板首页，自动识别目录，主题包部分带环境音。 · 最后更新 2026-11 |
+| [Content Library Dashboard](https://github.com/sourit2001/content-library) | `sourit2001` | 给书、播客、网页剪辑与任意文件夹做液态玻璃风格看板首页，自动识别目录，主题包部分带环境音。 · 最后更新 2026-12 |
 
 ### 学术与写作
 
@@ -311,6 +316,7 @@
 | [Mermaid Standard](https://github.com/dmstory/obsidian-mermaid-standard) | `dmstory` | 接管 Obsidian 自研的 Pele 渲染引擎，改用官方 mermaid，使主题与外观配置重新生效。 · 最后更新 2026-11 |
 | [HTML Widget Embed](https://github.com/MrDongShan/obsidian-html-widget) | `MrDongShan` | 把库里的 .html 文件渲染成笔记中的可交互组件。 · 最后更新 2026-11 |
 | [Note Galaxy](https://github.com/remageht/note-galaxy) | `remageht` | 三维笔记关系图，笔记化作星体绕黑洞运转，带仪表盘与辉光特效，界面支持简体中文。 · 最后更新 2026-12 |
+| [Hover Bar](https://github.com/saltcoffee/hover-bar) | `saltcoffee` | 选中文字弹出轻量浮动工具栏，可调颜色、高亮与内链 · 最后更新 2026-12 |
 | [Chinese UI Translator](https://github.com/Tangerine-Cat888/chinese-ui-translator) | `Tangerine-Cat888` | 按需将插件界面汉化为简体中文，保存词典后离线应用，保留插件名称与原始文件。 · 最后更新 2026-12 |
 | [Family Tree Canvas](https://github.com/zyk-13/family-tree-canvas) | `zyk-13` | 在画布上手绘家谱：一行一代，不必为每个人建笔记 · 最后更新 2026-10 |
 

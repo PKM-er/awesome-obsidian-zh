@@ -503,6 +503,14 @@
     "zh_cjk": 3557,
     "desktop_only": false
   },
+  "Cwleng-2026/fieldnote-capture": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 419,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-21T05:50:37.683825+00:00"
+  },
   "Cyber-bike1949/LingXi1949": {
     "zh": "ui",
     "zh_evidence": "packages/obsidian-plugin/src/i18n/locales/zh-CN.ts",
@@ -1086,6 +1094,22 @@
     "stars": 0,
     "checked_at": "2026-12-07T08:21:51.137135+00:00",
     "desktop_only": false
+  },
+  "Hsisyphus/Review-Card": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 3682,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-21T05:50:37.548833+00:00"
+  },
+  "huahaimaker/bloomtype-obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 831,
+    "stars": 0,
+    "desktop_only": true,
+    "checked_at": "2026-12-21T05:50:37.612510+00:00"
   },
   "HuiStin2021/obsidian-chinese-smart-numbering": {
     "zh": "docs",
@@ -1919,6 +1943,14 @@
     "zh_cjk": 0,
     "desktop_only": true
   },
+  "Morning-Liu/kimidian": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 520,
+    "stars": 3,
+    "desktop_only": true,
+    "checked_at": "2026-12-21T05:50:37.721568+00:00"
+  },
   "Moxifeng11/novel-writer-ai": {
     "zh": "ui",
     "zh_evidence": "i18n/messages/zh-CN.ts",
@@ -2230,6 +2262,14 @@
     "stars": 2,
     "checked_at": "2026-12-07T08:21:52.862311+00:00",
     "desktop_only": true
+  },
+  "ozh3272674/obsidian-color-format": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 1774,
+    "stars": 0,
+    "desktop_only": true,
+    "checked_at": "2026-12-21T05:50:37.699231+00:00"
   },
   "Paipa03/obsidian-three-d-model-gallery": {
     "zh": "listed",
@@ -2654,6 +2694,14 @@
     "checked_at": "2026-12-07T02:43:14.195058+00:00",
     "zh_cjk": 711,
     "desktop_only": false
+  },
+  "Sleepless-cloud/obsidian-qingmo": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 1146,
+    "stars": 1,
+    "desktop_only": true,
+    "checked_at": "2026-12-21T05:50:37.631150+00:00"
   },
   "snailhome/obsidian-ijipu": {
     "zh": "docs",
@@ -3478,6 +3526,14 @@
     "checked_at": "2026-12-07T02:44:13.166459+00:00",
     "zh_cjk": 967,
     "desktop_only": false
+  },
+  "yys806/OB-Reader": {
+    "zh": "ui",
+    "zh_evidence": "src/i18n/locales/zh-TW.json",
+    "zh_cjk": 0,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-21T05:50:37.469172+00:00"
   },
   "Z-Mackintosh/playdown": {
     "zh": "listed",

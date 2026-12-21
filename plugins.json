@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:19:09+00:00",
+  "generated_at": "2026-12-21T05:50:38+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 454,
+    "plugins": 461,
     "categories": 12,
-    "zh_ui": 112,
-    "zh_docs": 333,
+    "zh_ui": 113,
+    "zh_docs": 339,
     "zh_listed": 9,
     "zh_unknown": 0,
-    "in_registry": 437,
-    "mobile_ready": 303,
-    "desktop_only": 148
+    "in_registry": 440,
+    "mobile_ready": 306,
+    "desktop_only": 152
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -39,20 +39,20 @@
   },
   "capability_counts": {
     "sync": 58,
-    "publish": 48,
-    "writing": 35,
+    "publish": 49,
+    "writing": 36,
     "knowledge": 74,
     "tasks": 62,
     "reading": 62,
-    "media": 64,
-    "ai": 71,
-    "ui": 137,
-    "editing": 104,
+    "media": 65,
+    "ai": 73,
+    "ui": 141,
+    "editing": 106,
     "canvas": 41,
     "search": 46,
     "chinese": 11,
     "learning": 19,
-    "data": 63,
+    "data": 64,
     "translation": 9,
     "security": 9,
     "dev": 16,
@@ -805,6 +805,27 @@
       "desktop_only": false
     },
     {
+      "name": "OneNote Like Navigator",
+      "repo": "KOFKINO/onenote-like-navigator",
+      "author": "KOFKINO",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "以 OneNote 风格浏览文件夹，左栏显示子目录右栏显示直属笔记，可直接管理真实文件。",
+      "capabilities": [
+        "knowledge",
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "onenote-like-navigator",
+      "desktop_only": false
+    },
+    {
       "name": "ReadEase",
       "repo": "LCPYM/readease-obsidian",
       "author": "LCPYM",
@@ -960,7 +981,7 @@
       "capabilities": [
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 8,
@@ -988,6 +1009,27 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "cm-chs-patch",
+      "desktop_only": false
+    },
+    {
+      "name": "Merged Table",
+      "repo": "Frecely/obsidian-merged-table",
+      "author": "Frecely",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "创建并编辑带合并单元格的表格，也能把已有普通 Markdown 表格转换成可合并表格。",
+      "capabilities": [
+        "editing",
+        "data"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "merged-table",
       "desktop_only": false
     },
     {
@@ -2119,8 +2161,8 @@
       "stars": 1375,
       "zh": "ui",
       "zh_evidence": "curated: 原生中文界面",
-      "in_registry": true,
-      "plugin_id": "obsidian-memos",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -2222,6 +2264,26 @@
       "zh_evidence": "README.zh.md",
       "in_registry": true,
       "plugin_id": "trade-journal",
+      "desktop_only": false
+    },
+    {
+      "name": "Diary Cards",
+      "repo": "YuunJiee/diary-cards",
+      "author": "YuunJiee",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "把每日笔记呈现成卡片，支持照片月历、心情记录与快速记录。",
+      "capabilities": [
+        "knowledge"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-TW.md",
+      "in_registry": true,
+      "plugin_id": "diary-cards",
       "desktop_only": false
     },
     {
@@ -2662,8 +2724,8 @@
       "stars": 13,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "pimate",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": true
     },
     {
@@ -2971,6 +3033,27 @@
       "in_registry": true,
       "plugin_id": "duoai-assistant",
       "desktop_only": false
+    },
+    {
+      "name": "DuoAI-Agent-hub",
+      "repo": "sxpwx/DuoAI-Agent-hub",
+      "author": "sxpwx",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "侧边栏调用千问办公、Qoder、Claude Code、Codex、豆包等 Agent 操作笔记库，操作前分级确认。",
+      "capabilities": [
+        "ai",
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "agent-hub",
+      "desktop_only": true
     },
     {
       "name": "Tars",
@@ -3972,6 +4055,26 @@
       "desktop_only": false
     },
     {
+      "name": "Storage Cleanup",
+      "repo": "jiaoyingxing/storage-cleanup",
+      "author": "jiaoyingxing",
+      "category": "效率与系统",
+      "tier": "listed",
+      "description": "像手机存储空间一样查看仓库占用，按类目统计内容、插件数据与回收站大小，可清理大文件、0 字节文件与空文件夹。",
+      "capabilities": [
+        "data"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh-cn.ts",
+      "in_registry": true,
+      "plugin_id": "storage-cleanup",
+      "desktop_only": false
+    },
+    {
       "name": "Bamboo Immortals",
       "repo": "miaoziguan/obsidian-bamboo-immortals",
       "author": "miaoziguan",
@@ -4126,7 +4229,7 @@
         "tasks",
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -4802,6 +4905,27 @@
       "desktop_only": false
     },
     {
+      "name": "Hover Bar",
+      "repo": "saltcoffee/hover-bar",
+      "author": "saltcoffee",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "选中文字弹出轻量浮动工具栏，可调颜色、高亮与内链",
+      "capabilities": [
+        "reading",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh-cn.ts",
+      "in_registry": true,
+      "plugin_id": "hover-bar",
+      "desktop_only": true
+    },
+    {
       "name": "Chinese UI Translator",
       "repo": "Tangerine-Cat888/chinese-ui-translator",
       "author": "Tangerine-Cat888",
@@ -4951,8 +5075,8 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "quark-note-sync",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -5587,6 +5711,26 @@
       "desktop_only": false
     },
     {
+      "name": "FieldNote",
+      "repo": "Cwleng-2026/fieldnote-capture",
+      "author": "Cwleng-2026",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "现场拍记：拍照/选图并把定位链接插入笔记 · Capture photos and insert location links at the cursor",
+      "capabilities": [
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "fieldnote-capture",
+      "desktop_only": false
+    },
+    {
       "name": "Language Leaf",
       "repo": "Cynthia2023XY/obsidian-language-leaf",
       "author": "Cynthia2023XY",
@@ -6033,27 +6177,6 @@
       "desktop_only": false
     },
     {
-      "name": "Merged Table",
-      "repo": "Frecely/obsidian-merged-table",
-      "author": "Frecely",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "创建并编辑带合并单元格的表格，也能把已有普通 Markdown 表格转换成可合并表格。",
-      "capabilities": [
-        "editing",
-        "data"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "merged-table",
-      "desktop_only": false
-    },
-    {
       "name": "Feishu Document Layout",
       "repo": "GasonW/feishu-document-layout",
       "author": "GasonW",
@@ -6476,6 +6599,50 @@
       "desktop_only": false
     },
     {
+      "name": "ReviewCard",
+      "repo": "Hsisyphus/Review-Card",
+      "author": "Hsisyphus",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "2. 下载 main.js、manifest.json、styles.css 三个附件。",
+      "capabilities": [
+        "media",
+        "ui",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "review-card",
+      "desktop_only": false
+    },
+    {
+      "name": "Bloomtype Publisher",
+      "repo": "huahaimaker/bloomtype-obsidian",
+      "author": "huahaimaker",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在 Obsidian 侧栏实时预览公众号排版，一键复制富文本到微信",
+      "capabilities": [
+        "publish",
+        "ui",
+        "editing"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "bloomtype-publisher",
+      "desktop_only": true
+    },
+    {
       "name": "Smart Chinese Numbering",
       "repo": "HuiStin2021/obsidian-chinese-smart-numbering",
       "author": "HuiStin2021",
@@ -6731,26 +6898,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "beautify",
-      "desktop_only": false
-    },
-    {
-      "name": "Storage Cleanup",
-      "repo": "jiaoyingxing/storage-cleanup",
-      "author": "jiaoyingxing",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "像手机存储空间一样查看仓库占用，按类目统计内容、插件数据与回收站大小，可清理大文件、0 字节文件与空文件夹。",
-      "capabilities": [
-        "data"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh-cn.ts",
-      "in_registry": true,
-      "plugin_id": "storage-cleanup",
       "desktop_only": false
     },
     {
@@ -7108,27 +7255,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "virtual-mount",
-      "desktop_only": false
-    },
-    {
-      "name": "OneNote Like Navigator",
-      "repo": "KOFKINO/onenote-like-navigator",
-      "author": "KOFKINO",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "以 OneNote 风格浏览文件夹，左栏显示子目录右栏显示直属笔记，可直接管理真实文件。",
-      "capabilities": [
-        "knowledge",
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "onenote-like-navigator",
       "desktop_only": false
     },
     {
@@ -7720,6 +7846,27 @@
       "desktop_only": false
     },
     {
+      "name": "Kimi Assistant",
+      "repo": "Morning-Liu/kimidian",
+      "author": "Morning-Liu",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在 Obsidian 右侧边栏嵌入 Kimi Code CLI，让 Kimi 直接成为你的笔记仓库 AI 协作者。",
+      "capabilities": [
+        "ai",
+        "ui"
+      ],
+      "updated": "2026-09",
+      "archived": false,
+      "stale": false,
+      "stars": 3,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "kimidian",
+      "desktop_only": true
+    },
+    {
       "name": "Novel Writer AI",
       "repo": "Moxifeng11/novel-writer-ai",
       "author": "Moxifeng11",
@@ -8078,6 +8225,28 @@
       "desktop_only": true
     },
     {
+      "name": "color-format",
+      "repo": "ozh3272674/obsidian-color-format",
+      "author": "ozh3272674",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "AI 一键排版与上色：智能整理选中段落或整篇，支持配色板、正文上色、标题等级，另含文档整理小助手.",
+      "capabilities": [
+        "writing",
+        "ai",
+        "editing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "color-format",
+      "desktop_only": true
+    },
+    {
       "name": "3D Model Gallery",
       "repo": "Paipa03/obsidian-three-d-model-gallery",
       "author": "Paipa03",
@@ -8179,8 +8348,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README.zh.md",
-      "in_registry": true,
-      "plugin_id": "lilium",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -8369,27 +8538,6 @@
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
       "plugin_id": "attachment-atlas",
-      "desktop_only": true
-    },
-    {
-      "name": "Hover Bar",
-      "repo": "saltcoffee/hover-bar",
-      "author": "saltcoffee",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "选中文字弹出轻量浮动工具栏，可调颜色、高亮与内链",
-      "capabilities": [
-        "reading",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh-cn.ts",
-      "in_registry": true,
-      "plugin_id": "hover-bar",
       "desktop_only": true
     },
     {
@@ -8622,6 +8770,24 @@
       "desktop_only": false
     },
     {
+      "name": "Qingmo",
+      "repo": "Sleepless-cloud/obsidian-qingmo",
+      "author": "Sleepless-cloud",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "让你的Obsidian笔记操作起来和飞书云文档一样",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "qingmo",
+      "desktop_only": true
+    },
+    {
       "name": "Excerpt Collector",
       "repo": "softlight0629/excerpt-collector",
       "author": "softlight0629",
@@ -8748,27 +8914,6 @@
       "desktop_only": false
     },
     {
-      "name": "DuoAI-Agent-hub",
-      "repo": "sxpwx/DuoAI-Agent-hub",
-      "author": "sxpwx",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "侧边栏调用千问办公、Qoder、Claude Code、Codex、豆包等 Agent 操作笔记库，操作前分级确认。",
-      "capabilities": [
-        "ai",
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "agent-hub",
-      "desktop_only": true
-    },
-    {
       "name": "Diff Sync (WebDAV)",
       "repo": "sylvaire/obsidian-diff-sync",
       "author": "sylvaire",
@@ -8884,7 +9029,7 @@
       "capabilities": [
         "reading"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 2,
@@ -9901,23 +10046,21 @@
       "desktop_only": false
     },
     {
-      "name": "Diary Cards",
-      "repo": "YuunJiee/diary-cards",
-      "author": "YuunJiee",
+      "name": "Shufang",
+      "repo": "yys806/OB-Reader",
+      "author": "yys806",
       "category": "新插件观察区",
       "tier": "observe",
-      "description": "把每日笔记呈现成卡片，支持照片月历、心情记录与快速记录。",
-      "capabilities": [
-        "knowledge"
-      ],
+      "description": "在 Obsidian 里读书、看电影：一个插件，两个页面。",
+      "capabilities": [],
       "updated": "2026-12",
       "archived": false,
       "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh-TW.md",
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/locales/zh-TW.json",
       "in_registry": true,
-      "plugin_id": "diary-cards",
+      "plugin_id": "shufang",
       "desktop_only": false
     },
     {
