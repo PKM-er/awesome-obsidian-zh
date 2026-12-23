@@ -1799,6 +1799,43 @@ class TestFreshnessFollowsRenames(unittest.TestCase):
         self.assertIn("https://github.com/guopenghui/obsidian-quiet-outline", text)
         self.assertIn("`guopenghui`", text)
 
+    def test_followed_rename_moves_the_row_to_its_sorted_place(self):
+        """The new owner can sort elsewhere in the table. The recheck sorts
+        every author table and reports each row it moves as drift (#56), so
+        the freshness pass has to leave both files in that order itself."""
+        with open(cp.README_PATH, "w", encoding="utf-8") as f:
+            f.write(
+                "## 原生中文插件\n\n"
+                "### 其他工具\n\n"
+                "| 插件 | 作者 | 核心功能 |\n| --- | --- | --- |\n"
+                "| [Alpha](https://github.com/aaa/alpha) | `aaa` | 甲 |\n"
+                "| [Middle](https://github.com/mmm/middle) | `mmm` | 乙 |\n\n"
+                "## 精选中文主题\n"
+            )
+        observe = os.path.join(self.tmp.name, cp.OBSERVE_PATH)
+        with open(observe, "w", encoding="utf-8") as f:
+            f.write(cp.append_rows_to_observe(cp.observe_doc_skeleton(), [
+                _observe_row(name="Gamma", repo="ccc/gamma", author="ccc"),
+                _observe_row(name="Delta", repo="nnn/delta", author="nnn"),
+            ]) + "\n")
+        renames = {"aaa/alpha": "zzz/alpha", "ccc/gamma": "yyy/gamma"}
+
+        def flags_for(repo, cutoff=None):
+            return {"archived": False, "stale": False, "ok": True,
+                    "last_update": "", "full_name": renames.get(repo, repo)}
+
+        with unittest.mock.patch.object(cp, "verify_api_auth"), \
+             unittest.mock.patch.object(cp, "get_repo_freshness", side_effect=flags_for):
+            cp.freshness_readme()
+        with open(cp.README_PATH, encoding="utf-8") as f:
+            readme = f.read()
+        with open(observe, encoding="utf-8") as f:
+            written = f.read()
+        self.assertLess(readme.index("github.com/mmm/middle"), readme.index("github.com/zzz/alpha"))
+        self.assertLess(written.index("github.com/nnn/delta"), written.index("github.com/yyy/gamma"))
+        self.assertEqual(cp.sort_plugin_tables_by_author(readme), readme)
+        self.assertEqual(cp.clean_observe_document(written), written)
+
 
 class TestObserveSummaryCount(unittest.TestCase):
     """The collapsed summary says how many rows are hidden, so a reader can

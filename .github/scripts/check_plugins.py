@@ -601,15 +601,21 @@ def validate_documents(readme_text, observe_text=None):
     return issues
 
 
-def clean_observe_document(text):
-    text = dedupe_plugin_rows(text)
-    text = clean_all_descriptions(text)
+def sort_observe_document(text):
+    """Sort OBSERVE.md's author tables. The file has no section markers of
+    its own, so it is wrapped in the README's for the sort and unwrapped."""
     wrapped = sort_plugin_tables_by_author(
         PLUGIN_SECTION_START + "\n\n" + normalize_observe_doc(text) + "\n" + PLUGIN_SECTION_END
     )
     start, end = plugin_section_bounds(wrapped)
     section = wrapped[start:end][len(PLUGIN_SECTION_START):].lstrip("\n")
     return normalize_observe_doc(section.rstrip() + "\n")
+
+
+def clean_observe_document(text):
+    text = dedupe_plugin_rows(text)
+    text = clean_all_descriptions(text)
+    return sort_observe_document(text)
 
 
 def cleanup_readme():
@@ -947,15 +953,20 @@ def freshness_readme():
             rewritten.append(line)
         return "".join(rewritten)
 
+    # A followed rename rewrites the author cell where the row stands, which
+    # can leave the row out of author order. The recheck's cleanup sorts every
+    # author table and reports each row it moves as drift (#56), so sort here
+    # as well; tables that are already in order come out unchanged.
     start, end = plugin_section_bounds(text)
+    readme_out = text[:start] + _rewrite_lines(text[start:end].splitlines(keepends=True)) + text[end:]
     with open(README_PATH, "w", encoding="utf-8") as f:
-        f.write(text[:start] + _rewrite_lines(text[start:end].splitlines(keepends=True)) + text[end:])
+        f.write(sort_plugin_tables_by_author(readme_out))
     if observe_text:
         wrapped = PLUGIN_SECTION_START + "\n\n" + normalize_observe_doc(observe_text) + "\n" + PLUGIN_SECTION_END
         ws, we = plugin_section_bounds(wrapped)
         observe_section = wrapped[ws:we][len(PLUGIN_SECTION_START):].lstrip("\n")
         observe_out = _rewrite_lines(observe_section.splitlines(keepends=True), label_prefix="observe ")
-        write_observe_text(normalize_observe_doc(observe_out.rstrip() + "\n"))
+        write_observe_text(sort_observe_document(observe_out.rstrip() + "\n"))
 
 
 def load_checked():
