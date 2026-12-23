@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T05:50:38+00:00",
+  "generated_at": "2026-12-23T06:08:36+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 461,
+    "plugins": 465,
     "categories": 12,
-    "zh_ui": 113,
-    "zh_docs": 339,
-    "zh_listed": 9,
+    "zh_ui": 112,
+    "zh_docs": 342,
+    "zh_listed": 11,
     "zh_unknown": 0,
-    "in_registry": 440,
-    "mobile_ready": 306,
-    "desktop_only": 152
+    "in_registry": 444,
+    "mobile_ready": 308,
+    "desktop_only": 154
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -40,23 +40,23 @@
   "capability_counts": {
     "sync": 58,
     "publish": 49,
-    "writing": 36,
-    "knowledge": 74,
-    "tasks": 62,
+    "writing": 37,
+    "knowledge": 75,
+    "tasks": 63,
     "reading": 62,
     "media": 65,
-    "ai": 73,
-    "ui": 141,
-    "editing": 106,
+    "ai": 74,
+    "ui": 142,
+    "editing": 107,
     "canvas": 41,
-    "search": 46,
+    "search": 47,
     "chinese": 11,
     "learning": 19,
     "data": 64,
     "translation": 9,
     "security": 9,
     "dev": 16,
-    "automation": 30,
+    "automation": 31,
     "fun": 5
   },
   "capability_keywords": {
@@ -652,7 +652,7 @@
       "capabilities": [
         "reading"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 5,
@@ -744,6 +744,28 @@
       "desktop_only": false
     },
     {
+      "name": "Beautify",
+      "repo": "jiangyugang/obsidian-beautify",
+      "author": "jiangyugang",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "让文件列表像 Notion：目录即页面、拖拽排序、彩色图标、按属性切换视图",
+      "capabilities": [
+        "knowledge",
+        "ui",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "beautify",
+      "desktop_only": false
+    },
+    {
       "name": "EzIndex",
       "repo": "jmedzen/ezindex",
       "author": "jmedzen",
@@ -802,6 +824,27 @@
       "zh_evidence": "src/locales/zh-CN.ts",
       "in_registry": true,
       "plugin_id": "super-table",
+      "desktop_only": false
+    },
+    {
+      "name": "Virtual Mount",
+      "repo": "ko-Ani/obsidian-virtual-mount",
+      "author": "ko-Ani",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "在文件列表中把真实文件夹或单篇笔记挂载成虚拟子目录，文件不复制不移动，同一文件可出现在多处",
+      "capabilities": [
+        "knowledge",
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "virtual-mount",
       "desktop_only": false
     },
     {
@@ -1072,8 +1115,8 @@
       "stars": 34,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "gogoga-table",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -1256,7 +1299,7 @@
       "capabilities": [
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 4,
@@ -1456,6 +1499,27 @@
       "desktop_only": false
     },
     {
+      "name": "Org Live",
+      "repo": "zzeitt/obsidian-org-live",
+      "author": "zzeitt",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "在 Obsidian 里编辑与阅读 Org-mode 文件，带实时预览与阅读视图",
+      "capabilities": [
+        "reading",
+        "ui"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "org-live",
+      "desktop_only": false
+    },
+    {
       "name": "Better Search Result Views",
       "repo": "1012-web/better-search-result-views",
       "author": "1012-web",
@@ -1529,7 +1593,7 @@
         "ui",
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -1549,7 +1613,7 @@
       "capabilities": [
         "media"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -1611,7 +1675,7 @@
         "knowledge",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 4,
@@ -2155,14 +2219,14 @@
       "capabilities": [
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1375,
       "zh": "ui",
       "zh_evidence": "curated: 原生中文界面",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "obsidian-memos",
       "desktop_only": false
     },
     {
@@ -2368,6 +2432,26 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "native-file-drag",
+      "desktop_only": true
+    },
+    {
+      "name": "Video Library",
+      "repo": "hotdog-box/obsidian-video-library",
+      "author": "hotdog-box",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "把 B 站、YouTube 与本地视频收进带封面的网格，按分类、标签和收藏整理",
+      "capabilities": [
+        "media"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 3,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "video-library",
       "desktop_only": true
     },
     {
@@ -2724,8 +2808,8 @@
       "stars": 13,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "pimate",
       "desktop_only": true
     },
     {
@@ -2824,7 +2908,7 @@
         "ai",
         "learning"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 9,
@@ -2857,6 +2941,27 @@
       "in_registry": true,
       "plugin_id": "chinese-plugin-market",
       "desktop_only": false
+    },
+    {
+      "name": "Kimi Assistant",
+      "repo": "Morning-Liu/kimidian",
+      "author": "Morning-Liu",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "在 Obsidian 右侧边栏嵌入 Kimi Code CLI，让 Kimi 直接成为你的笔记仓库 AI 协作者。",
+      "capabilities": [
+        "ai",
+        "ui"
+      ],
+      "updated": "2026-09",
+      "archived": false,
+      "stale": false,
+      "stars": 3,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "kimidian",
+      "desktop_only": true
     },
     {
       "name": "Better Canvas",
@@ -2915,7 +3020,7 @@
         "writing",
         "ai"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -3010,6 +3115,28 @@
       "zh_evidence": "curated: 原生中文界面",
       "in_registry": true,
       "plugin_id": "trans-hub-plugin-localizer",
+      "desktop_only": false
+    },
+    {
+      "name": "Note Agent",
+      "repo": "sigmalos/Note-Agent",
+      "author": "sigmalos",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "接入自有大模型，集侧边栏对话、仓库级 Agent、Diff 预览编辑、行内补全与本地语义检索。",
+      "capabilities": [
+        "ai",
+        "ui",
+        "search"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "note-agent",
       "desktop_only": false
     },
     {
@@ -3382,6 +3509,27 @@
       "desktop_only": true
     },
     {
+      "name": "AniLink",
+      "repo": "beimohai/AniLink-Obsidian",
+      "author": "beimohai",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "番剧检索、RSS 订阅下载、媒体播放与弹幕，支持 Bangumi 收藏、观看进度和评价同步。",
+      "capabilities": [
+        "sync",
+        "search"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 4,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "anilink",
+      "desktop_only": false
+    },
+    {
       "name": "MeshSync",
       "repo": "cimu233/obsidian-mesh-sync",
       "author": "cimu233",
@@ -3401,6 +3549,28 @@
       "in_registry": true,
       "plugin_id": "mesh-sync",
       "desktop_only": false
+    },
+    {
+      "name": "WeChat Reader",
+      "repo": "Cynthia2023XY/obsidian-wechat-reader",
+      "author": "Cynthia2023XY",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "订阅 RSS、Atom 和微信公众号，阅读、收藏并归档为 Markdown.",
+      "capabilities": [
+        "publish",
+        "reading",
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "wechat-reader",
+      "desktop_only": true
     },
     {
       "name": "Synology QuickSync",
@@ -3590,8 +3760,8 @@
       "stars": 39,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "wechat-inbox-sync",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": true
     },
     {
@@ -3646,7 +3816,7 @@
         "sync",
         "publish"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 8,
@@ -3674,6 +3844,29 @@
       "zh_evidence": "src/i18n/locales/zh.json",
       "in_registry": false,
       "plugin_id": "",
+      "desktop_only": false
+    },
+    {
+      "name": "Moye Notes",
+      "repo": "onecat-77/moye-notes-free",
+      "author": "onecat-77",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "在库内手写批注 PDF、创建手写笔记本，批注单独保存并能导出带标注的 PDF 副本。",
+      "capabilities": [
+        "sync",
+        "publish",
+        "reading",
+        "canvas"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "yinyue-moye",
       "desktop_only": false
     },
     {
@@ -3844,6 +4037,27 @@
       "in_registry": false,
       "plugin_id": "",
       "desktop_only": false
+    },
+    {
+      "name": "Feishu Wiki Sync Double",
+      "repo": "wsa0227/feishu-sync-double",
+      "author": "wsa0227",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "把飞书知识库的多层目录与单篇分享文档拉取到本地，支持多库管理与只读保护",
+      "capabilities": [
+        "sync",
+        "knowledge"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "feishu-sync-double",
+      "desktop_only": true
     },
     {
       "name": "Messager",
@@ -4339,7 +4553,7 @@
         "search",
         "automation"
       ],
-      "updated": "2026-09",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 15,
@@ -4949,6 +5163,26 @@
       "desktop_only": false
     },
     {
+      "name": "Bilingual Reader",
+      "repo": "zhouweico/obsidian-bilingual-reader",
+      "author": "zhouweico",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "把当前笔记译成指定语言并另存为新文件——原文一个字都不改。",
+      "capabilities": [
+        "reading"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "bilingual-reader",
+      "desktop_only": false
+    },
+    {
       "name": "Family Tree Canvas",
       "repo": "zyk-13/family-tree-canvas",
       "author": "zyk-13",
@@ -5061,22 +5295,22 @@
     },
     {
       "name": "Quark Note Sync",
-      "repo": "18030838922/quark-note-sync",
-      "author": "18030838922",
+      "repo": "Skyonesss/quark-note-sync",
+      "author": "Skyonesss",
       "category": "新插件观察区",
       "tier": "observe",
       "description": "通过夸克网盘在 Windows 与 Android 之间直接同步笔记，无需电脑中转或常驻辅助服务。",
       "capabilities": [
         "sync"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
-      "stars": 1,
+      "stars": 4,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "quark-note-sync",
       "desktop_only": false
     },
     {
@@ -5309,27 +5543,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "homebound-webdav",
-      "desktop_only": false
-    },
-    {
-      "name": "AniLink",
-      "repo": "beimohai/AniLink-Obsidian",
-      "author": "beimohai",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "番剧检索、RSS 订阅下载、媒体播放与弹幕，支持 Bangumi 收藏、观看进度和评价同步。",
-      "capabilities": [
-        "sync",
-        "search"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 4,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "anilink",
       "desktop_only": false
     },
     {
@@ -5641,8 +5854,8 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "clipmd-desktop-tools",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": true
     },
     {
@@ -5711,6 +5924,27 @@
       "desktop_only": false
     },
     {
+      "name": "Open in Morz",
+      "repo": "cumany/obsidian-open-in-morz",
+      "author": "cumany",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在 Obsidian 里一键用 Morz 打开当前笔记、整个库或任意文件夹：命令面板、文件右键、编辑器右键和",
+      "capabilities": [
+        "ui",
+        "automation"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "open-in-morz",
+      "desktop_only": true
+    },
+    {
       "name": "FieldNote",
       "repo": "Cwleng-2026/fieldnote-capture",
       "author": "Cwleng-2026",
@@ -5750,28 +5984,6 @@
       "zh_evidence": "src/lang/locale/zh-TW.ts",
       "in_registry": true,
       "plugin_id": "language-leaf",
-      "desktop_only": true
-    },
-    {
-      "name": "WeChat Reader",
-      "repo": "Cynthia2023XY/obsidian-wechat-reader",
-      "author": "Cynthia2023XY",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "订阅 RSS、Atom 和微信公众号，阅读、收藏并归档为 Markdown.",
-      "capabilities": [
-        "publish",
-        "reading",
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "wechat-reader",
       "desktop_only": true
     },
     {
@@ -6104,6 +6316,24 @@
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
       "plugin_id": "smarttask",
+      "desktop_only": false
+    },
+    {
+      "name": "Time Marker",
+      "repo": "Fengsy2007/obsidian-time-marker",
+      "author": "Fengsy2007",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "一键插入当前日期和时间标记，支持自定义格式与三种插入位置。",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "time-marker",
       "desktop_only": false
     },
     {
@@ -6561,26 +6791,6 @@
       "desktop_only": false
     },
     {
-      "name": "Video Library",
-      "repo": "hotdog-box/obsidian-video-library",
-      "author": "hotdog-box",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把 B 站、YouTube 与本地视频收进带封面的网格，按分类、标签和收藏整理",
-      "capabilities": [
-        "media"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 3,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "video-library",
-      "desktop_only": true
-    },
-    {
       "name": "Gameeer",
       "repo": "houjoe0829/obsidian-gameeer",
       "author": "houjoe0829",
@@ -6879,28 +7089,6 @@
       "desktop_only": false
     },
     {
-      "name": "Beautify",
-      "repo": "jiangyugang/obsidian-beautify",
-      "author": "jiangyugang",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "让文件列表像 Notion：目录即页面、拖拽排序、彩色图标、按属性切换视图",
-      "capabilities": [
-        "knowledge",
-        "ui",
-        "data"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "beautify",
-      "desktop_only": false
-    },
-    {
       "name": "CJK Emphasis Fix",
       "repo": "JiayuREN1127/cjk-emphasis-fix",
       "author": "JiayuREN1127",
@@ -6998,7 +7186,7 @@
         "canvas",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -7234,27 +7422,6 @@
       "zh_evidence": "README.zh.md",
       "in_registry": true,
       "plugin_id": "rakkan",
-      "desktop_only": false
-    },
-    {
-      "name": "Virtual Mount",
-      "repo": "ko-Ani/obsidian-virtual-mount",
-      "author": "ko-Ani",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在文件列表中把真实文件夹或单篇笔记挂载成虚拟子目录，文件不复制不移动，同一文件可出现在多处",
-      "capabilities": [
-        "knowledge",
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "virtual-mount",
       "desktop_only": false
     },
     {
@@ -7533,8 +7700,8 @@
     },
     {
       "name": "IntelliScroll",
-      "repo": "lmce72/intelliscroll",
-      "author": "lmce72",
+      "repo": "SliverWind-GinNoKaze/intelliscroll",
+      "author": "SliverWind-GinNoKaze",
       "category": "新插件观察区",
       "tier": "observe",
       "description": "按间隔重复把旧笔记重新推到你面前，像刷信息流一样",
@@ -7545,10 +7712,10 @@
       "archived": false,
       "stale": false,
       "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "curated: src/i18n/ 支持简体中文",
-      "in_registry": false,
-      "plugin_id": "",
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "intelliscroll",
       "desktop_only": false
     },
     {
@@ -7846,27 +8013,6 @@
       "desktop_only": false
     },
     {
-      "name": "Kimi Assistant",
-      "repo": "Morning-Liu/kimidian",
-      "author": "Morning-Liu",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在 Obsidian 右侧边栏嵌入 Kimi Code CLI，让 Kimi 直接成为你的笔记仓库 AI 协作者。",
-      "capabilities": [
-        "ai",
-        "ui"
-      ],
-      "updated": "2026-09",
-      "archived": false,
-      "stale": false,
-      "stars": 3,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "kimidian",
-      "desktop_only": true
-    },
-    {
       "name": "Novel Writer AI",
       "repo": "Moxifeng11/novel-writer-ai",
       "author": "Moxifeng11",
@@ -7944,7 +8090,7 @@
         "media",
         "ai"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8160,29 +8306,6 @@
       "desktop_only": true
     },
     {
-      "name": "Moye Notes",
-      "repo": "onecat-77/moye-notes-free",
-      "author": "onecat-77",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在库内手写批注 PDF、创建手写笔记本，批注单独保存并能导出带标注的 PDF 副本。",
-      "capabilities": [
-        "sync",
-        "publish",
-        "reading",
-        "canvas"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "yinyue-moye",
-      "desktop_only": false
-    },
-    {
       "name": "IMA Share Sync",
       "repo": "oooing/ima-share-sync",
       "author": "oooing",
@@ -8330,6 +8453,29 @@
       "in_registry": true,
       "plugin_id": "knowledge-base-manager",
       "desktop_only": true
+    },
+    {
+      "name": "KU Agent",
+      "repo": "qishangjh/ku-agent",
+      "author": "qishangjh",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "全能笔记助手 KU Agent：合并 RAG 引用问答、向量索引检索、笔记整理整合、多智能体 agentic 编辑与“拆解→确认→执行”任务编排。",
+      "capabilities": [
+        "knowledge",
+        "tasks",
+        "ai",
+        "search"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "ku-agent",
+      "desktop_only": false
     },
     {
       "name": "Lilium",
@@ -8530,7 +8676,7 @@
       "capabilities": [
         "media"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -8725,28 +8871,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "sun-home",
-      "desktop_only": false
-    },
-    {
-      "name": "Note Agent",
-      "repo": "sigmalos/Note-Agent",
-      "author": "sigmalos",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "接入自有大模型，集侧边栏对话、仓库级 Agent、Diff 预览编辑、行内补全与本地语义检索。",
-      "capabilities": [
-        "ai",
-        "ui",
-        "search"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "note-agent",
       "desktop_only": false
     },
     {
@@ -9133,7 +9257,7 @@
         "sync",
         "publish"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -9296,8 +9420,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "living-stone",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -9513,27 +9637,6 @@
       "desktop_only": false
     },
     {
-      "name": "Feishu Wiki Sync Double",
-      "repo": "wsa0227/feishu-sync-double",
-      "author": "wsa0227",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把飞书知识库的多层目录与单篇分享文档拉取到本地，支持多库管理与只读保护",
-      "capabilities": [
-        "sync",
-        "knowledge"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "feishu-sync-double",
-      "desktop_only": true
-    },
-    {
       "name": "Koalablog",
       "repo": "wzhzzmzzy/obsidian-koalablog",
       "author": "wzhzzmzzy",
@@ -9724,6 +9827,27 @@
       "in_registry": true,
       "plugin_id": "claude-style-enhance",
       "desktop_only": false
+    },
+    {
+      "name": "Foldable Content",
+      "repo": "y-Adrian/foldable-content",
+      "author": "y-Adrian",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "用同一套 details / summary 标签折叠正文与代码块中的长内容，让教程主线始终紧凑易读。",
+      "capabilities": [
+        "writing",
+        "editing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh.md",
+      "in_registry": true,
+      "plugin_id": "foldable-content",
+      "desktop_only": true
     },
     {
       "name": "Cpp-Input-Guard",
@@ -10168,26 +10292,6 @@
       "desktop_only": false
     },
     {
-      "name": "Bilingual Reader",
-      "repo": "zhouweico/obsidian-bilingual-reader",
-      "author": "zhouweico",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把当前笔记译成指定语言并另存为新文件——原文一个字都不改。",
-      "capabilities": [
-        "reading"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "bilingual-reader",
-      "desktop_only": false
-    },
-    {
       "name": "DocWen Assistant",
       "repo": "ZHYX91/obsidian-docwen-assistant",
       "author": "ZHYX91",
@@ -10247,27 +10351,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "folder-hush",
-      "desktop_only": false
-    },
-    {
-      "name": "Org Live",
-      "repo": "zzeitt/obsidian-org-live",
-      "author": "zzeitt",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在 Obsidian 里编辑与阅读 Org-mode 文件，带实时预览与阅读视图",
-      "capabilities": [
-        "reading",
-        "ui"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "org-live",
       "desktop_only": false
     }
   ]
