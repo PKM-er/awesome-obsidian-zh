@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:08:36+00:00",
+  "generated_at": "2026-12-25T06:10:03+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 465,
+    "plugins": 469,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 342,
+    "zh_docs": 346,
     "zh_listed": 11,
     "zh_unknown": 0,
-    "in_registry": 444,
-    "mobile_ready": 308,
+    "in_registry": 446,
+    "mobile_ready": 312,
     "desktop_only": 154
   },
   "capability_labels": {
@@ -42,17 +42,17 @@
     "publish": 49,
     "writing": 37,
     "knowledge": 75,
-    "tasks": 63,
-    "reading": 62,
+    "tasks": 64,
+    "reading": 63,
     "media": 65,
     "ai": 74,
     "ui": 142,
-    "editing": 107,
-    "canvas": 41,
+    "editing": 108,
+    "canvas": 42,
     "search": 47,
     "chinese": 11,
     "learning": 19,
-    "data": 64,
+    "data": 65,
     "translation": 9,
     "security": 9,
     "dev": 16,
@@ -1055,6 +1055,28 @@
       "desktop_only": false
     },
     {
+      "name": "LaTeX Super Converter",
+      "repo": "fqm1149/latex-super-converter",
+      "author": "fqm1149",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "一键把 AI 输出的不规范 LaTeX 改成可渲染写法，转换定界符并识别无定界符的裸公式，不动表格与代码块。",
+      "capabilities": [
+        "ai",
+        "editing",
+        "data"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "latex-super-converter",
+      "desktop_only": false
+    },
+    {
       "name": "Merged Table",
       "repo": "Frecely/obsidian-merged-table",
       "author": "Frecely",
@@ -1115,8 +1137,8 @@
       "stars": 34,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "gogoga-table",
       "desktop_only": false
     },
     {
@@ -1432,6 +1454,26 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "best-mermaid",
+      "desktop_only": true
+    },
+    {
+      "name": "Rich Property",
+      "repo": "SdKay/obsidian-rich-property",
+      "author": "SdKay",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "用下拉选择代替手动输入来编辑笔记属性，字段随笔记类型变化并标出违规值",
+      "capabilities": [
+        "data"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh.ts",
+      "in_registry": true,
+      "plugin_id": "rich-property",
       "desktop_only": true
     },
     {
@@ -1995,8 +2037,8 @@
       "stars": 0,
       "zh": "ui",
       "zh_evidence": "curated: src/strings.ts 支持简体中文",
-      "in_registry": true,
-      "plugin_id": "code-block-toolkit",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -2080,6 +2122,27 @@
       "zh_evidence": "README_zh-CN.md",
       "in_registry": true,
       "plugin_id": "easy-bookkeeping",
+      "desktop_only": false
+    },
+    {
+      "name": "Deck homepage",
+      "repo": "bigmanbaron/qingjian-home",
+      "author": "bigmanbaron",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "一个简洁的 Obsidian 自用首页：RSS 阅读、待办、每日瞬间、提醒、内容收集和快捷入口。",
+      "capabilities": [
+        "tasks",
+        "reading"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "deck-home",
       "desktop_only": false
     },
     {
@@ -2186,6 +2249,27 @@
       "zh_evidence": "src/i18n/locales/zh-CN.ts",
       "in_registry": true,
       "plugin_id": "calendar-panel",
+      "desktop_only": false
+    },
+    {
+      "name": "better-calender",
+      "repo": "nkyeah/better-calender",
+      "author": "nkyeah",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "在右侧栏显示月历，有日记的日期带圆点，点击日期即可打开或按自定义路径格式新建日记。",
+      "capabilities": [
+        "tasks",
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "curated: src/main.ts 原生中文界面",
+      "in_registry": true,
+      "plugin_id": "better-calender",
       "desktop_only": false
     },
     {
@@ -2328,6 +2412,27 @@
       "zh_evidence": "README.zh.md",
       "in_registry": true,
       "plugin_id": "trade-journal",
+      "desktop_only": false
+    },
+    {
+      "name": "Pulsewright",
+      "repo": "yhjes2019/pulsewright",
+      "author": "yhjes2019",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "本地知识脉冲：贡献分、年度热力图、知识地层、月相日历、年度画像、知识复盘、笔记地图、笔记洞察、分享卡。全部本地计算，无授权校验.",
+      "capabilities": [
+        "knowledge",
+        "tasks"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "pulsewright",
       "desktop_only": false
     },
     {
@@ -2586,6 +2691,29 @@
       "desktop_only": false
     },
     {
+      "name": "Noctilucent",
+      "repo": "sarahokra/noctilucent",
+      "author": "sarahokra",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "为 PDF、Office 与 Markdown 阅读视图提供自由高亮和批注卡片，批注以可移动便签贴近原文展开。",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "ui",
+        "editing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh-TW.js",
+      "in_registry": true,
+      "plugin_id": "noctilucent",
+      "desktop_only": true
+    },
+    {
       "name": "Pick Me",
       "repo": "sxinyuhoo/pickme",
       "author": "sxinyuhoo",
@@ -2822,7 +2950,7 @@
       "capabilities": [
         "ai"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -2831,6 +2959,29 @@
       "in_registry": true,
       "plugin_id": "vault-codex",
       "desktop_only": true
+    },
+    {
+      "name": "Nihong AI explaination",
+      "repo": "iikira/obsidian-nihong-ai-explain",
+      "author": "iikira",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "选中日语词句，生成 AI 讲解笔记、语法拆解、翻译、离线词典与朗读",
+      "capabilities": [
+        "reading",
+        "ai",
+        "learning",
+        "translation"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "nihong-ai-explain",
+      "desktop_only": false
     },
     {
       "name": "Agent Review",
@@ -3474,7 +3625,7 @@
         "reading",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1106,
@@ -3634,6 +3785,29 @@
       "zh_evidence": "src/i18n/zh-cn.json",
       "in_registry": true,
       "plugin_id": "wp-publisher",
+      "desktop_only": false
+    },
+    {
+      "name": "PDFmark",
+      "repo": "Johns18104/obsidian-pdfmark",
+      "author": "Johns18104",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "在库内阅读和批注 PDF，支持高亮、手写、形状和便签，批注可导出为 Markdown 笔记或写入 PDF。",
+      "capabilities": [
+        "publish",
+        "reading",
+        "editing",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "pdfmark",
       "desktop_only": false
     },
     {
@@ -4218,7 +4392,7 @@
         "knowledge",
         "chinese"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -4709,6 +4883,26 @@
       "desktop_only": false
     },
     {
+      "name": "Grove Reader",
+      "repo": "LLllCCC/grove-reader",
+      "author": "LLllCCC",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "支持多种电子书格式的阅读与划线批注，一键生成可回跳原文的笔记。",
+      "capabilities": [
+        "reading"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "grove-reader",
+      "desktop_only": false
+    },
+    {
       "name": "MarkMind",
       "repo": "MarkMindCkm/obsidian-markmind",
       "author": "MarkMindCkm",
@@ -5163,6 +5357,26 @@
       "desktop_only": false
     },
     {
+      "name": "Target Copy",
+      "repo": "tanjialin-labs/target-copy",
+      "author": "tanjialin-labs",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "按目标应用生成合适格式复制笔记：文档、Notion、Slack 等，本地转换不改原文。",
+      "capabilities": [
+        "editing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "target-copy",
+      "desktop_only": true
+    },
+    {
       "name": "Bilingual Reader",
       "repo": "zhouweico/obsidian-bilingual-reader",
       "author": "zhouweico",
@@ -5240,7 +5454,7 @@
         "ui",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -5292,26 +5506,6 @@
       "in_registry": true,
       "plugin_id": "html-export-preview",
       "desktop_only": true
-    },
-    {
-      "name": "Quark Note Sync",
-      "repo": "Skyonesss/quark-note-sync",
-      "author": "Skyonesss",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "通过夸克网盘在 Windows 与 Android 之间直接同步笔记，无需电脑中转或常驻辅助服务。",
-      "capabilities": [
-        "sync"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 4,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "quark-note-sync",
-      "desktop_only": false
     },
     {
       "name": "Inline Predict",
@@ -5524,6 +5718,26 @@
       "desktop_only": true
     },
     {
+      "name": "Better Folder Notes",
+      "repo": "asyuzual/obsidian-better-folder-notes",
+      "author": "asyuzual",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "把任意一篇笔记变成某个文件夹的目录页，可展开层级、拖动排序并就地新建文件。",
+      "capabilities": [
+        "knowledge"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "better-folder-notes",
+      "desktop_only": false
+    },
+    {
       "name": "Homebound WebDAV",
       "repo": "aurastywear3-netizen/homebound-webdav",
       "author": "aurastywear3-netizen",
@@ -5543,6 +5757,28 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "homebound-webdav",
+      "desktop_only": false
+    },
+    {
+      "name": "Daily Workbench",
+      "repo": "beaufang/daily-workbench",
+      "author": "beaufang",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "灵感散在便签里，待办堆在清单里，读完的书找不到批注——其实，它们本来就在同一天里。",
+      "capabilities": [
+        "tasks",
+        "reading",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "daily-workbench",
       "desktop_only": false
     },
     {
@@ -5606,27 +5842,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "berry-radio",
-      "desktop_only": false
-    },
-    {
-      "name": "Deck homepage",
-      "repo": "bigmanbaron/qingjian-home",
-      "author": "bigmanbaron",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "一个简洁的 Obsidian 自用首页：RSS 阅读、待办、每日瞬间、提醒、内容收集和快捷入口。",
-      "capabilities": [
-        "tasks",
-        "reading"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "deck-home",
       "desktop_only": false
     },
     {
@@ -6171,6 +6386,24 @@
       "desktop_only": false
     },
     {
+      "name": "Fleeting Notes Capture",
+      "repo": "duany2026/obsidian-fleeting-notes",
+      "author": "duany2026",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "快速记录闪念笔记，支持按月/周/年归档，支持手机端。",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "fleeting-notes-capture",
+      "desktop_only": false
+    },
+    {
       "name": "Important Days",
       "repo": "duany2026/important-days",
       "author": "duany2026",
@@ -6383,28 +6616,6 @@
       "in_registry": true,
       "plugin_id": "video-note-studio",
       "desktop_only": true
-    },
-    {
-      "name": "LaTeX Super Converter",
-      "repo": "fqm1149/latex-super-converter",
-      "author": "fqm1149",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "一键把 AI 输出的不规范 LaTeX 改成可渲染写法，转换定界符并识别无定界符的裸公式，不动表格与代码块。",
-      "capabilities": [
-        "ai",
-        "editing",
-        "data"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "latex-super-converter",
-      "desktop_only": false
     },
     {
       "name": "Feishu Document Layout",
@@ -6897,29 +7108,6 @@
       "desktop_only": true
     },
     {
-      "name": "Nihong AI explaination",
-      "repo": "iikira/obsidian-nihong-ai-explain",
-      "author": "iikira",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "选中日语词句，生成 AI 讲解笔记、语法拆解、翻译、离线词典与朗读",
-      "capabilities": [
-        "reading",
-        "ai",
-        "learning",
-        "translation"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "nihong-ai-explain",
-      "desktop_only": false
-    },
-    {
       "name": "Tuopan",
       "repo": "incredible404-rgb/tuopan",
       "author": "incredible404-rgb",
@@ -7153,29 +7341,6 @@
       "desktop_only": true
     },
     {
-      "name": "PDFmark",
-      "repo": "Johns18104/obsidian-pdfmark",
-      "author": "Johns18104",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在库内阅读和批注 PDF，支持高亮、手写、形状和便签，批注可导出为 Markdown 笔记或写入 PDF。",
-      "capabilities": [
-        "publish",
-        "reading",
-        "editing",
-        "canvas"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "pdfmark",
-      "desktop_only": false
-    },
-    {
       "name": "Canvas Joy",
       "repo": "joyitang/canvas-joy",
       "author": "joyitang",
@@ -7351,7 +7516,7 @@
       "capabilities": [
         "sync"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -7530,6 +7695,27 @@
       "desktop_only": true
     },
     {
+      "name": "Canvas Floating Editor",
+      "repo": "lambda23kimi/canvas-floating-editor",
+      "author": "lambda23kimi",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "English \\",
+      "capabilities": [
+        "editing",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-TW.md",
+      "in_registry": true,
+      "plugin_id": "canvas-floating-editor",
+      "desktop_only": false
+    },
+    {
       "name": "Post Publish",
       "repo": "Larryxu001/post-publish",
       "author": "Larryxu001",
@@ -7677,46 +7863,6 @@
       "in_registry": true,
       "plugin_id": "vault-content-sync",
       "desktop_only": true
-    },
-    {
-      "name": "Grove Reader",
-      "repo": "LLllCCC/grove-reader",
-      "author": "LLllCCC",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "支持多种电子书格式的阅读与划线批注，一键生成可回跳原文的笔记。",
-      "capabilities": [
-        "reading"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "grove-reader",
-      "desktop_only": false
-    },
-    {
-      "name": "IntelliScroll",
-      "repo": "SliverWind-GinNoKaze/intelliscroll",
-      "author": "SliverWind-GinNoKaze",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "按间隔重复把旧笔记重新推到你面前，像刷信息流一样",
-      "capabilities": [
-        "learning"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "listed",
-      "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "intelliscroll",
-      "desktop_only": false
     },
     {
       "name": "Pineapple English Listening",
@@ -7919,14 +8065,14 @@
         "tasks",
         "ui"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
       "zh": "listed",
       "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "logseq-style-tasks",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -7968,26 +8114,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "syncmedic",
-      "desktop_only": false
-    },
-    {
-      "name": "Better Folder Notes",
-      "repo": "menomemo/obsidian-better-folder-notes",
-      "author": "menomemo",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把任意一篇笔记变成某个文件夹的目录页，可展开层级、拖动排序并就地新建文件。",
-      "capabilities": [
-        "knowledge"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -8202,27 +8328,6 @@
       "zh_evidence": "src/i18n/zh.ts",
       "in_registry": true,
       "plugin_id": "astral-trek",
-      "desktop_only": false
-    },
-    {
-      "name": "better-calender",
-      "repo": "nkyeah/better-calender",
-      "author": "nkyeah",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在右侧栏显示月历，有日记的日期带圆点，点击日期即可打开或按自定义路径格式新建日记。",
-      "capabilities": [
-        "tasks",
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "curated: src/main.ts 原生中文界面",
-      "in_registry": true,
-      "plugin_id": "better-calender",
       "desktop_only": false
     },
     {
@@ -8455,6 +8560,24 @@
       "desktop_only": true
     },
     {
+      "name": "Zhinan Workbench",
+      "repo": "q602948620/zhinan-workbench",
+      "author": "q602948620",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "1. Smart Home Dashboard (现代化中文智能首页)",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "zhinan-workbench",
+      "desktop_only": false
+    },
+    {
       "name": "KU Agent",
       "repo": "qishangjh/ku-agent",
       "author": "qishangjh",
@@ -8556,8 +8679,8 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "deepseek-vault-agent",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -8768,29 +8891,6 @@
       "desktop_only": true
     },
     {
-      "name": "Noctilucent",
-      "repo": "sarahokra/noctilucent",
-      "author": "sarahokra",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "为 PDF、Office 与 Markdown 阅读视图提供自由高亮和批注卡片，批注以可移动便签贴近原文展开。",
-      "capabilities": [
-        "knowledge",
-        "reading",
-        "ui",
-        "editing"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh-TW.js",
-      "in_registry": true,
-      "plugin_id": "noctilucent",
-      "desktop_only": true
-    },
-    {
       "name": "MarkToGo",
       "repo": "scstc/mark-to-go",
       "author": "scstc",
@@ -8810,26 +8910,6 @@
       "zh_evidence": "src/locales/zh.ts",
       "in_registry": true,
       "plugin_id": "mark-to-go",
-      "desktop_only": true
-    },
-    {
-      "name": "Rich Property",
-      "repo": "SdKay/obsidian-rich-property",
-      "author": "SdKay",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "用下拉选择代替手动输入来编辑笔记属性，字段随笔记类型变化并标出违规值",
-      "capabilities": [
-        "data"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh.ts",
-      "in_registry": true,
-      "plugin_id": "rich-property",
       "desktop_only": true
     },
     {
@@ -8894,6 +8974,26 @@
       "desktop_only": false
     },
     {
+      "name": "Quark Note Sync",
+      "repo": "Skyonesss/quark-note-sync",
+      "author": "Skyonesss",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "通过夸克网盘在 Windows 与 Android 之间直接同步笔记，无需电脑中转或常驻辅助服务。",
+      "capabilities": [
+        "sync"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 4,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "quark-note-sync",
+      "desktop_only": false
+    },
+    {
       "name": "Qingmo",
       "repo": "Sleepless-cloud/obsidian-qingmo",
       "author": "Sleepless-cloud",
@@ -8910,6 +9010,26 @@
       "in_registry": true,
       "plugin_id": "qingmo",
       "desktop_only": true
+    },
+    {
+      "name": "IntelliScroll",
+      "repo": "SliverWind-GinNoKaze/intelliscroll",
+      "author": "SliverWind-GinNoKaze",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "按间隔重复把旧笔记重新推到你面前，像刷信息流一样",
+      "capabilities": [
+        "learning"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "listed",
+      "zh_evidence": "",
+      "in_registry": true,
+      "plugin_id": "intelliscroll",
+      "desktop_only": false
     },
     {
       "name": "Excerpt Collector",
@@ -9124,26 +9244,6 @@
       "desktop_only": false
     },
     {
-      "name": "Target Copy",
-      "repo": "tanjialin-labs/target-copy",
-      "author": "tanjialin-labs",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "按目标应用生成合适格式复制笔记：文档、Notion、Slack 等，本地转换不改原文。",
-      "capabilities": [
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "target-copy",
-      "desktop_only": true
-    },
-    {
       "name": "Study Time Statistics",
       "repo": "tanzy226/obsidian-study-time-statistics",
       "author": "tanzy226",
@@ -9284,8 +9384,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "postly-publisher",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -9420,8 +9520,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "living-stone",
       "desktop_only": false
     },
     {
@@ -9934,27 +10034,6 @@
       "desktop_only": false
     },
     {
-      "name": "Pulsewright",
-      "repo": "yhjes2019/pulsewright",
-      "author": "yhjes2019",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "本地知识脉冲：贡献分、年度热力图、知识地层、月相日历、年度画像、知识复盘、笔记地图、笔记洞察、分享卡。全部本地计算，无授权校验.",
-      "capabilities": [
-        "knowledge",
-        "tasks"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "pulsewright",
-      "desktop_only": false
-    },
-    {
       "name": "PDF Hover Translator",
       "repo": "yian201110/pdf-hover-translator",
       "author": "yian201110",
@@ -10227,8 +10306,8 @@
       "stars": 3,
       "zh": "docs",
       "zh_evidence": "README.zh-TW.md",
-      "in_registry": true,
-      "plugin_id": "vellum",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {

@@ -183,6 +183,14 @@
     "zh_cjk": 951,
     "desktop_only": false
   },
+  "asyuzual/obsidian-better-folder-notes": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-CN.md",
+    "zh_cjk": 629,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-25T06:10:02.911054+00:00"
+  },
   "aurastywear3-netizen/homebound-webdav": {
     "zh": "docs",
     "zh_evidence": "README 中文",
@@ -230,6 +238,14 @@
     "checked_at": "2026-12-07T02:42:55.051451+00:00",
     "zh_cjk": 0,
     "desktop_only": true
+  },
+  "beaufang/daily-workbench": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 3217,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-25T06:10:02.759385+00:00"
   },
   "beimohai/AniLink-Obsidian": {
     "zh": "docs",
@@ -638,6 +654,14 @@
     "checked_at": "2026-12-07T02:43:27.149381+00:00",
     "zh_cjk": 5809,
     "desktop_only": false
+  },
+  "duany2026/obsidian-fleeting-notes": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 3055,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-25T06:10:03.265615+00:00"
   },
   "duany2026/obsidian-monthly-tasks": {
     "zh": "docs",
@@ -1615,6 +1639,14 @@
     "zh_cjk": 3072,
     "desktop_only": true
   },
+  "lambda23kimi/canvas-floating-editor": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-TW.md",
+    "zh_cjk": 1247,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-25T06:10:02.814037+00:00"
+  },
   "Lapis0x0/obsidian-yolo": {
     "zh": "ui",
     "zh_evidence": "modules/learning/src/i18n/zh.ts",
@@ -1893,14 +1925,6 @@
     "stars": 0,
     "checked_at": "2026-12-07T02:43:47.974063+00:00",
     "zh_cjk": 2014,
-    "desktop_only": false
-  },
-  "menomemo/obsidian-better-folder-notes": {
-    "zh": "docs",
-    "zh_evidence": "README.zh-CN.md",
-    "stars": 0,
-    "checked_at": "2026-12-07T02:43:48.120123+00:00",
-    "zh_cjk": 629,
     "desktop_only": false
   },
   "miaoziguan/obsidian-bamboo-immortals": {
@@ -2358,6 +2382,14 @@
     "checked_at": "2026-12-07T02:43:52.607122+00:00",
     "zh_cjk": 3199,
     "desktop_only": true
+  },
+  "q602948620/zhinan-workbench": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 257,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-25T06:10:02.787258+00:00"
   },
   "Qihoo360/obsidian-yunpan-sync": {
     "zh": "docs",
