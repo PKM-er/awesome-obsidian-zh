@@ -482,7 +482,8 @@
     "Astro GitHub Publisher": "将笔记连同本地附件直接发布到 Astro 博客对应的 GitHub 仓库",
     "PDF Hover Translator": "悬停 PDF 段落即可实时翻译，支持原文与译文对照阅读",
     "ReadLens": "在 Obsidian 中辅助精读英文：选中文本弹出词句卡片，提供重点词汇与解析",
-    "Five-Year Folio": "以类似手账五年日记的方式在同页对照浏览和编辑历年同日笔记"
+    "Five-Year Folio": "以类似手账五年日记的方式在同页对照浏览和编辑历年同日笔记",
+    "See the Forest Atlas": "将本地库生成知识星图：导出带头像与大节点标题的个人知识名片，或玩两款星图小游戏偶遇旧笔记，纯本地"
   },
   "sections": {
     "obsidian-i18n": "效率与系统",
