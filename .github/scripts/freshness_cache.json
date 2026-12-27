@@ -6512,10 +6512,10 @@
   "allenplay1124/OM-Dashboard": {
     "archived": false,
     "stale": false,
-    "last_update": "2026-12-09T09:26:53Z",
+    "last_update": "2026-12-20T08:40:33Z",
     "ok": true,
     "full_name": "allenplay1124/OM-Dashboard",
-    "checked_at": "2026-12-19T05:19:08.848735+00:00"
+    "checked_at": "2026-12-27T05:53:17.944375+00:00"
   },
   "Airmour/Markmap-Obsidian": {
     "archived": false,
@@ -7588,5 +7588,61 @@
     "ok": true,
     "full_name": "Skyonesss/quark-note-sync",
     "checked_at": "2026-12-25T06:09:58.346221+00:00"
+  },
+  "timikays/mindword-obsidian-plugin": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-26T14:11:20Z",
+    "ok": true,
+    "full_name": "TimiKays/mindword-obsidian-plugin",
+    "checked_at": "2026-12-27T05:53:17.345934+00:00"
+  },
+  "wangjianhui2003/obsidian-expand-sidebars-outward": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-25T05:48:15Z",
+    "ok": true,
+    "full_name": "Wangjianhui2003/obsidian-expand-sidebars-outward",
+    "checked_at": "2026-12-27T05:53:17.544112+00:00"
+  },
+  "vinvinvin444/A-Life-Archive-Releases": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-27T01:15:32Z",
+    "ok": true,
+    "full_name": "VinVinVin444/A-Life-Archive-Releases",
+    "checked_at": "2026-12-27T05:53:17.628246+00:00"
+  },
+  "vinvinvin444/A-Personal-Records-Releases": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-27T01:28:15Z",
+    "ok": true,
+    "full_name": "VinVinVin444/A-Personal-Records-Releases",
+    "checked_at": "2026-12-27T05:53:17.684937+00:00"
+  },
+  "vinvinvin444/A-Diary-Habits-Releases": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-27T01:10:37Z",
+    "ok": true,
+    "full_name": "VinVinVin444/A-Diary-Habits-Releases",
+    "checked_at": "2026-12-27T05:53:17.752323+00:00"
+  },
+  "averwyn/obsidian-panbridge": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-12-25T09:39:35Z",
+    "ok": true,
+    "full_name": "averwyn/obsidian-panbridge",
+    "checked_at": "2026-12-27T05:53:17.764017+00:00"
+  },
+  "asyuzual/obsidian-better-folder-notes": {
+    "archived": false,
+    "stale": false,
+    "last_update": "2026-11-19T16:09:49Z",
+    "ok": true,
+    "full_name": "asyuzual/obsidian-better-folder-notes",
+    "checked_at": "2026-12-27T05:53:17.849458+00:00"
   }
 }

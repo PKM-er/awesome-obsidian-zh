@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:10:03+00:00",
+  "generated_at": "2026-12-27T05:53:19+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 469,
+    "plugins": 475,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 346,
+    "zh_docs": 352,
     "zh_listed": 11,
     "zh_unknown": 0,
-    "in_registry": 446,
-    "mobile_ready": 312,
-    "desktop_only": 154
+    "in_registry": 455,
+    "mobile_ready": 316,
+    "desktop_only": 156
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -38,26 +38,26 @@
     "fun": "趣味娱乐"
   },
   "capability_counts": {
-    "sync": 58,
+    "sync": 59,
     "publish": 49,
     "writing": 37,
     "knowledge": 75,
-    "tasks": 64,
+    "tasks": 65,
     "reading": 63,
-    "media": 65,
+    "media": 66,
     "ai": 74,
-    "ui": 142,
-    "editing": 108,
-    "canvas": 42,
+    "ui": 144,
+    "editing": 110,
+    "canvas": 43,
     "search": 47,
     "chinese": 11,
     "learning": 19,
-    "data": 65,
+    "data": 67,
     "translation": 9,
     "security": 9,
     "dev": 16,
-    "automation": 31,
-    "fun": 5
+    "automation": 32,
+    "fun": 6
   },
   "capability_keywords": {
     "sync": {
@@ -1142,6 +1142,27 @@
       "desktop_only": false
     },
     {
+      "name": "CJK Emphasis Fix",
+      "repo": "JiayuREN1127/cjk-emphasis-fix",
+      "author": "JiayuREN1127",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "修复实时预览中加粗、斜体紧邻中日韩标点时被显示成星号的问题",
+      "capabilities": [
+        "editing",
+        "chinese"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README_CN.md",
+      "in_registry": true,
+      "plugin_id": "cjk-emphasis-fix",
+      "desktop_only": false
+    },
+    {
       "name": "HomePulse",
       "repo": "jukkau/HomePulse",
       "author": "jukkau",
@@ -2037,8 +2058,8 @@
       "stars": 0,
       "zh": "ui",
       "zh_evidence": "curated: src/strings.ts 支持简体中文",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "code-block-toolkit",
       "desktop_only": false
     },
     {
@@ -2249,6 +2270,30 @@
       "zh_evidence": "src/i18n/locales/zh-CN.ts",
       "in_registry": true,
       "plugin_id": "calendar-panel",
+      "desktop_only": false
+    },
+    {
+      "name": "Astra",
+      "repo": "nightfall-yl/obsidian-astra",
+      "author": "nightfall-yl",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "把速记、任务、项目看板、日历和写作统计收进一页仪表盘，另带全文搜索与 OneDrive 同步",
+      "capabilities": [
+        "sync",
+        "writing",
+        "tasks",
+        "search",
+        "data"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh.ts",
+      "in_registry": true,
+      "plugin_id": "astral-trek",
       "desktop_only": false
     },
     {
@@ -2537,6 +2582,33 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "native-file-drag",
+      "desktop_only": true
+    },
+    {
+      "name": "Video Note Studio",
+      "repo": "FlowerSea111222/obsidian-video-note-studio",
+      "author": "FlowerSea111222",
+      "category": "多媒体与附件",
+      "tier": "listed",
+      "description": "独立播放器窗口播放链接/本地视频；B站、抖音、公众号、网盘、网页贴链接转笔记；时间戳、AI 摘要、翻译、OCR、Canvas 拆解、拆书、使用习惯记录。",
+      "capabilities": [
+        "sync",
+        "publish",
+        "tasks",
+        "media",
+        "ai",
+        "ui",
+        "canvas",
+        "translation"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "video-note-studio",
       "desktop_only": true
     },
     {
@@ -3005,6 +3077,26 @@
       "desktop_only": false
     },
     {
+      "name": "Visual Agent Map",
+      "repo": "kevcltsai/visual-agent-map",
+      "author": "kevcltsai",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "用可视化研究导图与 AI 协作拆解和探索复杂问题。",
+      "capabilities": [
+        "ai"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 4,
+      "zh": "ui",
+      "zh_evidence": "i18n/zh-CN.ts",
+      "in_registry": true,
+      "plugin_id": "visual-agent-map",
+      "desktop_only": true
+    },
+    {
       "name": "DeepSeek Chat",
       "repo": "KivenBig/obsidian-deepseek-chat",
       "author": "KivenBig",
@@ -3459,6 +3551,29 @@
       "in_registry": true,
       "plugin_id": "ai-vault-assistant",
       "desktop_only": true
+    },
+    {
+      "name": "IStart-Note-AI",
+      "repo": "yan-istart/IStart-Note-AI-Plugin",
+      "author": "yan-istart",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "AI 知识管理与写作助手，支持在 Obsidian 内对话检索库内笔记并辅助整理内容。",
+      "capabilities": [
+        "writing",
+        "knowledge",
+        "ai",
+        "search"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "istart-note-ai",
+      "desktop_only": false
     },
     {
       "name": "Vault Agent",
@@ -4087,6 +4202,27 @@
       "desktop_only": false
     },
     {
+      "name": "QYY Baidu Sync",
+      "repo": "QYY542/qyy-baidu-sync",
+      "author": "QYY542",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "通过百度网盘增量同步笔记和附件，保留冲突版本并记录待同步改动.",
+      "capabilities": [
+        "sync",
+        "media"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "qyy-baidu-sync",
+      "desktop_only": false
+    },
+    {
       "name": "Dinox Sync",
       "repo": "ryzencool/dinox-sync",
       "author": "ryzencool",
@@ -4172,6 +4308,26 @@
       "desktop_only": true
     },
     {
+      "name": "Quark Note Sync",
+      "repo": "Skyonesss/quark-note-sync",
+      "author": "Skyonesss",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "通过夸克网盘在 Windows 与 Android 之间直接同步笔记，无需电脑中转或常驻辅助服务。",
+      "capabilities": [
+        "sync"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 4,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "quark-note-sync",
+      "desktop_only": false
+    },
+    {
       "name": "LiveSync",
       "repo": "vrtmrz/obsidian-livesync",
       "author": "vrtmrz",
@@ -4251,6 +4407,26 @@
       "zh_evidence": "curated: src/lang.ts 支持中文",
       "in_registry": true,
       "plugin_id": "messager",
+      "desktop_only": false
+    },
+    {
+      "name": "bz bill",
+      "repo": "yeshimei/bz-bill",
+      "author": "yeshimei",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "把支付宝、微信和银行流水导入 Obsidian，自动查重归类，并用 AI 复核与解答。",
+      "capabilities": [
+        "ai"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 2,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh.ts",
+      "in_registry": true,
+      "plugin_id": "bz-bill",
       "desktop_only": false
     },
     {
@@ -4838,6 +5014,27 @@
       "in_registry": true,
       "plugin_id": "mindcanvas",
       "desktop_only": false
+    },
+    {
+      "name": "Canvas Joy",
+      "repo": "joyitang/canvas-joy",
+      "author": "joyitang",
+      "category": "思维导图与阅读",
+      "tier": "listed",
+      "description": "在原生 Canvas 上提供 Heptabase 风格的笔记卡、分区、思维导图、聚焦模式与画布内搜索。",
+      "capabilities": [
+        "canvas",
+        "search"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "canvas-joy",
+      "desktop_only": true
     },
     {
       "name": "Advanced Mindmap",
@@ -5760,6 +5957,27 @@
       "desktop_only": false
     },
     {
+      "name": "PanBridge for Baidu Netdisk",
+      "repo": "averwyn/obsidian-panbridge",
+      "author": "averwyn",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "用已有的百度网盘空间同步 Obsidian 笔记和附件。电脑和手机能双向编辑，也可以让电脑只上传、平板只下载。",
+      "capabilities": [
+        "sync",
+        "media"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "docs/README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "panbridge",
+      "desktop_only": false
+    },
+    {
       "name": "Daily Workbench",
       "repo": "beaufang/daily-workbench",
       "author": "beaufang",
@@ -6591,33 +6809,6 @@
       "desktop_only": true
     },
     {
-      "name": "Video Note Studio",
-      "repo": "FlowerSea111222/obsidian-video-note-studio",
-      "author": "FlowerSea111222",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "独立播放器窗口播放链接/本地视频；B站、抖音、公众号、网盘、网页贴链接转笔记；时间戳、AI 摘要、翻译、OCR、Canvas 拆解、拆书、使用习惯记录。",
-      "capabilities": [
-        "sync",
-        "publish",
-        "tasks",
-        "media",
-        "ai",
-        "ui",
-        "canvas",
-        "translation"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "video-note-studio",
-      "desktop_only": true
-    },
-    {
       "name": "Feishu Document Layout",
       "repo": "GasonW/feishu-document-layout",
       "author": "GasonW",
@@ -7277,27 +7468,6 @@
       "desktop_only": false
     },
     {
-      "name": "CJK Emphasis Fix",
-      "repo": "JiayuREN1127/cjk-emphasis-fix",
-      "author": "JiayuREN1127",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "修复实时预览中加粗、斜体紧邻中日韩标点时被显示成星号的问题",
-      "capabilities": [
-        "editing",
-        "chinese"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README_CN.md",
-      "in_registry": true,
-      "plugin_id": "cjk-emphasis-fix",
-      "desktop_only": false
-    },
-    {
       "name": "Octavo Toolbar",
       "repo": "jiuxianzai/obsidian-octavo-toolbar",
       "author": "jiuxianzai",
@@ -7338,27 +7508,6 @@
       "zh_evidence": "README_zh.md",
       "in_registry": true,
       "plugin_id": "quiet-kanban",
-      "desktop_only": true
-    },
-    {
-      "name": "Canvas Joy",
-      "repo": "joyitang/canvas-joy",
-      "author": "joyitang",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在原生 Canvas 上提供 Heptabase 风格的笔记卡、分区、思维导图、聚焦模式与画布内搜索。",
-      "capabilities": [
-        "canvas",
-        "search"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "canvas-joy",
       "desktop_only": true
     },
     {
@@ -7464,26 +7613,6 @@
       "in_registry": true,
       "plugin_id": "pinyin-companion",
       "desktop_only": false
-    },
-    {
-      "name": "Visual Agent Map",
-      "repo": "kevcltsai/visual-agent-map",
-      "author": "kevcltsai",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "用可视化研究导图与 AI 协作拆解和探索复杂问题。",
-      "capabilities": [
-        "ai"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 4,
-      "zh": "ui",
-      "zh_evidence": "i18n/zh-CN.ts",
-      "in_registry": true,
-      "plugin_id": "visual-agent-map",
-      "desktop_only": true
     },
     {
       "name": "Hover Image",
@@ -8071,8 +8200,8 @@
       "stars": 0,
       "zh": "listed",
       "zh_evidence": "",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "logseq-style-tasks",
       "desktop_only": false
     },
     {
@@ -8304,30 +8433,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "pin-indicator",
-      "desktop_only": false
-    },
-    {
-      "name": "Astra",
-      "repo": "nightfall-yl/obsidian-astra",
-      "author": "nightfall-yl",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把速记、任务、项目看板、日历和写作统计收进一页仪表盘，另带全文搜索与 OneDrive 同步",
-      "capabilities": [
-        "sync",
-        "writing",
-        "tasks",
-        "search",
-        "data"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh.ts",
-      "in_registry": true,
-      "plugin_id": "astral-trek",
       "desktop_only": false
     },
     {
@@ -8642,27 +8747,6 @@
       "desktop_only": false
     },
     {
-      "name": "QYY Baidu Sync",
-      "repo": "QYY542/qyy-baidu-sync",
-      "author": "QYY542",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "通过百度网盘增量同步笔记和附件，保留冲突版本并记录待同步改动.",
-      "capabilities": [
-        "sync",
-        "media"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "qyy-baidu-sync",
-      "desktop_only": false
-    },
-    {
       "name": "DeepSeek Vault Agent",
       "repo": "raf-159357/deepseek-vault-agent",
       "author": "raf-159357",
@@ -8679,8 +8763,8 @@
       "stars": 1,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "deepseek-vault-agent",
       "desktop_only": false
     },
     {
@@ -8971,26 +9055,6 @@
       "zh_evidence": "README.zh-CN.md",
       "in_registry": true,
       "plugin_id": "plan-to-day",
-      "desktop_only": false
-    },
-    {
-      "name": "Quark Note Sync",
-      "repo": "Skyonesss/quark-note-sync",
-      "author": "Skyonesss",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "通过夸克网盘在 Windows 与 Android 之间直接同步笔记，无需电脑中转或常驻辅助服务。",
-      "capabilities": [
-        "sync"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 4,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "quark-note-sync",
       "desktop_only": false
     },
     {
@@ -9305,6 +9369,27 @@
       "desktop_only": false
     },
     {
+      "name": "MindWord Mindmap",
+      "repo": "TimiKays/mindword-obsidian-plugin",
+      "author": "TimiKays",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在当前 Markdown 笔记中查看并编辑思维导图，改动实时写回同一份笔记。",
+      "capabilities": [
+        "editing",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "mindword-mindmap",
+      "desktop_only": false
+    },
+    {
       "name": "External Vault",
       "repo": "tmdt5217/external-vault",
       "author": "tmdt5217",
@@ -9547,6 +9632,68 @@
       "desktop_only": false
     },
     {
+      "name": "A-Diary-Habits",
+      "repo": "VinVinVin444/A-Diary-Habits-Releases",
+      "author": "VinVinVin444",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "把习惯打卡、日记记录、话题标签与每日复盘集中在一个 Obsidian 主页中的个人记录插件。",
+      "capabilities": [
+        "tasks"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "a-diary-habits",
+      "desktop_only": false
+    },
+    {
+      "name": "A-Life-Archive",
+      "repo": "VinVinVin444/A-Life-Archive-Releases",
+      "author": "VinVinVin444",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "个人作品与人生档案管理工作台，在一个界面中集中整理书籍、电影、音乐、旅行、游戏、自定义作品、章节资料、统计与时间轴。",
+      "capabilities": [
+        "ui",
+        "data",
+        "fun"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "a-life-archive",
+      "desktop_only": true
+    },
+    {
+      "name": "A-Personal-Records",
+      "repo": "VinVinVin444/A-Personal-Records-Releases",
+      "author": "VinVinVin444",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "用于管理个人记录、物品、关系、账单与数据画板的 Obsidian 插件。",
+      "capabilities": [
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "a-personal-records",
+      "desktop_only": false
+    },
+    {
       "name": "Tabularium",
       "repo": "Violaria/Tabularium-Obsidian",
       "author": "Violaria",
@@ -9649,6 +9796,28 @@
       "zh_evidence": "README.zh.md",
       "in_registry": true,
       "plugin_id": "four-layer-todo",
+      "desktop_only": true
+    },
+    {
+      "name": "Expand Sidebars Outward",
+      "repo": "Wangjianhui2003/obsidian-expand-sidebars-outward",
+      "author": "Wangjianhui2003",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在桌面版主窗口中退出最大化或全屏，给窗口两侧留一些空间。照常使用侧栏按钮、命令或快捷键即可，无需配置。",
+      "capabilities": [
+        "ui",
+        "editing",
+        "automation"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "expand-sidebars-outward",
       "desktop_only": true
     },
     {
@@ -9970,29 +10139,6 @@
       "desktop_only": false
     },
     {
-      "name": "IStart-Note-AI",
-      "repo": "yan-istart/IStart-Note-AI-Plugin",
-      "author": "yan-istart",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "AI 知识管理与写作助手，支持在 Obsidian 内对话检索库内笔记并辅助整理内容。",
-      "capabilities": [
-        "writing",
-        "knowledge",
-        "ai",
-        "search"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "istart-note-ai",
-      "desktop_only": false
-    },
-    {
       "name": "Vault Force Sync",
       "repo": "yanqingwang/github-vault-force-sync",
       "author": "yanqingwang",
@@ -10012,26 +10158,6 @@
       "in_registry": true,
       "plugin_id": "vault-force-sync",
       "desktop_only": true
-    },
-    {
-      "name": "bz bill",
-      "repo": "yeshimei/bz-bill",
-      "author": "yeshimei",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把支付宝、微信和银行流水导入 Obsidian，自动查重归类，并用 AI 复核与解答。",
-      "capabilities": [
-        "ai"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 2,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh.ts",
-      "in_registry": true,
-      "plugin_id": "bz-bill",
-      "desktop_only": false
     },
     {
       "name": "PDF Hover Translator",

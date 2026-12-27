@@ -207,6 +207,14 @@
     "zh_cjk": 1401,
     "desktop_only": false
   },
+  "averwyn/obsidian-panbridge": {
+    "zh": "docs",
+    "zh_evidence": "docs/README.zh-CN.md",
+    "zh_cjk": 3446,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-27T05:53:18.880809+00:00"
+  },
   "Awen-9/obsidian-mindtree": {
     "zh": "docs",
     "zh_evidence": "README.zh-CN.md",
@@ -2983,6 +2991,14 @@
     "zh_cjk": 4,
     "desktop_only": false
   },
+  "TimiKays/mindword-obsidian-plugin": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 409,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-27T05:53:18.856521+00:00"
+  },
   "tingke/obsidian-any-viewer": {
     "zh": "docs",
     "zh_evidence": "README.zh.md",
@@ -3103,6 +3119,14 @@
     "desktop_only": false,
     "checked_at": "2026-12-07T10:54:35.516419+00:00"
   },
+  "VinVinVin444/A-Diary-Habits-Releases": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 565,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-27T05:53:18.769417+00:00"
+  },
   "VinVinVin444/A-Home-Releases": {
     "zh": "docs",
     "zh_evidence": "README 中文",
@@ -3110,6 +3134,22 @@
     "checked_at": "2026-12-07T02:42:53.593936+00:00",
     "zh_cjk": 623,
     "desktop_only": false
+  },
+  "VinVinVin444/A-Life-Archive-Releases": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 1136,
+    "stars": 1,
+    "desktop_only": true,
+    "checked_at": "2026-12-27T05:53:18.789367+00:00"
+  },
+  "VinVinVin444/A-Personal-Records-Releases": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 883,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-27T05:53:18.754708+00:00"
   },
   "Violaria/Tabularium-Obsidian": {
     "zh": "docs",
@@ -3166,6 +3206,14 @@
     "checked_at": "2026-12-07T02:43:06.330094+00:00",
     "zh_cjk": 1868,
     "desktop_only": false
+  },
+  "Wangjianhui2003/obsidian-expand-sidebars-outward": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 581,
+    "stars": 1,
+    "desktop_only": true,
+    "checked_at": "2026-12-27T05:53:18.765952+00:00"
   },
   "wangxiaoqian2042/trade-journal": {
     "zh": "docs",
