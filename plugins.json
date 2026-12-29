@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T05:53:19+00:00",
+  "generated_at": "2026-12-29T07:17:35+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 475,
+    "plugins": 477,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 352,
+    "zh_docs": 354,
     "zh_listed": 11,
     "zh_unknown": 0,
-    "in_registry": 455,
-    "mobile_ready": 316,
+    "in_registry": 458,
+    "mobile_ready": 318,
     "desktop_only": 156
   },
   "capability_labels": {
@@ -38,7 +38,7 @@
     "fun": "趣味娱乐"
   },
   "capability_counts": {
-    "sync": 59,
+    "sync": 60,
     "publish": 49,
     "writing": 37,
     "knowledge": 75,
@@ -46,7 +46,7 @@
     "reading": 63,
     "media": 66,
     "ai": 74,
-    "ui": 144,
+    "ui": 145,
     "editing": 110,
     "canvas": 43,
     "search": 47,
@@ -56,7 +56,7 @@
     "translation": 9,
     "security": 9,
     "dev": 16,
-    "automation": 32,
+    "automation": 33,
     "fun": 6
   },
   "capability_keywords": {
@@ -684,6 +684,26 @@
       "desktop_only": false
     },
     {
+      "name": "PDF Preview Print",
+      "repo": "H9-G/pdf-preview-print",
+      "author": "H9-G",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "把笔记按 PDF 页面预览后保存或打印，可选纸张、行号与黑白，保留原有空行",
+      "capabilities": [
+        "publish"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "docs/README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "pdf-preview-print",
+      "desktop_only": true
+    },
+    {
       "name": "Nav Dock",
       "repo": "ichris007/nav-dock",
       "author": "ichris007",
@@ -1052,6 +1072,27 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "cm-chs-patch",
+      "desktop_only": false
+    },
+    {
+      "name": "Transfer LaTeX from AI",
+      "repo": "crazy5/obsidian-transfer-latex-from-AI",
+      "author": "crazy5",
+      "category": "编辑与格式化",
+      "tier": "listed",
+      "description": "一键把 AI 回复里的 LaTeX 公式转成 Obsidian 能渲染的 MathJax 语法。",
+      "capabilities": [
+        "ai",
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "transfer-latex-from-ai",
       "desktop_only": false
     },
     {
@@ -2022,6 +2063,26 @@
       "desktop_only": false
     },
     {
+      "name": "SixDots",
+      "repo": "saltcoffee/six-dots",
+      "author": "saltcoffee",
+      "category": "链接与知识管理",
+      "tier": "listed",
+      "description": "给 Markdown 块加拖拽手柄，像 Notion 一样重排段落与列表",
+      "capabilities": [
+        "editing"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh.ts",
+      "in_registry": true,
+      "plugin_id": "six-dots",
+      "desktop_only": false
+    },
+    {
       "name": "Rich Search",
       "repo": "SdKay/obsidian-rich-search",
       "author": "SdKay",
@@ -2416,6 +2477,26 @@
       "zh_evidence": "i18n/zh-cn.json",
       "in_registry": true,
       "plugin_id": "obsidian-task-progress-bar",
+      "desktop_only": false
+    },
+    {
+      "name": "A-Diary-Habits",
+      "repo": "VinVinVin444/A-Diary-Habits-Releases",
+      "author": "VinVinVin444",
+      "category": "任务与日程管理",
+      "tier": "listed",
+      "description": "把习惯打卡、日记记录、话题标签与每日复盘集中在一个 Obsidian 主页中的个人记录插件。",
+      "capabilities": [
+        "tasks"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "a-diary-habits",
       "desktop_only": false
     },
     {
@@ -2887,6 +2968,47 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "pageink",
+      "desktop_only": false
+    },
+    {
+      "name": "MD Annotator",
+      "repo": "AIPMwx/obsidian-md-annotator",
+      "author": "AIPMwx",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "选中文字写修改意见，以 CriticMarkup 格式写入 Markdown，方便交给 AI 按批注修改。",
+      "capabilities": [
+        "ai",
+        "editing"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "md-annotator",
+      "desktop_only": false
+    },
+    {
+      "name": "AI Connected",
+      "repo": "ArctiCat14/obsidian-ai-connected",
+      "author": "ArctiCat14",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "把 Obsidian 笔记库变成 AI Agent 可直接读写的工作区。",
+      "capabilities": [
+        "ai"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "ai-connected",
       "desktop_only": false
     },
     {
@@ -3565,7 +3687,7 @@
         "ai",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -5367,6 +5489,28 @@
       "desktop_only": false
     },
     {
+      "name": "A-Life-Archive",
+      "repo": "VinVinVin444/A-Life-Archive-Releases",
+      "author": "VinVinVin444",
+      "category": "娱乐与多媒体",
+      "tier": "listed",
+      "description": "个人作品与人生档案管理工作台，在一个界面中集中整理书籍、电影、音乐、旅行、游戏、自定义作品、章节资料、统计与时间轴。",
+      "capabilities": [
+        "ui",
+        "data",
+        "fun"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "a-life-archive",
+      "desktop_only": true
+    },
+    {
       "name": "Chess Tree",
       "repo": "west-shell/obsidian-chess-tree",
       "author": "west-shell",
@@ -5466,6 +5610,27 @@
       "zh_evidence": "",
       "in_registry": true,
       "plugin_id": "mermaid-standard",
+      "desktop_only": false
+    },
+    {
+      "name": "Canvas Authoring",
+      "repo": "guopanqi/obsidian-canvas-authoring",
+      "author": "guopanqi",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "沿用标准的 nodes 和 edges 数组。需要自定义外观时，在节点对象上直接写入以下可选值。",
+      "capabilities": [
+        "ui",
+        "canvas"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "canvas-authoring",
       "desktop_only": false
     },
     {
@@ -5747,27 +5912,6 @@
       "desktop_only": false
     },
     {
-      "name": "MD Annotator",
-      "repo": "AIPMwx/obsidian-md-annotator",
-      "author": "AIPMwx",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "选中文字写修改意见，以 CriticMarkup 格式写入 Markdown，方便交给 AI 按批注修改。",
-      "capabilities": [
-        "ai",
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "md-annotator",
-      "desktop_only": false
-    },
-    {
       "name": "OM Dashboard",
       "repo": "allenplay1124/OM-Dashboard",
       "author": "allenplay1124",
@@ -5852,26 +5996,6 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "nebula-focus",
-      "desktop_only": false
-    },
-    {
-      "name": "AI Connected",
-      "repo": "ArctiCat14/obsidian-ai-connected",
-      "author": "ArctiCat14",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把 Obsidian 笔记库变成 AI Agent 可直接读写的工作区。",
-      "capabilities": [
-        "ai"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "ai-connected",
       "desktop_only": false
     },
     {
@@ -6271,6 +6395,24 @@
       "desktop_only": true
     },
     {
+      "name": "DeckJSON",
+      "repo": "cks850711/deckjson-plugin",
+      "author": "cks850711",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "中文说明在本文后半（繁体中文）。",
+      "capabilities": [],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "deckjson",
+      "desktop_only": false
+    },
+    {
       "name": "Clip2MD Desktop Tools",
       "repo": "clip2md/clip2md-desktop-tools",
       "author": "clip2md",
@@ -6290,27 +6432,6 @@
       "in_registry": false,
       "plugin_id": "",
       "desktop_only": true
-    },
-    {
-      "name": "Transfer LaTeX from AI",
-      "repo": "crazy5/obsidian-transfer-latex-from-AI",
-      "author": "crazy5",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "一键把 AI 回复里的 LaTeX 公式转成 Obsidian 能渲染的 MathJax 语法。",
-      "capabilities": [
-        "ai",
-        "editing"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "transfer-latex-from-ai",
-      "desktop_only": false
     },
     {
       "name": "VaultBranch",
@@ -6962,27 +7083,6 @@
       "desktop_only": false
     },
     {
-      "name": "Canvas Authoring",
-      "repo": "guopanqi/obsidian-canvas-authoring",
-      "author": "guopanqi",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "沿用标准的 nodes 和 edges 数组。需要自定义外观时，在节点对象上直接写入以下可选值。",
-      "capabilities": [
-        "ui",
-        "canvas"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "canvas-authoring",
-      "desktop_only": false
-    },
-    {
       "name": "Callout Style Manager",
       "repo": "h-ruii/callout-style-manager",
       "author": "h-ruii",
@@ -7043,26 +7143,6 @@
       "in_registry": true,
       "plugin_id": "open-mode-control",
       "desktop_only": false
-    },
-    {
-      "name": "PDF Preview Print",
-      "repo": "H9-G/pdf-preview-print",
-      "author": "H9-G",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把笔记按 PDF 页面预览后保存或打印，可选纸张、行号与黑白，保留原有空行",
-      "capabilities": [
-        "publish"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "docs/README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "pdf-preview-print",
-      "desktop_only": true
     },
     {
       "name": "Sidebar Tab Picker",
@@ -8498,6 +8578,28 @@
       "desktop_only": false
     },
     {
+      "name": "OD Sync",
+      "repo": "nxrk1324/obsidian-gdrive-sync",
+      "author": "nxrk1324",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "图文版：docs/使用说明.md。外挂设定页最上方也有“使用教学”入口，命令面板搜寻“使用教学”可开启步骤视窗。",
+      "capabilities": [
+        "sync",
+        "ui",
+        "automation"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-TW.md",
+      "in_registry": true,
+      "plugin_id": "cnr-od-sync",
+      "desktop_only": false
+    },
+    {
       "name": "OMD Home",
       "repo": "omd-local/obsidian-omd-home",
       "author": "omd-local",
@@ -8935,26 +9037,6 @@
       "desktop_only": true
     },
     {
-      "name": "SixDots",
-      "repo": "saltcoffee/six-dots",
-      "author": "saltcoffee",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "给 Markdown 块加拖拽手柄，像 Notion 一样重排段落与列表",
-      "capabilities": [
-        "editing"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh.ts",
-      "in_registry": true,
-      "plugin_id": "six-dots",
-      "desktop_only": false
-    },
-    {
       "name": "SlipStream",
       "repo": "saltcoffee/slip-stream",
       "author": "saltcoffee",
@@ -9385,8 +9467,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "mindword-mindmap",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -9454,8 +9536,8 @@
     },
     {
       "name": "Postly",
-      "repo": "turlamai/obsidian-postly",
-      "author": "turlamai",
+      "repo": "turlamai-labs/obsidian-postly",
+      "author": "turlamai-labs",
       "category": "新插件观察区",
       "tier": "observe",
       "description": "把选中的笔记连同图片发布到 GitHub 仓库，供 Postly 生成博客，也可更新或撤下文章。",
@@ -9469,8 +9551,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "postly-publisher",
       "desktop_only": false
     },
     {
@@ -9630,48 +9712,6 @@
       "in_registry": true,
       "plugin_id": "task-forest",
       "desktop_only": false
-    },
-    {
-      "name": "A-Diary-Habits",
-      "repo": "VinVinVin444/A-Diary-Habits-Releases",
-      "author": "VinVinVin444",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把习惯打卡、日记记录、话题标签与每日复盘集中在一个 Obsidian 主页中的个人记录插件。",
-      "capabilities": [
-        "tasks"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "a-diary-habits",
-      "desktop_only": false
-    },
-    {
-      "name": "A-Life-Archive",
-      "repo": "VinVinVin444/A-Life-Archive-Releases",
-      "author": "VinVinVin444",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "个人作品与人生档案管理工作台，在一个界面中集中整理书籍、电影、音乐、旅行、游戏、自定义作品、章节资料、统计与时间轴。",
-      "capabilities": [
-        "ui",
-        "data",
-        "fun"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "a-life-archive",
-      "desktop_only": true
     },
     {
       "name": "A-Personal-Records",
@@ -10432,8 +10472,8 @@
       "stars": 3,
       "zh": "docs",
       "zh_evidence": "README.zh-TW.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "vellum",
       "desktop_only": false
     },
     {

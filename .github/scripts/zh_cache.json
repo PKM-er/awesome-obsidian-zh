@@ -479,6 +479,14 @@
     "zh_cjk": 1737,
     "desktop_only": true
   },
+  "cks850711/deckjson-plugin": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 1831,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-29T07:17:35.273197+00:00"
+  },
   "clip2md/clip2md-desktop-tools": {
     "zh": "docs",
     "zh_evidence": "README 中文",
@@ -2175,6 +2183,14 @@
     "zh_cjk": 0,
     "desktop_only": false
   },
+  "nxrk1324/obsidian-gdrive-sync": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-TW.md",
+    "zh_cjk": 1700,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-29T07:17:35.304272+00:00"
+  },
   "nyable/obsidian-text-finder": {
     "zh": "docs",
     "zh_evidence": "README-zh_CN.md",
@@ -3031,13 +3047,13 @@
     "zh_cjk": 5084,
     "desktop_only": true
   },
-  "turlamai/obsidian-postly": {
+  "turlamai-labs/obsidian-postly": {
     "zh": "docs",
     "zh_evidence": "README.zh-CN.md",
-    "stars": 0,
-    "checked_at": "2026-12-07T02:44:02.825380+00:00",
     "zh_cjk": 438,
-    "desktop_only": false
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-29T07:17:35.331894+00:00"
   },
   "TYH-ART/markdown-memos": {
     "zh": "docs",
