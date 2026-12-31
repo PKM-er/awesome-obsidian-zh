@@ -1663,6 +1663,14 @@
     "desktop_only": false,
     "checked_at": "2026-12-25T06:10:02.814037+00:00"
   },
+  "lambda23kimi/lambda23-notia": {
+    "zh": "docs",
+    "zh_evidence": "README.zh-TW.md",
+    "zh_cjk": 1340,
+    "stars": 1,
+    "desktop_only": false,
+    "checked_at": "2026-12-31T06:34:06.107724+00:00"
+  },
   "Lapis0x0/obsidian-yolo": {
     "zh": "ui",
     "zh_evidence": "modules/learning/src/i18n/zh.ts",
@@ -2775,6 +2783,14 @@
     "desktop_only": true,
     "checked_at": "2026-12-21T05:50:37.631150+00:00"
   },
+  "SliverWind-GinNoKaze/documents-activity-tracker": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 2948,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-31T06:34:06.098650+00:00"
+  },
   "SliverWind-GinNoKaze/intelliscroll": {
     "zh": "listed",
     "zh_evidence": "",
@@ -3046,6 +3062,14 @@
     "checked_at": "2026-12-07T02:44:02.801006+00:00",
     "zh_cjk": 5084,
     "desktop_only": true
+  },
+  "ttiipp123/spectralab-tw": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 2972,
+    "stars": 0,
+    "desktop_only": true,
+    "checked_at": "2026-12-31T06:34:06.124737+00:00"
   },
   "turlamai-labs/obsidian-postly": {
     "zh": "docs",
@@ -3406,6 +3430,14 @@
     "checked_at": "2026-12-07T02:44:08.627506+00:00",
     "zh_cjk": 475,
     "desktop_only": true
+  },
+  "xileshuo/plain-ledger-obsidian": {
+    "zh": "docs",
+    "zh_evidence": "README.zh.md",
+    "zh_cjk": 2900,
+    "stars": 0,
+    "desktop_only": false,
+    "checked_at": "2026-12-31T06:34:06.099825+00:00"
   },
   "XinwangTao/obsidian-ai-vault-assistant": {
     "zh": "docs",

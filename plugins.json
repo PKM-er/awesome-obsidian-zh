@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:17:35+00:00",
+  "generated_at": "2026-12-31T06:34:06+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 477,
+    "plugins": 481,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 354,
+    "zh_docs": 358,
     "zh_listed": 11,
     "zh_unknown": 0,
-    "in_registry": 458,
-    "mobile_ready": 318,
-    "desktop_only": 156
+    "in_registry": 463,
+    "mobile_ready": 321,
+    "desktop_only": 157
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -38,21 +38,21 @@
     "fun": "趣味娱乐"
   },
   "capability_counts": {
-    "sync": 60,
+    "sync": 61,
     "publish": 49,
     "writing": 37,
-    "knowledge": 75,
+    "knowledge": 76,
     "tasks": 65,
-    "reading": 63,
+    "reading": 65,
     "media": 66,
     "ai": 74,
-    "ui": 145,
+    "ui": 149,
     "editing": 110,
     "canvas": 43,
     "search": 47,
     "chinese": 11,
     "learning": 19,
-    "data": 67,
+    "data": 70,
     "translation": 9,
     "security": 9,
     "dev": 16,
@@ -632,7 +632,7 @@
       "capabilities": [
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 85,
@@ -713,7 +713,7 @@
       "capabilities": [
         "ui"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 3,
@@ -1737,7 +1737,7 @@
       "capabilities": [
         "ui"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -2113,7 +2113,7 @@
       "capabilities": [
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -2217,7 +2217,7 @@
         "tasks",
         "reading"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -2260,7 +2260,7 @@
       ],
       "updated": "2025-12",
       "archived": false,
-      "stale": false,
+      "stale": true,
       "stars": 34,
       "zh": "docs",
       "zh_evidence": "README 中文",
@@ -2347,7 +2347,7 @@
         "search",
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -3907,7 +3907,7 @@
         "sync",
         "search"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 4,
@@ -3978,6 +3978,27 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "synology-quicksync",
+      "desktop_only": false
+    },
+    {
+      "name": "Multi Backup",
+      "repo": "Hong-Da/Obsidian-multi-backup",
+      "author": "Hong-Da",
+      "category": "数据同步与集成",
+      "tier": "listed",
+      "description": "一次备份到多处：本地文件夹、Git、WebDAV、S3 兼容存储与网盘，可选主目标",
+      "capabilities": [
+        "sync",
+        "dev"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/zh-CN.ts",
+      "in_registry": true,
+      "plugin_id": "multi-backup",
       "desktop_only": false
     },
     {
@@ -4247,14 +4268,14 @@
       "capabilities": [
         "sync"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 678,
       "zh": "ui",
       "zh_evidence": "src/i18n/locales/zh.json",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "nutstore-sync",
       "desktop_only": false
     },
     {
@@ -4375,7 +4396,7 @@
         "sync",
         "media"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 7,
@@ -4649,7 +4670,7 @@
         "knowledge",
         "tasks"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 4,
@@ -4750,7 +4771,7 @@
       "capabilities": [
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -4778,6 +4799,27 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "bamboo-immortals",
+      "desktop_only": false
+    },
+    {
+      "name": "PrismGlass",
+      "repo": "neoalex11/prism-glass",
+      "author": "neoalex11",
+      "category": "效率与系统",
+      "tier": "listed",
+      "description": "一键为 Obsidian 加上仿 macOS 毛玻璃界面与窗口透明，并用四级配色区分笔记、标题与正文。",
+      "capabilities": [
+        "writing",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 3,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "prism-glass",
       "desktop_only": false
     },
     {
@@ -4832,7 +4874,7 @@
       "capabilities": [
         "automation"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 85,
@@ -4860,6 +4902,26 @@
       "zh_evidence": "README 中文",
       "in_registry": true,
       "plugin_id": "password-protection",
+      "desktop_only": false
+    },
+    {
+      "name": "Pluscan",
+      "repo": "quasicry/pluscan",
+      "author": "quasicry",
+      "category": "效率与系统",
+      "tier": "listed",
+      "description": "从库内的本地文件夹或 zip 安装插件，安装前有确认卡片",
+      "capabilities": [
+        "knowledge"
+      ],
+      "updated": "2026-10",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "src/i18n/locales/zh-tw.ts",
+      "in_registry": true,
+      "plugin_id": "pluscan",
       "desktop_only": false
     },
     {
@@ -5737,6 +5799,26 @@
       "in_registry": true,
       "plugin_id": "target-copy",
       "desktop_only": true
+    },
+    {
+      "name": "A-Personal-Records",
+      "repo": "VinVinVin444/A-Personal-Records-Releases",
+      "author": "VinVinVin444",
+      "category": "其他工具",
+      "tier": "listed",
+      "description": "用于管理个人记录、物品、关系、账单与数据画板的 Obsidian 插件。",
+      "capabilities": [
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "a-personal-records",
+      "desktop_only": false
     },
     {
       "name": "Bilingual Reader",
@@ -7252,27 +7334,6 @@
       "desktop_only": false
     },
     {
-      "name": "Multi Backup",
-      "repo": "Hong-Da/Obsidian-multi-backup",
-      "author": "Hong-Da",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "一次备份到多处：本地文件夹、Git、WebDAV、S3 兼容存储与网盘，可选主目标",
-      "capabilities": [
-        "sync",
-        "dev"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 1,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/zh-CN.ts",
-      "in_registry": true,
-      "plugin_id": "multi-backup",
-      "desktop_only": false
-    },
-    {
       "name": "Gameeer",
       "repo": "houjoe0829/obsidian-gameeer",
       "author": "houjoe0829",
@@ -7925,6 +7986,27 @@
       "desktop_only": false
     },
     {
+      "name": "Lambda23 Notia",
+      "repo": "lambda23kimi/lambda23-notia",
+      "author": "lambda23kimi",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "主题的配套插件，在其他主题下也能单独使用。页面有封面和图标，属性一眼",
+      "capabilities": [
+        "ui",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 1,
+      "zh": "docs",
+      "zh_evidence": "README.zh-TW.md",
+      "in_registry": true,
+      "plugin_id": "lambda-notia",
+      "desktop_only": false
+    },
+    {
       "name": "Post Publish",
       "repo": "Larryxu001/post-publish",
       "author": "Larryxu001",
@@ -8199,8 +8281,8 @@
       "stars": 0,
       "zh": "docs",
       "zh_evidence": "README.zh-CN.md",
-      "in_registry": false,
-      "plugin_id": "",
+      "in_registry": true,
+      "plugin_id": "card-walk",
       "desktop_only": false
     },
     {
@@ -8475,27 +8557,6 @@
       "desktop_only": true
     },
     {
-      "name": "PrismGlass",
-      "repo": "neoalex11/prism-glass",
-      "author": "neoalex11",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "一键为 Obsidian 加上仿 macOS 毛玻璃界面与窗口透明，并用四级配色区分笔记、标题与正文。",
-      "capabilities": [
-        "writing",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 3,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "prism-glass",
-      "desktop_only": false
-    },
-    {
       "name": "Pin Indicator",
       "repo": "nicholaskj/pin-indicator",
       "author": "nicholaskj",
@@ -8505,7 +8566,7 @@
       "capabilities": [
         "automation"
       ],
-      "updated": "2026-10",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -8803,8 +8864,8 @@
       "stars": 0,
       "zh": "listed",
       "zh_evidence": "",
-      "in_registry": true,
-      "plugin_id": "ku-agent",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {
@@ -8826,26 +8887,6 @@
       "zh_evidence": "README.zh.md",
       "in_registry": false,
       "plugin_id": "",
-      "desktop_only": false
-    },
-    {
-      "name": "Pluscan",
-      "repo": "quasicry/pluscan",
-      "author": "quasicry",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "从库内的本地文件夹或 zip 安装插件，安装前有确认卡片",
-      "capabilities": [
-        "knowledge"
-      ],
-      "updated": "2026-10",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "src/i18n/locales/zh-tw.ts",
-      "in_registry": true,
-      "plugin_id": "pluscan",
       "desktop_only": false
     },
     {
@@ -9068,7 +9109,7 @@
         "media",
         "editing"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 1,
@@ -9156,6 +9197,28 @@
       "in_registry": true,
       "plugin_id": "qingmo",
       "desktop_only": true
+    },
+    {
+      "name": "Documents Activity Tracker",
+      "repo": "SliverWind-GinNoKaze/documents-activity-tracker",
+      "author": "SliverWind-GinNoKaze",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "跟踪每个文档的阅读时长（区分窗口内/脱离窗口），并提供独立的手动计时；侧栏统一查看，数据存于 SQLite。",
+      "capabilities": [
+        "reading",
+        "ui",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "documents-activity-tracker",
+      "desktop_only": false
     },
     {
       "name": "IntelliScroll",
@@ -9535,6 +9598,28 @@
       "desktop_only": true
     },
     {
+      "name": "SpectraLab TW",
+      "repo": "ttiipp123/spectralab-tw",
+      "author": "ttiipp123",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "在 Obsidian 里读取、标注与记录 1D NMR 图谱。繁体中文界面，图谱资料全程留在本机。",
+      "capabilities": [
+        "knowledge",
+        "reading",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "spectralab-tw",
+      "desktop_only": true
+    },
+    {
       "name": "Postly",
       "repo": "turlamai-labs/obsidian-postly",
       "author": "turlamai-labs",
@@ -9714,26 +9799,6 @@
       "desktop_only": false
     },
     {
-      "name": "A-Personal-Records",
-      "repo": "VinVinVin444/A-Personal-Records-Releases",
-      "author": "VinVinVin444",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "用于管理个人记录、物品、关系、账单与数据画板的 Obsidian 插件。",
-      "capabilities": [
-        "data"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README 中文",
-      "in_registry": true,
-      "plugin_id": "a-personal-records",
-      "desktop_only": false
-    },
-    {
       "name": "Tabularium",
       "repo": "Violaria/Tabularium-Obsidian",
       "author": "Violaria",
@@ -9892,7 +9957,7 @@
       "capabilities": [
         "data"
       ],
-      "updated": "2026-11",
+      "updated": "2026-12",
       "archived": false,
       "stale": false,
       "stars": 0,
@@ -10051,6 +10116,28 @@
       "in_registry": true,
       "plugin_id": "endnote-cite",
       "desktop_only": true
+    },
+    {
+      "name": "PlainLedger",
+      "repo": "xileshuo/plain-ledger-obsidian",
+      "author": "xileshuo",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "Obsidian 独立记账面板（LifeOS）。账单、分类、订阅规则保存在库内 JSON，随库同步。",
+      "capabilities": [
+        "sync",
+        "ui",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh.md",
+      "in_registry": true,
+      "plugin_id": "plain-ledger",
+      "desktop_only": false
     },
     {
       "name": "agentNote",
