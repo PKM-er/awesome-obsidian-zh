@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T06:34:06+00:00",
+  "generated_at": "2027-01-01T07:03:41+00:00",
   "source": "https://github.com/PKM-er/awesome-obsidian-zh",
   "readme": "README.md",
   "note": "Derived from README.md, OBSERVE.md, and the freshness/zh caches. Do not hand-edit. zh tiers: ui = ships a zh locale file, docs = Chinese README, listed = curated here but UI language unverified, unknown = repo unreadable. capabilities are coarse scenario tags derived from the curated description.",
   "counts": {
-    "plugins": 481,
+    "plugins": 482,
     "categories": 12,
     "zh_ui": 112,
-    "zh_docs": 358,
+    "zh_docs": 359,
     "zh_listed": 11,
     "zh_unknown": 0,
     "in_registry": 463,
     "mobile_ready": 321,
-    "desktop_only": 157
+    "desktop_only": 158
   },
   "capability_labels": {
     "sync": "同步备份",
@@ -44,7 +44,7 @@
     "knowledge": 76,
     "tasks": 65,
     "reading": 65,
-    "media": 66,
+    "media": 67,
     "ai": 74,
     "ui": 149,
     "editing": 110,
@@ -52,7 +52,7 @@
     "search": 47,
     "chinese": 11,
     "learning": 19,
-    "data": 70,
+    "data": 71,
     "translation": 9,
     "security": 9,
     "dev": 16,
@@ -702,6 +702,28 @@
       "in_registry": true,
       "plugin_id": "pdf-preview-print",
       "desktop_only": true
+    },
+    {
+      "name": "Ask Your Notes",
+      "repo": "haochen12/obsidian-ask-your-notes",
+      "author": "haochen12",
+      "category": "界面与视图增强",
+      "tier": "listed",
+      "description": "把笔记或选中段落带进侧边栏问答，可接 OpenAI 兼容接口，不自动索引整个库",
+      "capabilities": [
+        "knowledge",
+        "ai",
+        "ui"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README.zh-CN.md",
+      "in_registry": true,
+      "plugin_id": "ask-your-notes",
+      "desktop_only": false
     },
     {
       "name": "Nav Dock",
@@ -3414,6 +3436,28 @@
       "in_registry": true,
       "plugin_id": "skill-switchboard",
       "desktop_only": true
+    },
+    {
+      "name": "3D Model Gallery",
+      "repo": "Paipa03/obsidian-three-d-model-gallery",
+      "author": "Paipa03",
+      "category": "AI 辅助",
+      "tier": "listed",
+      "description": "在笔记中直接查看三维模型，可浏览同目录模型并播放动画与骨架。",
+      "capabilities": [
+        "knowledge",
+        "media",
+        "ui"
+      ],
+      "updated": "2026-11",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "ui",
+      "zh_evidence": "curated: 界面支持中文",
+      "in_registry": true,
+      "plugin_id": "three-d-model-gallery",
+      "desktop_only": false
     },
     {
       "name": "HiLighter",
@@ -7290,28 +7334,6 @@
       "desktop_only": false
     },
     {
-      "name": "Ask Your Notes",
-      "repo": "haochen12/obsidian-ask-your-notes",
-      "author": "haochen12",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "把笔记或选中段落带进侧边栏问答，可接 OpenAI 兼容接口，不自动索引整个库",
-      "capabilities": [
-        "knowledge",
-        "ai",
-        "ui"
-      ],
-      "updated": "2026-12",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "docs",
-      "zh_evidence": "README.zh-CN.md",
-      "in_registry": true,
-      "plugin_id": "ask-your-notes",
-      "desktop_only": false
-    },
-    {
       "name": "OSS Sync and Share",
       "repo": "helantianshen/oss-sync",
       "author": "helantianshen",
@@ -7372,6 +7394,27 @@
       "in_registry": true,
       "plugin_id": "review-card",
       "desktop_only": false
+    },
+    {
+      "name": "Aftergym",
+      "repo": "hu2849901083-source/Aftergym",
+      "author": "hu2849901083-source",
+      "category": "新插件观察区",
+      "tier": "observe",
+      "description": "Both screenshots use fictional workouts. 两张截图均使用模拟数据。",
+      "capabilities": [
+        "media",
+        "data"
+      ],
+      "updated": "2026-12",
+      "archived": false,
+      "stale": false,
+      "stars": 0,
+      "zh": "docs",
+      "zh_evidence": "README 中文",
+      "in_registry": true,
+      "plugin_id": "aftergym",
+      "desktop_only": true
     },
     {
       "name": "Bloomtype Publisher",
@@ -8741,28 +8784,6 @@
       "in_registry": true,
       "plugin_id": "color-format",
       "desktop_only": true
-    },
-    {
-      "name": "3D Model Gallery",
-      "repo": "Paipa03/obsidian-three-d-model-gallery",
-      "author": "Paipa03",
-      "category": "新插件观察区",
-      "tier": "observe",
-      "description": "在笔记中直接查看三维模型，可浏览同目录模型并播放动画与骨架。",
-      "capabilities": [
-        "knowledge",
-        "media",
-        "ui"
-      ],
-      "updated": "2026-11",
-      "archived": false,
-      "stale": false,
-      "stars": 0,
-      "zh": "ui",
-      "zh_evidence": "curated: 界面支持中文",
-      "in_registry": true,
-      "plugin_id": "three-d-model-gallery",
-      "desktop_only": false
     },
     {
       "name": "OneLine",
@@ -10387,8 +10408,8 @@
       "stars": 1,
       "zh": "ui",
       "zh_evidence": "curated: 内置中文界面",
-      "in_registry": true,
-      "plugin_id": "typora-keymap",
+      "in_registry": false,
+      "plugin_id": "",
       "desktop_only": false
     },
     {

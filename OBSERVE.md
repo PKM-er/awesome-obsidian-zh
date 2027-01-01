@@ -75,10 +75,10 @@
 | [Sidebar Tab Picker](https://github.com/H9-G/sidebar-tab-picker) | `H9-G` | 选择右侧栏显示哪些标签页、以什么顺序，重启后保持 · 最后更新 2026-12 |
 | [Hadesr AI](https://github.com/Hadesls/Hadesr-obai) | `Hadesls` | 选中文字即可改写，支持行内补全、AI 对话与 16 个写作动作，兼容 OpenAI、Anthropic 与 Google. · 最后更新 2026-10 |
 | [MD Base64](https://github.com/Hadesls/MDbase64) | `Hadesls` | 将当前笔记导出为图片内联的单文件 Markdown，支持 Wiki 与标准图片语法，不依赖 Electron，桌面与移动端通用. · 最后更新 2026-10 |
-| [Ask Your Notes](https://github.com/haochen12/obsidian-ask-your-notes) | `haochen12` | 把笔记或选中段落带进侧边栏问答，可接 OpenAI 兼容接口，不自动索引整个库 · 最后更新 2026-12 |
 | [OSS Sync and Share](https://github.com/helantianshen/oss-sync) | `helantianshen` | 自建同步与分享：单文件服务端，同步笔记与附件，可协作编辑并发布公开博客 · 最后更新 2026-12 |
 | [Gameeer](https://github.com/houjoe0829/obsidian-gameeer) | `houjoe0829` | Available in English, 简体中文, 繁体中文, and 日本语. · 最后更新 2026-12 |
 | [ReviewCard](https://github.com/Hsisyphus/Review-Card) | `Hsisyphus` | 2. 下载 main.js、manifest.json、styles.css 三个附件。 · 最后更新 2026-12 |
+| [Aftergym](https://github.com/hu2849901083-source/Aftergym) | `hu2849901083-source` | Both screenshots use fictional workouts. 两张截图均使用模拟数据。 · 最后更新 2026-12 |
 | [Bloomtype Publisher](https://github.com/huahaimaker/bloomtype-obsidian) | `huahaimaker` | 在 Obsidian 侧栏实时预览公众号排版，一键复制富文本到微信 · 最后更新 2026-10 |
 | [Smart Chinese Numbering](https://github.com/HuiStin2021/obsidian-chinese-smart-numbering) | `HuiStin2021` | 中文序号自动续号：公文多级编号、回车续号、Tab 换级、自定义模板 · 最后更新 2026-11 |
 | [Tukatuka](https://github.com/idcaisy/Tukatuka) | `idcaisy` | 在 tuka 代码块中渲染仿 Bases 风格的图片卡片画廊，支持图床外链，不扫描全库、不侵入原生 Bases。 · 最后更新 2026-12 |
@@ -144,7 +144,6 @@
 | [IMA Share Sync](https://github.com/oooing/ima-share-sync) | `oooing` | 把 IMA 里别人分享的文章与文件存进 Obsidian，方便回看与 AI 分析 · 最后更新 2026-11 |
 | [Semlink](https://github.com/ouou365/Semlink) | `ouou365` | 结合语义搜索与 AI 对话检索库内笔记，快速找回过往记录。 · 最后更新 2026-12 |
 | [color-format](https://github.com/ozh3272674/obsidian-color-format) | `ozh3272674` | AI 一键排版与上色：智能整理选中段落或整篇，支持配色板、正文上色、标题等级，另含文档整理小助手. · 最后更新 2026-12 |
-| [3D Model Gallery](https://github.com/Paipa03/obsidian-three-d-model-gallery) | `Paipa03` | 在笔记中直接查看三维模型，可浏览同目录模型并播放动画与骨架。 · 最后更新 2026-11 |
 | [OneLine](https://github.com/phangky/obsidian-oneline) | `phangky` | 从全库带标签前缀的单行记录自动汇总生成分布式表格。 · 最后更新 2026-12 |
 | [Astro GitHub Publisher](https://github.com/ppixiu/astro-github-publisher) | `ppixiu` | 将笔记连同本地附件直接发布到 Astro 博客对应的 GitHub 仓库 · 最后更新 2026-12 |
 | [Knowledge Base Manager](https://github.com/psiQAQ/obsidian-kb-manager) | `psiQAQ` | 在同一仓库中管理多个独立知识库，各自带目录、模板、检验规则和 Git 历史。 · 最后更新 2026-11 |

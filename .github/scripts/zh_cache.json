@@ -1151,6 +1151,14 @@
     "desktop_only": false,
     "checked_at": "2026-12-21T05:50:37.548833+00:00"
   },
+  "hu2849901083-source/Aftergym": {
+    "zh": "docs",
+    "zh_evidence": "README 中文",
+    "zh_cjk": 1058,
+    "stars": 0,
+    "desktop_only": true,
+    "checked_at": "2027-01-01T07:03:41.729839+00:00"
+  },
   "huahaimaker/bloomtype-obsidian": {
     "zh": "docs",
     "zh_evidence": "README 中文",
